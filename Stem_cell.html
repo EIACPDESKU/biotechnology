@@ -1,0 +1,711 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+
+    <!-- RESPONSIVE FOR ALL SCREEN TYPES -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- PAGE TITLE -->
+    <title>Stem cell</title>
+
+    <!-- OPTIONAL GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- MathJax for LaTeX Rendering -->
+    <script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: {
+            fontCache: 'global'
+        }
+    };
+    </script>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+
+    <!-- CUSTOM CSS -->
+    <style>
+
+        /* GENERAL PAGE STYLE */
+        body{
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background: #f4f7fb;
+            color: #222;
+            text-align: justify;
+        }
+
+        /* CONTENT CONTAINER */
+        .container{
+            max-width: 1100px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* H3 SECTION STYLE */
+        h3{
+            padding: 12px 18px;
+            border-radius: 8px;
+            color: white;
+            margin-top: 35px;
+            font-size: 1.3rem;
+        }
+
+        /* DIFFERENT COLORS FOR EACH H3 */
+        h3:nth-of-type(5n+1){
+            background: #0077b6;
+        }
+
+        h3:nth-of-type(5n+2){
+            background: #9b2226;
+        }
+
+        h3:nth-of-type(5n+3){
+            background: #2a9d8f;
+        }
+
+        h3:nth-of-type(5n+4){
+            background: #6a4c93;
+        }
+
+        h3:nth-of-type(5n+5){
+            background: #e76f51;
+        }
+
+        /* H4 STYLE */
+        h4{
+            color: #0b4f6c;
+            margin-top: 20px;
+        }
+
+        /* TABLE STYLE */
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table th,
+        table td{
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        table th{
+            background: #0b4f6c;
+            color: white;
+        }
+
+        /* BUTTON CONTAINER */
+        .bottom-buttons{
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* BUTTON STYLE */
+        .bottom-buttons button{
+            padding: 14px 22px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* BUTTON COLORS */
+        #mainMenuBtn{
+            background: #0077b6;
+        }
+
+        #quizBtn{
+            background: #2a9d8f;
+        }
+
+        #nextLessonBtn{
+            background: #9b2226;
+        }
+
+        /* HOVER EFFECT */
+        .bottom-buttons button:hover{
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        /* LIST STYLE */
+        ul li{
+            margin-bottom: 10px;
+        }
+
+        /* IMAGE RESPONSIVE */
+        img{
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media screen and (max-width: 768px){
+
+            body{
+                padding: 10px;
+            }
+
+            .container{
+                padding: 15px;
+            }
+
+            h3{
+                font-size: 1.1rem;
+            }
+
+            table{
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+
+            .bottom-buttons{
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .bottom-buttons button{
+                width: 100%;
+            }
+        }
+
+        @media screen and (max-width: 480px){
+
+            body{
+                font-size: 15px;
+            }
+
+            h3{
+                font-size: 1rem;
+                padding: 10px;
+            }
+
+            .bottom-buttons button{
+                font-size: 0.95rem;
+                padding: 12px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+<div class="container">
+<p>This comprehensive chapter explores the foundational concepts, types, applications, and future perspectives of <strong>stem cells</strong> and <strong>gene therapy</strong>, highlighting their roles within <strong>regenerative medicine</strong>. Both stem cell therapy and gene therapy represent cutting-edge biomedical approaches aiming at treating or curing diseases by repairing, replacing, or modifying cellular and genetic components.</p>
+<hr>
+<h3 id="core-concepts-and-definitions">Core Concepts and Definitions</h3>
+<h4 id="regenerative-medicine">Regenerative Medicine</h4>
+<ul>
+<li>Focuses on <strong>replacing, engineering, or renewing cells, tissues, or organs</strong> to restore normal function.</li>
+<li>Incorporates <strong>gene therapy, stem cell transplantation, and tissue engineering</strong>.</li>
+<li>Aims to <strong>mitigate symptoms</strong>, enabling the body to heal itself and improve patient quality of life.</li>
+</ul>
+<h4 id="stem-cells">Stem Cells</h4>
+<ul>
+<li><strong>Undifferentiated cells</strong> capable of <strong>self-renewal</strong> and <strong>differentiation</strong> into specialized cell types.</li>
+<li>Provide a <strong>constant supply of new cells</strong> for tissues and organs.</li>
+<li>Can differentiate into cells from the three germ layers: <strong>mesoderm, ectoderm, and endoderm</strong>.</li>
+<li>Classified by origin into:<ul>
+<li><strong>Embryonic Stem Cells (ESCs)</strong></li>
+<li><strong>Adult Stem Cells</strong></li>
+<li><strong>Induced Pluripotent Stem Cells (iPSCs)</strong></li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="stem-cell-classifications">Stem Cell Classifications</h3>
+<table>
+<thead>
+<tr>
+<th>Stem Cell Type</th>
+<th>Origin</th>
+<th>Key Properties</th>
+<th>Strengths/Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Embryonic Stem Cells</strong></td>
+<td>Inner cell mass of blastocyst (early embryo)</td>
+<td>Pluripotent; unlimited proliferation</td>
+<td>Can differentiate into all embryonic/adult tissues</td>
+</tr>
+<tr>
+<td><strong>Adult Stem Cells</strong></td>
+<td>Adult tissues (bone marrow, brain, adipose)</td>
+<td>Multipotent; tissue-specific lineage commitment</td>
+<td>Tissue repair and homeostasis maintenance</td>
+</tr>
+<tr>
+<td><strong>Induced Pluripotent Stem Cells (iPSCs)</strong></td>
+<td>Reprogrammed somatic cells (via factors like c-Myc, Oct4)</td>
+<td>Pluripotent; patient-specific cells</td>
+<td>Used in disease modeling and therapy development</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Stem Cell Type</th>
+<th>Differentiation Potential</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Totipotent</td>
+<td>All cell types including embryo and trophoblast</td>
+<td>Early embryo cells (1-3 days)</td>
+</tr>
+<tr>
+<td>Pluripotent</td>
+<td>All cell types except full organism formation</td>
+<td>Embryonic stem cells</td>
+</tr>
+<tr>
+<td>Multipotent</td>
+<td>Closely related family of cells</td>
+<td>Hematopoietic stem cells, MSCs</td>
+</tr>
+<tr>
+<td>Oligopotent</td>
+<td>Few cell types</td>
+<td>Lymphoid or myeloid stem cells</td>
+</tr>
+<tr>
+<td>Unipotent</td>
+<td>Single cell type with self-renewal capability</td>
+<td>Muscle stem cells</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="types-of-adult-stem-cells-and-uses">Types of Adult Stem Cells and Uses</h3>
+<ul>
+<li><strong>Mesenchymal Stem Cells (MSCs)</strong><ul>
+<li>Fibroblast-like, immunomodulatory.</li>
+<li>Differentiate into neuronal cells, adipocytes, osteocytes, chondrocytes, myocytes.</li>
+<li>Used in cardiovascular, bone/cartilage repair, autoimmune diseases.</li>
+</ul>
+</li>
+<li><strong>Hematopoietic Stem Cells (HSCs)</strong><ul>
+<li>Produce all blood cell types.</li>
+<li>Used post-chemotherapy for hematologic recovery.</li>
+</ul>
+</li>
+<li><strong>Neural Stem Cells (NSCs)</strong><ul>
+<li>Originate in CNS, differentiate into neurons and glial cells.</li>
+<li>Used in brain injury and neurodegenerative diseases.</li>
+</ul>
+</li>
+<li><strong>Dental Pulp Stem Cells (DPSCs)</strong><ul>
+<li>Multipotent, differentiate into odontoblasts and other cells.</li>
+<li>Used for dental tissue repair.</li>
+</ul>
+</li>
+<li><strong>Epidermal Stem Cells</strong><ul>
+<li>Sustain epidermis regeneration.</li>
+<li>Used in wound healing and dermal regeneration.</li>
+</ul>
+</li>
+<li><strong>Pancreatic Stem Cells</strong><ul>
+<li>Differentiate into exocrine and endocrine pancreatic cells.</li>
+<li>Potential use for diabetes treatment.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="applications-of-stem-cell-therapy">Applications of Stem Cell Therapy</h3>
+<ul>
+<li><strong>Heart Repair</strong><ul>
+<li>Stem cells differentiate into cardiac cell types to regenerate damaged myocardium.</li>
+<li>Clinical trials use cardiac progenitor and bone marrow mononuclear cells.</li>
+</ul>
+</li>
+<li><strong>Neurological Disorders</strong><ul>
+<li>Used in treatment/preclinical trials for Parkinson’s, Alzheimer’s, stroke, spinal cord injury.</li>
+</ul>
+</li>
+<li><strong>Diabetes Mellitus</strong><ul>
+<li>Generation of insulin-producing beta cells from ESCs, adult stem cells, and iPSCs.</li>
+</ul>
+</li>
+<li><strong>Autoimmune Diseases</strong><ul>
+<li>Hematopoietic and mesenchymal stem cells used to reconstitute immune system and suppress disease activity.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="identification-of-stem-cells">Identification of Stem Cells</h3>
+<ul>
+<li>Based on <strong>molecular markers</strong> (gene/protein expression) and <strong>functional assays</strong>.</li>
+<li>Examples of markers:</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Stem Cell Type</th>
+<th>Key Markers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Embryonic Stem Cells</td>
+<td>Klf4, c-Myc, Oct4, Sox2, Nanog, TRA-1-60, SSEA4</td>
+</tr>
+<tr>
+<td>Neural Stem Cells</td>
+<td>CD133, CD15, PSA-NCAM, Musashi-1, Nestin</td>
+</tr>
+<tr>
+<td>Mesenchymal Stem Cells</td>
+<td>CD10, CD13, CD73, CD105, CD271, HER-2/erbB2</td>
+</tr>
+<tr>
+<td>Bone Marrow MSCs</td>
+<td>STRO-1, CD29, CD73, CD90, CD105, CD146, Oct4, SSEA4 (lack CD14, CD34)</td>
+</tr>
+<tr>
+<td>Dental Pulp Stem Cells</td>
+<td>CD44, CD73, CD90, CD105</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="benefits-and-challenges-of-stem-cell-therapy">Benefits and Challenges of Stem Cell Therapy</h3>
+<p><strong>Benefits:</strong></p>
+<ul>
+<li>Enables treatment of diseases resistant to traditional therapies.</li>
+<li>Low risk of infectious disease transmission (autologous cells).</li>
+<li>Accelerates wound healing and recovery.</li>
+<li>Minimally invasive delivery methods.</li>
+<li>Reduced risk of immune rejection.</li>
+</ul>
+<p><strong>Disadvantages:</strong></p>
+<ul>
+<li>Potential for immune rejection requiring immunosuppression.</li>
+<li>Pluripotency can lead to formation of unwanted tissues or tumors (e.g., teratomas).</li>
+<li>Ethical concerns, especially with embryonic and fetal stem cells.</li>
+<li>High treatment costs limiting accessibility.</li>
+</ul>
+<hr>
+<h3 id="ethical-considerations">Ethical Considerations</h3>
+<ul>
+<li>Major ethical debates center on <strong>source of stem cells</strong>:<ul>
+<li>Embryonic stem cells involve destruction of embryos.</li>
+<li>Fetal stem cell extraction results in fetal death.</li>
+</ul>
+</li>
+<li>Ethical concerns also arise from <strong>tumorigenesis risk</strong> (teratoma formation).</li>
+<li>Balancing scientific benefits with moral considerations remains critical.</li>
+</ul>
+<hr>
+<h3 id="gene-therapy-overview">Gene Therapy Overview</h3>
+<ul>
+<li>Involves <strong>modifying gene expression</strong> or <strong>correcting defective genes</strong> by introducing DNA or RNA.</li>
+<li>Applied experimentally to treat inherited and acquired disorders.</li>
+<li>Goals include:<ul>
+<li><strong>Introducing functional genes</strong>.</li>
+<li><strong>Replacing defective genes</strong>.</li>
+<li><strong>Inactivating harmful genes</strong>.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="gene-therapy-approaches">Gene Therapy Approaches</h3>
+<table>
+<thead>
+<tr>
+<th>Therapy Type</th>
+<th>Description</th>
+<th>Ethical Considerations</th>
+<th>Inheritance of Modification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Somatic Cell Gene Therapy</td>
+<td>Normal gene inserted into non-reproductive cells</td>
+<td>Generally ethically acceptable</td>
+<td>Not passed to future generations</td>
+</tr>
+<tr>
+<td>Germline Gene Therapy</td>
+<td>Gene inserted into reproductive cells (egg/sperm)</td>
+<td>Ethical concerns due to heritability</td>
+<td>Transgene inherited by offspring</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="gene-delivery-methods">Gene Delivery Methods</h3>
+<ul>
+<li><strong>Vectors</strong> play a critical role in gene delivery; must be efficient, safe, and manufacturable.</li>
+<li>Types of vectors:</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Vector Type</th>
+<th>Description</th>
+<th>Advantages</th>
+<th>Disadvantages</th>
+<th>Example Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Adeno-associated Virus (AAV)</td>
+<td>Small, ssDNA virus; infects dividing and non-dividing cells</td>
+<td>Prolonged expression; low immunogenicity</td>
+<td>Limited insert size (~4.5kb)</td>
+<td>Hemophilia treatment</td>
+</tr>
+<tr>
+<td>Retrovirus</td>
+<td>ssRNA virus; infects proliferating cells</td>
+<td>Broad cell tropism; prolonged expression</td>
+<td>Cannot infect non-dividing cells</td>
+<td>Rous sarcoma virus</td>
+</tr>
+<tr>
+<td>Lentivirus</td>
+<td>Type of retrovirus; infects dividing/non-dividing cells</td>
+<td>Stable expression; higher insert capacity</td>
+<td>Safety concerns</td>
+<td>HIV-based vectors</td>
+</tr>
+<tr>
+<td>Herpesvirus</td>
+<td>dsDNA virus; large insert capacity (&gt;20 kb)</td>
+<td>High viral titers</td>
+<td>Non-integrating; potential toxicity</td>
+<td>HSV vector for neurological diseases</td>
+</tr>
+<tr>
+<td>Plasmid DNA (non-viral)</td>
+<td>Naked DNA injection</td>
+<td>Simple; easy to produce</td>
+<td>Inefficient cellular uptake; transient expression</td>
+<td>Experimental gene delivery</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="physical-and-chemical-gene-delivery-techniques">Physical and Chemical Gene Delivery Techniques</h3>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Description</th>
+<th>Advantages</th>
+<th>Disadvantages</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gene Gun</td>
+<td>DNA-coated particles shot into cells</td>
+<td>Non-toxic, higher expression</td>
+<td>Short-term expression, possible cell damage</td>
+</tr>
+<tr>
+<td>Electroporation</td>
+<td>Electric pulses create membrane pores</td>
+<td>Efficient, works in many cell types</td>
+<td>High voltage can cause tissue damage</td>
+</tr>
+<tr>
+<td>Sonoporation</td>
+<td>Ultrasound-mediated gene delivery</td>
+<td>Minimally invasive, reliable</td>
+<td>Expensive instrumentation</td>
+</tr>
+<tr>
+<td>Hydrodynamic</td>
+<td>High-pressure DNA injection</td>
+<td>Simple, efficient</td>
+<td>Large volume required; surgical procedure needed</td>
+</tr>
+<tr>
+<td>Liposomes</td>
+<td>Lipid-based carriers delivering DNA</td>
+<td>Protects nucleic acids, efficient</td>
+<td>Short gene expression, low targeting</td>
+</tr>
+<tr>
+<td>Calcium-phosphate</td>
+<td>DNA precipitate facilitates uptake</td>
+<td>Simple, low cost</td>
+<td>Low transfection rate</td>
+</tr>
+<tr>
+<td>DEAE-Dextran</td>
+<td>Polycationic chemical vector</td>
+<td>Simple, reproducible</td>
+<td>Cytotoxicity, poor transfection performance</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="gene-editing-technologies">Gene Editing Technologies</h3>
+<table>
+<thead>
+<tr>
+<th>Technology</th>
+<th>Mechanism</th>
+<th>Advantages</th>
+<th>Disadvantages</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CRISPR-Cas9</td>
+<td>RNA-guided DNA cleavage enzyme</td>
+<td>Simple, versatile, highly efficient</td>
+<td>Off-target effects, PAM sequence dependency</td>
+</tr>
+<tr>
+<td>TALENs</td>
+<td>DNA-binding domain fused to nuclease</td>
+<td>Can target any genome part, fewer off-targets</td>
+<td>Costly, less efficient, sensitive to methylation</td>
+</tr>
+<tr>
+<td>Zinc-finger Nucleases (ZFNs)</td>
+<td>DNA-binding proteins causing double-strand breaks</td>
+<td>Rapid, heritable mutations, works in many cell types</td>
+<td>Expensive, laborious, low efficiency</td>
+</tr>
+<tr>
+<td>Meganucleases</td>
+<td>Homing endonucleases recognizing large DNA sequences</td>
+<td>Precise, less toxic than ZFNs</td>
+<td>Expensive and time-consuming to engineer</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="clinical-applications-of-gene-therapy">Clinical Applications of Gene Therapy</h3>
+<ul>
+<li><strong>Heart Disease</strong><ul>
+<li>Delivery of genes to improve angiogenesis (e.g., VEGF, FGF) and myocardial contractility.</li>
+</ul>
+</li>
+<li><strong>Diabetes Mellitus</strong><ul>
+<li>Gene constructs to convert non-insulin-producing cells into insulin-producing cells.</li>
+</ul>
+</li>
+<li><strong>Neurological Disorders</strong><ul>
+<li>Gene therapy for Parkinson’s, Alzheimer’s, spinal muscular atrophy, and autism spectrum disorder.</li>
+</ul>
+</li>
+<li><strong>Cancer</strong><ul>
+<li>Introduction of genes to induce cancer cell death or inhibit tumor growth.</li>
+</ul>
+</li>
+<li><strong>Autoimmune Diseases</strong><ul>
+<li>Delivery of genes to modulate immune response and reduce inflammation.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="advantages-and-disadvantages-of-gene-therapy">Advantages and Disadvantages of Gene Therapy</h3>
+<p><strong>Advantages:</strong></p>
+<ul>
+<li>Potential lifelong therapeutic effects.</li>
+<li>Can treat a wide range of genetic and acquired diseases.</li>
+<li>May prevent hereditary disease transmission (germline therapy).</li>
+<li>Can be combined with cell therapy.</li>
+</ul>
+<p><strong>Disadvantages:</strong></p>
+<ul>
+<li>Potential immune reactions.</li>
+<li>Off-target effects leading to new diseases or tumors.</li>
+<li>Transient effects and development of resistance.</li>
+<li>Ethical and legal concerns.</li>
+<li>High costs limit accessibility.</li>
+</ul>
+<hr>
+<h3 id="ethical-considerations-in-gene-therapy">Ethical Considerations in Gene Therapy</h3>
+<ul>
+<li>Involves deliberate genetic modification with potential heritable changes.</li>
+<li>Raises concerns about germline modifications affecting future generations.</li>
+<li>Balancing therapeutic benefits with moral and societal implications is essential.</li>
+</ul>
+<hr>
+<h3 id="future-perspectives">Future Perspectives</h3>
+<ul>
+<li><strong>Stem Cells</strong><ul>
+<li>Improved protocols and standardized production of patient-specific pluripotent lines.</li>
+<li>Enhanced understanding of stem cell physiology for drug screening and therapeutic use.</li>
+<li>Increased clinical trials essential for translating therapies from bench to bedside.</li>
+</ul>
+</li>
+<li><strong>Gene Therapy</strong><ul>
+<li>Improved gene transfer efficiency and sustained gene expression are priorities.</li>
+<li>Development of new resistance genes and immunotherapies.</li>
+<li>Use of homologous recombination for correcting inherited diseases.</li>
+<li>Continued integration with regenerative medicine approaches.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="key-insights">Key Insights</h3>
+<ul>
+<li><strong>Stem cells&#39; unique ability to self-renew and differentiate offers vast therapeutic potential but faces challenges like tumorigenesis and ethical concerns.</strong></li>
+<li><strong>Gene therapy is a promising but still largely experimental approach, requiring safe and efficient gene delivery methods and rigorous ethical oversight.</strong></li>
+<li><strong>Both fields are rapidly evolving and hold the promise of revolutionizing treatment for previously incurable diseases.</strong></li>
+</ul>
+<hr>
+<h3 id="keywords">Keywords</h3>
+<ul>
+<li>Stem cells, Embryonic stem cells, Adult stem cells, Induced pluripotent stem cells (iPSCs), Regenerative medicine, Gene therapy, Gene delivery, Viral vectors, Non-viral vectors, Gene editing, CRISPR-Cas9, TALENs, Zinc-finger nucleases, Meganucleases, Ethical concerns, Tumorigenesis, Autoimmune diseases, Cardiovascular diseases, Neurological disorders, Diabetes mellitus, Cancer therapy.</li>
+</ul>
+</div>
+<div class="bottom-buttons">
+    <button id="mainMenuBtn">🏠 Main Menu</button>
+    <button id="quizBtn">🎯 Play Quiz</button>
+    <button id="nextLessonBtn">➡ Next Lesson</button>
+</div>
+<script>
+
+// MAIN MENU BUTTON
+document.getElementById("mainMenuBtn").addEventListener("click", function(){
+    window.location.href = "index.html";
+});
+
+// PLAY QUIZ BUTTON
+document.getElementById("quizBtn").addEventListener("click", function(){
+    window.location.href = "biotechnology_quiz/stem_cell.html";
+});
+
+// NEXT LESSON BUTTON
+document.getElementById("nextLessonBtn").addEventListener("click", function(){
+    window.location.href = "Bioethics.html";
+});
+
+</script>
+</body>
+</html>

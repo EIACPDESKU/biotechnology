@@ -1,0 +1,568 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+
+    <!-- RESPONSIVE FOR ALL SCREEN TYPES -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- PAGE TITLE -->
+    <title>Animal Biotechnology Notes</title>
+
+    <!-- OPTIONAL GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- MathJax for LaTeX Rendering -->
+    <script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: {
+            fontCache: 'global'
+        }
+    };
+    </script>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+
+    <!-- CUSTOM CSS -->
+    <style>
+
+        /* GENERAL PAGE STYLE */
+        body{
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background: #f4f7fb;
+            color: #222;
+            text-align: justify;
+        }
+
+        /* CONTENT CONTAINER */
+        .container{
+            max-width: 1100px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* H3 SECTION STYLE */
+        h3{
+            padding: 12px 18px;
+            border-radius: 8px;
+            color: white;
+            margin-top: 35px;
+            font-size: 1.3rem;
+        }
+
+        /* DIFFERENT COLORS FOR EACH H3 */
+        h3:nth-of-type(5n+1){
+            background: #0077b6;
+        }
+
+        h3:nth-of-type(5n+2){
+            background: #9b2226;
+        }
+
+        h3:nth-of-type(5n+3){
+            background: #2a9d8f;
+        }
+
+        h3:nth-of-type(5n+4){
+            background: #6a4c93;
+        }
+
+        h3:nth-of-type(5n+5){
+            background: #e76f51;
+        }
+
+        /* H4 STYLE */
+        h4{
+            color: #0b4f6c;
+            margin-top: 20px;
+        }
+
+        /* TABLE STYLE */
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table th,
+        table td{
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        table th{
+            background: #0b4f6c;
+            color: white;
+        }
+
+        /* BUTTON CONTAINER */
+        .bottom-buttons{
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* BUTTON STYLE */
+        .bottom-buttons button{
+            padding: 14px 22px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* BUTTON COLORS */
+        #mainMenuBtn{
+            background: #0077b6;
+        }
+
+        #quizBtn{
+            background: #2a9d8f;
+        }
+
+        #nextLessonBtn{
+            background: #9b2226;
+        }
+
+        /* HOVER EFFECT */
+        .bottom-buttons button:hover{
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        /* LIST STYLE */
+        ul li{
+            margin-bottom: 10px;
+        }
+
+        /* IMAGE RESPONSIVE */
+        img{
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media screen and (max-width: 768px){
+
+            body{
+                padding: 10px;
+            }
+
+            .container{
+                padding: 15px;
+            }
+
+            h3{
+                font-size: 1.1rem;
+            }
+
+            table{
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+
+            .bottom-buttons{
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .bottom-buttons button{
+                width: 100%;
+            }
+        }
+
+        @media screen and (max-width: 480px){
+
+            body{
+                font-size: 15px;
+            }
+
+            h3{
+                font-size: 1rem;
+                padding: 10px;
+            }
+
+            .bottom-buttons button{
+                font-size: 0.95rem;
+                padding: 12px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+<div class="container">
+<p>This chapter provides a comprehensive overview of <strong>animal biotechnology</strong>, focusing on the principles and applications of <strong>animal cell culture</strong>, gene transfer techniques, and ethical considerations in biomedical research. It covers the historical background, cell culture methodologies, gene transfer methods, applications, and regulatory frameworks essential for advancing research and therapeutic interventions.</p>
+<hr>
+<h3 id="1-introduction-to-animal-biotechnology">1. Introduction to Animal Biotechnology</h3>
+<ul>
+<li><strong>Animal biotechnology</strong> aims to understand animal cell structure and function, emphasizing <strong>in vitro cell proliferation and differentiation</strong>.</li>
+<li>Cell culture is foundational for fields like <strong>stem cell research, gene therapy, drug discovery, and pharmacy</strong>.</li>
+<li>Advances in <strong>transfection techniques</strong> have expanded possibilities for <strong>gene transfer</strong>, offering potential for disease management.</li>
+<li>Ethical concerns persist, but growing awareness facilitates broader societal benefits.</li>
+</ul>
+<hr>
+<h3 id="2-historical-development-of-tissue-culture">2. Historical Development of Tissue Culture</h3>
+<ul>
+<li><strong>Tissue culture</strong> originated with culturing small tissue fragments, allowing cells to migrate, divide, and grow.</li>
+<li>Early pioneers:<ul>
+<li><strong>Rudolf Virchow</strong> linked pathology to cellular changes.</li>
+<li><strong>Wilhelm Roux (1885)</strong> maintained chicken embryo nerve fibers alive in salt broth.</li>
+<li><strong>Paul Ehrlich (1895)</strong> propagated mouse tumor cells in vivo.</li>
+<li><strong>Ross Harrison (1907)</strong> cultured frog spinal cords in vitro, pioneering nerve fiber proliferation studies.</li>
+</ul>
+</li>
+<li><strong>Alexis Carrel (1912)</strong> introduced aseptic methods and cultivated embryonic chicken cells, proposing cells could live indefinitely in culture—a view later disproved.</li>
+</ul>
+<hr>
+<h3 id="3-life-span-of-cells-in-culture-the-hayflick-limit">3. Life Span of Cells in Culture: The Hayflick Limit</h3>
+<ul>
+<li><strong>Hayflick and Moorhead (1961)</strong> showed normal human cells have a <strong>limited capacity to divide</strong>, entering senescence after approximately 50 divisions (Hayflick Limit).</li>
+<li>This contradicted earlier beliefs of cellular immortality (Carrel).</li>
+<li>Cellular aging theories include:<ul>
+<li><strong>Telomere shortening</strong> (Nobel Prize 2009)</li>
+<li><strong>Genomic damage</strong></li>
+<li><strong>Mitogenic and proliferation signals</strong></li>
+<li><strong>Epigenomic damage</strong></li>
+<li><strong>Tumor suppressor activation</strong></li>
+</ul>
+</li>
+<li>Aging mechanisms protect against cancer but can also promote tissue dysfunction.</li>
+<li>Understanding these processes is critical for developmental biology and cancer research.</li>
+</ul>
+<hr>
+<h3 id="4-types-of-cultures-primary-cell-lines-and-continuous-cell-lines">4. Types of Cultures: Primary, Cell Lines, and Continuous Cell Lines</h3>
+<ul>
+<li><strong>Primary culture</strong>: Cells directly derived from tissue explants; heterogeneous and finite in lifespan.</li>
+<li><strong>Cell line (secondary culture)</strong>: Derived after passaging primary cultures, more homogeneous.</li>
+<li><strong>Continuous cell line</strong>: Phenotypically transformed or immortalized cells capable of indefinite proliferation.</li>
+<li><strong>Monolayer culture</strong>: Cells attach and spread on substrates; typical for normal cells except hematopoietic types.</li>
+<li><strong>Suspension culture</strong>: Cells proliferate without attachment; typical for hematopoietic and transformed cells.</li>
+<li><strong>HeLa cells</strong>: First continuous human cell line, established mid-20th century, pivotal in rapid tissue culture development.</li>
+</ul>
+<hr>
+<h3 id="5-methods-of-cell-culture">5. Methods of Cell Culture</h3>
+<h4 id="5-1-suspension-culture">5.1 Suspension Culture</h4>
+<ul>
+<li>Tissue is enzymatically dissociated (commonly using <strong>trypsin</strong>) into single cells.</li>
+<li>Cells are seeded into culture vessels, sometimes coated with <strong>fibronectin</strong> to aid adhesion.</li>
+<li>Incubated at <strong>37°C with 5% $CO_2$</strong> in specialized incubators.</li>
+</ul>
+<h4 id="5-2-explant-culture">5.2 Explant Culture</h4>
+<ul>
+<li>Tissue is chopped into small pieces (~2mm × 2mm) and placed in culture vessels.</li>
+<li>Explants adhere and cells migrate out over time.</li>
+<li>Media volume is initially low to prevent floating, increased gradually.</li>
+<li>Fibronectin coating may enhance adherence.</li>
+</ul>
+<h4 id="5-3-feeder-layer-culture">5.3 Feeder Layer Culture</h4>
+<ul>
+<li>A layer of <strong>growth-arrested cells</strong> (e.g., 3T3 mouse fibroblast treated with mitomycin C or gamma irradiation) supports growth of target cells.</li>
+<li>Target cells are seeded on this feeder layer to promote expansion.</li>
+</ul>
+<hr>
+<h3 id="6-cell-culture-maintenance-subculturing-and-split-ratio">6. Cell Culture Maintenance: Subculturing and Split Ratio</h3>
+<ul>
+<li>Cells grow through lag, log, and plateau phases.</li>
+<li>Subculturing (passaging) is done when cells reach about <strong>80% confluence</strong> to maintain proliferation.</li>
+<li>Adherent cells are detached via enzymatic treatment (trypsin-EDTA) or mechanical means.</li>
+<li>Cells are counted and reseeded at optimal densities (e.g., 10,000 cells/cm$^2$).</li>
+<li>Split ratios indicate division of culture into multiple vessels (e.g., 1:2, 1:3).</li>
+</ul>
+<hr>
+<h3 id="7-senescence-in-cell-culture">7. Senescence in Cell Culture</h3>
+<ul>
+<li>Normal cells have <strong>finite population doublings</strong> due to <strong>telomere shortening</strong>, leading to senescence.</li>
+<li>Exceptions include <strong>germ cells, stem cells</strong>, and <strong>transformed cells</strong>, which express <strong>telomerase</strong>, allowing extended or infinite proliferation.</li>
+</ul>
+<hr>
+<h3 id="8-cell-culture-media">8. Cell Culture Media</h3>
+<table>
+<thead>
+<tr>
+<th>Media Type</th>
+<th>Examples</th>
+<th>Uses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Natural Media</td>
+<td>Plasma, serum, lymph, tissue extracts</td>
+<td>Support growth with biological fluids</td>
+</tr>
+<tr>
+<td>Artificial Media</td>
+<td>Balanced salt solutions (PBS, DMEM, MEM)</td>
+<td>Basis for complex and serum-free media</td>
+</tr>
+<tr>
+<td>Complex Media</td>
+<td>RPMI-1640, IMDM</td>
+<td>Support broad mammalian cell types</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Media choice often empirical, influenced by previous studies.</li>
+<li>Serum media are popular due to cost-effectiveness and versatility.</li>
+<li>Serum-free media offer selectivity and ease of purification but are more expensive and cell-type specific.</li>
+<li>Industrial-scale bioprocesses increasingly use serum-free media for safety and purity.</li>
+</ul>
+<hr>
+<h3 id="9-common-cell-lines-and-recommended-growth-media">9. Common Cell Lines and Recommended Growth Media</h3>
+<table>
+<thead>
+<tr>
+<th>Cell Line</th>
+<th>Morphology</th>
+<th>Species</th>
+<th>Medium Composition</th>
+<th>Applications</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HeLa BE</td>
+<td>Epithelial</td>
+<td>Human</td>
+<td>MEM + 2 mM Glutamine + 10% FBS + 1% NEAA</td>
+<td>Tumorigenicity, virus studies</td>
+</tr>
+<tr>
+<td>HL60</td>
+<td>Lymphoblast</td>
+<td>Human</td>
+<td>RPMI 1640 + 2 mM Glutamine + 10-20% FBS</td>
+<td>Differentiation studies</td>
+</tr>
+<tr>
+<td>3T3 clone A31</td>
+<td>Fibroblast</td>
+<td>Mouse</td>
+<td>DMEM + 2 mM Glutamine + 5% NBCS + 5% FBS</td>
+<td>Tumorigenicity, virus studies</td>
+</tr>
+<tr>
+<td>COS-7</td>
+<td>Fibroblast</td>
+<td>Monkey</td>
+<td>DMEM + 2 mM Glutamine + 10% FBS</td>
+<td>Gene expression, virus replication</td>
+</tr>
+<tr>
+<td>CHO</td>
+<td>Epithelial</td>
+<td>Hamster</td>
+<td>Ham’s F12 + 2 mM Glutamine + 10% FBS</td>
+<td>Nutritional, gene expression</td>
+</tr>
+<tr>
+<td>HEK 293</td>
+<td>Epithelial</td>
+<td>Human</td>
+<td>EMEM + 2 mM Glutamine + 1% NEAA + 10% FBS</td>
+<td>Transformation studies</td>
+</tr>
+<tr>
+<td>HUVEC</td>
+<td>Endothelial</td>
+<td>Human</td>
+<td>F-12 K + 10% FBS + 100 µg/ml Heparin</td>
+<td>Angiogenesis studies</td>
+</tr>
+<tr>
+<td>Jurkat</td>
+<td>Lymphoblast</td>
+<td>Human</td>
+<td>RPMI-1640 + 10% FBS</td>
+<td>Signaling studies</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="10-decontaminating-cultures-with-antibiotics-and-antimycotics">10. Decontaminating Cultures with Antibiotics and Antimycotics</h3>
+<ul>
+<li>Contaminated cultures must be isolated to prevent spread.</li>
+<li>Identification of contaminant type is critical (bacteria, fungi, mycoplasma, yeast).</li>
+<li>Dose-response tests ensure antibiotics do not harm host cells.</li>
+<li>Clean incubators and laminar hoods regularly; check HEPA filters.</li>
+</ul>
+<hr>
+<h3 id="11-applications-of-cell-culture">11. Applications of Cell Culture</h3>
+<ul>
+<li><strong>Model systems</strong> for drug screening, toxicity, cancer research, developmental biology.</li>
+<li><strong>Cell-based manufacturing</strong>: production of viruses, proteins, hormones, and therapeutic cells.</li>
+<li><strong>Genetic engineering</strong>: studying gene function, producing modified traits.</li>
+<li><strong>Gene therapy</strong>: correcting genetic defects ex vivo or in vivo.</li>
+<li><strong>Intracellular activity studies</strong>: receptor translocation, signal transduction.</li>
+<li><strong>Environmental interaction</strong>: nutrition, infection, carcinogenesis, ligand-receptor binding.</li>
+</ul>
+<hr>
+<h3 id="12-cryopreservation-and-thawing-of-cultured-cells">12. Cryopreservation and Thawing of Cultured Cells</h3>
+<ul>
+<li>Cells are cryopreserved to prevent genetic drift, senescence, contamination, and experimental loss.</li>
+<li>Typical cryopreservation media contains <strong>10% DMSO, 70% FBS, 20% DMEM-LG</strong>.</li>
+<li>Cells frozen at a controlled rate of approximately <strong>1°C/min</strong> before storage in liquid nitrogen (-196°C).</li>
+<li>Thawing involves rapid warming at 37°C, gradual media addition, centrifugation, and re-culturing.</li>
+</ul>
+<hr>
+<h3 id="13-methods-of-gene-transfer">13. Methods of Gene Transfer</h3>
+<table>
+<thead>
+<tr>
+<th>Method Type</th>
+<th>Technique</th>
+<th>Description &amp; Use Cases</th>
+<th>Efficiency/Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chemical</td>
+<td>DEAE-Dextran</td>
+<td>Polycationic polymer forms complexes with DNA, enabling endocytosis; suitable for transient transfections</td>
+<td>~10% efficiency; simple, inexpensive</td>
+</tr>
+<tr>
+<td>Chemical</td>
+<td>Calcium Phosphate</td>
+<td>DNA-calcium phosphate precipitates taken up by cells; used for transient and stable transformations</td>
+<td>Widely used, inexpensive</td>
+</tr>
+<tr>
+<td>Chemical</td>
+<td>Lipofection</td>
+<td>Liposomes fuse with cell membranes to deliver DNA directly</td>
+<td>Efficient, less toxic</td>
+</tr>
+<tr>
+<td>Physical</td>
+<td>Microinjection</td>
+<td>Direct injection of DNA into cells using fine glass needles</td>
+<td>Precise control, high efficiency</td>
+</tr>
+<tr>
+<td>Physical</td>
+<td>Electroporation</td>
+<td>Electric pulse creates membrane pores allowing DNA entry</td>
+<td>Rapid pore formation and resealing</td>
+</tr>
+<tr>
+<td>Physical</td>
+<td>Gene Gun</td>
+<td>DNA-coated microprojectiles physically penetrate cells</td>
+<td>Useful for hard-to-transfect cells</td>
+</tr>
+<tr>
+<td>Viral Vectors</td>
+<td>Retroviral vectors</td>
+<td>RNA virus integrates into host genome via reverse transcription and integrase</td>
+<td>Stable integration, transduces dividing cells</td>
+</tr>
+<tr>
+<td>Viral Vectors</td>
+<td>Lentiviral vectors (complex retroviruses)</td>
+<td>Encode accessory proteins enhancing transcription and replication; can transduce non-dividing cells</td>
+<td>Stable, self-inactivating particles</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="14-viral-vectors-in-gene-therapy">14. Viral Vectors in Gene Therapy</h3>
+<ul>
+<li>Retroviruses contain RNA; upon infection, RNA is reverse-transcribed into DNA and integrated into host genome.</li>
+<li>Genes encoding <strong>gag, pol, env</strong> proteins form viral structure and enzymatic machinery.</li>
+<li>Lentiviruses are complex retroviruses with accessory proteins (Rev, Tat, Vpu, Vif, Vpr, Nef) regulating gene expression and viral replication.</li>
+<li>Gene therapy involves either:<ul>
+<li><strong>Ex vivo</strong>: cells removed, modified, and reintroduced.</li>
+<li><strong>In vivo</strong>: direct delivery of genetic material into the patient.</li>
+</ul>
+</li>
+<li>Ideal vectors should:<ul>
+<li>Infect high numbers of cells.</li>
+<li>Transduce dividing and non-dividing cells.</li>
+<li>Integrate site-specifically.</li>
+<li>Allow controlled gene expression.</li>
+<li>Target specific cell types.</li>
+</ul>
+</li>
+<li>Retroviral/lentiviral vectors are made replication-defective for safety.</li>
+<li>Risks include <strong>insertional mutagenesis</strong> causing cancer, as seen in some SCID trials.</li>
+<li>Improved vector designs and site-directed integration aim to mitigate risks.</li>
+</ul>
+<hr>
+<h3 id="15-ethical-considerations-in-biomedical-research">15. Ethical Considerations in Biomedical Research</h3>
+<ul>
+<li>Biomedical research involves living subjects, raising ethical concerns.</li>
+<li>Regulatory bodies oversee:<ul>
+<li><strong>Preclinical animal research</strong></li>
+<li><strong>Recombinant DNA research</strong></li>
+<li><strong>Clinical trials with human subjects</strong></li>
+<li><strong>Stem cell and embryo research</strong></li>
+</ul>
+</li>
+<li>Ethics are based on justified principles, legal frameworks, and societal trust—not personal beliefs.</li>
+<li>Major institutional ethics committees include:<ul>
+<li><strong>Institutional Animal Ethics Committee (IAEC)</strong>: Regulates animal research.</li>
+<li><strong>Institutional Biosafety Committee (IBC)</strong>: Oversees recombinant DNA and bio-containment.</li>
+<li><strong>Institutional Ethics Committee for Stem Cell Research (IEC-SCR)</strong>: Governs stem cell research.</li>
+<li><strong>Institutional Human Ethics Committees</strong>: Approve clinical trials involving humans.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="key-insights">Key Insights</h3>
+<ul>
+<li><strong>Animal cell culture</strong> is indispensable for modern biotechnology and medicine.</li>
+<li><strong>Hayflick limit</strong> defines cellular lifespan and aging mechanisms in vitro.</li>
+<li>Cell culture methods vary depending on tissue type and research goals.</li>
+<li>Media selection is critical; serum-free media offer advantages but cost and specificity limit use.</li>
+<li>Gene transfer techniques have evolved from chemical to viral vectors, each with unique benefits and risks.</li>
+<li>Ethical oversight ensures responsible research involving animals, human subjects, and recombinant DNA.</li>
+</ul>
+</div>
+<div class="bottom-buttons">
+    <button id="mainMenuBtn">🏠 Main Menu</button>
+    <button id="quizBtn">🎯 Play Quiz</button>
+    <button id="nextLessonBtn">➡ Next Lesson</button>
+</div>
+<script>
+
+// MAIN MENU BUTTON
+document.getElementById("mainMenuBtn").addEventListener("click", function(){
+    window.location.href = "index.html";
+});
+
+// PLAY QUIZ BUTTON
+document.getElementById("quizBtn").addEventListener("click", function(){
+    window.location.href = "biotechnology_quiz/animal_biotechnology.html";
+});
+
+// NEXT LESSON BUTTON
+document.getElementById("nextLessonBtn").addEventListener("click", function(){
+    window.location.href = "Environmental_biotechnology.html";
+});
+
+</script>
+</body>
+</html>

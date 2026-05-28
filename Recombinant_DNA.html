@@ -1,0 +1,688 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+
+    <!-- RESPONSIVE FOR ALL SCREEN TYPES -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- PAGE TITLE -->
+    <title>Recombinant DNA</title>
+
+    <!-- OPTIONAL GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- MathJax for LaTeX Rendering -->
+    <script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: {
+            fontCache: 'global'
+        }
+    };
+    </script>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+
+    <!-- CUSTOM CSS -->
+    <style>
+
+        /* GENERAL PAGE STYLE */
+        body{
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background: #f4f7fb;
+            color: #222;
+            text-align: justify;
+        }
+
+        /* CONTENT CONTAINER */
+        .container{
+            max-width: 1100px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* H3 SECTION STYLE */
+        h3{
+            padding: 12px 18px;
+            border-radius: 8px;
+            color: white;
+            margin-top: 35px;
+            font-size: 1.3rem;
+        }
+
+        /* DIFFERENT COLORS FOR EACH H3 */
+        h3:nth-of-type(5n+1){
+            background: #0077b6;
+        }
+
+        h3:nth-of-type(5n+2){
+            background: #9b2226;
+        }
+
+        h3:nth-of-type(5n+3){
+            background: #2a9d8f;
+        }
+
+        h3:nth-of-type(5n+4){
+            background: #6a4c93;
+        }
+
+        h3:nth-of-type(5n+5){
+            background: #e76f51;
+        }
+
+        /* H4 STYLE */
+        h4{
+            color: #0b4f6c;
+            margin-top: 20px;
+        }
+
+        /* TABLE STYLE */
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table th,
+        table td{
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        table th{
+            background: #0b4f6c;
+            color: white;
+        }
+
+        /* BUTTON CONTAINER */
+        .bottom-buttons{
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* BUTTON STYLE */
+        .bottom-buttons button{
+            padding: 14px 22px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* BUTTON COLORS */
+        #mainMenuBtn{
+            background: #0077b6;
+        }
+
+        #quizBtn{
+            background: #2a9d8f;
+        }
+
+        #nextLessonBtn{
+            background: #9b2226;
+        }
+
+        /* HOVER EFFECT */
+        .bottom-buttons button:hover{
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        /* LIST STYLE */
+        ul li{
+            margin-bottom: 10px;
+        }
+
+        /* IMAGE RESPONSIVE */
+        img{
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media screen and (max-width: 768px){
+
+            body{
+                padding: 10px;
+            }
+
+            .container{
+                padding: 15px;
+            }
+
+            h3{
+                font-size: 1.1rem;
+            }
+
+            table{
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+
+            .bottom-buttons{
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .bottom-buttons button{
+                width: 100%;
+            }
+        }
+
+        @media screen and (max-width: 480px){
+
+            body{
+                font-size: 15px;
+            }
+
+            h3{
+                font-size: 1rem;
+                padding: 10px;
+            }
+
+            .bottom-buttons button{
+                font-size: 0.95rem;
+                padding: 12px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+<div class="container">
+<p>This chapter provides a comprehensive overview of recombinant DNA technology, detailing fundamental concepts of genes, DNA modifying enzymes, vectors, gene libraries, sequencing methods, gene expression analysis, gene delivery methods, mutagenesis, and applications in transgenic organisms. The content is structured to help students understand the molecular basis of genetic engineering and the techniques involved in manipulating genetic material for research and practical applications.</p>
+<hr>
+<h3 id="1-concept-of-gene">1. Concept of Gene</h3>
+<ul>
+<li><strong>Gene</strong>: The basic unit of genetic information transcribed into RNA and translated into protein.</li>
+<li><strong>Location</strong>: Genes reside on chromosomes at specific loci.</li>
+<li><strong>Types</strong>:<ul>
+<li><strong>Structural genes</strong>: Code for proteins or RNAs involved in metabolism (e.g., enzymes, transporters).</li>
+<li><strong>Regulatory genes</strong>: Code for proteins that control the expression of structural genes.</li>
+</ul>
+</li>
+<li><strong>Regulatory sequences</strong> include promoters (start transcription), transcriptional units, and upstream/downstream elements controlling gene expression.</li>
+<li>The <strong>human genome</strong> contains approximately 25,000 protein-coding genes.</li>
+<li><strong>Alleles</strong>: Different forms of the same gene producing phenotypic variation.</li>
+</ul>
+<h4 id="gene-structure-in-prokaryotes-and-eukaryotes">Gene Structure in Prokaryotes and Eukaryotes</h4>
+<ul>
+<li><strong>Prokaryotes</strong>: Genes are organized in operons (e.g., lac operon) comprising multiple structural genes controlled by a single promoter and operator.<ul>
+<li>Lac operon genes:<ul>
+<li>Regulatory gene $i$: codes for repressor protein.</li>
+<li>$z$ gene: codes for beta-galactosidase.</li>
+<li>$y$ gene: codes for permease.</li>
+<li>$a$ gene: codes for transacetylase.</li>
+</ul>
+</li>
+<li>Lactose acts as an inducer, binding the repressor and allowing transcription.</li>
+</ul>
+</li>
+<li><strong>Eukaryotes</strong>: Gene regulation involves activators and repressors binding specific DNA sequences; transcription occurs in the nucleus, translation in the cytoplasm. Expression is regulated by factors like catabolite activator protein and lac repressor responding to glucose and lactose levels.</li>
+</ul>
+<hr>
+<h3 id="2-dna-modifying-enzymes">2. DNA Modifying Enzymes</h3>
+<p>These enzymes maintain genome integrity by repair and modification:</p>
+<table>
+<thead>
+<tr>
+<th>Enzyme Type</th>
+<th>Function</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Nucleases</strong></td>
+<td>Hydrolyze phosphodiester bonds; create 3’-OH and 5’-P ends.</td>
+<td>Endonuclease (EcoRI, BamHI), Exonuclease (ExoI, ExoII)</td>
+</tr>
+<tr>
+<td><strong>Restriction enzymes</strong></td>
+<td>Cleave DNA at specific recognition sites (restriction sites), often palindromic sequences.</td>
+<td>Type I, II, III restriction endonucleases</td>
+</tr>
+<tr>
+<td><strong>DNA polymerase</strong></td>
+<td>Synthesizes complementary DNA strands; fills gaps.</td>
+<td>DNA polymerase I (cloning), Taq polymerase (PCR)</td>
+</tr>
+<tr>
+<td><strong>Ligase</strong></td>
+<td>Joins DNA fragments by forming phosphodiester bonds; requires ATP or NAD+.</td>
+<td>DNA ligase</td>
+</tr>
+<tr>
+<td><strong>Alkaline phosphatase</strong></td>
+<td>Removes 5’ phosphate groups to prevent DNA circularization.</td>
+<td>Alkaline phosphatase</td>
+</tr>
+<tr>
+<td><strong>End modification enzymes</strong></td>
+<td>Modify DNA ends, e.g., Terminal Deoxynucleotidyl Transferase (Tdt) adds nucleotides at 3’ ends.</td>
+<td>Tdt</td>
+</tr>
+<tr>
+<td><strong>Polynucleotide kinase</strong></td>
+<td>Adds phosphate groups at 5’ ends, typically for end-labeling DNA.</td>
+<td>Polynucleotide kinase</td>
+</tr>
+</tbody>
+</table>
+<h4 id="classification-of-restriction-endonucleases-">Classification of Restriction Endonucleases:</h4>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Recognition &amp; Cleavage Characteristics</th>
+<th>Requirements</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Type I</strong></td>
+<td>Restriction and modification in one enzyme; cleaves ~1000 bp away from recognition site; asymmetrical recognition site</td>
+<td>Requires SAM, ATP, Mg$^{2+}$</td>
+</tr>
+<tr>
+<td><strong>Type II</strong></td>
+<td>Separate enzymes for restriction and modification; cleaves at recognition site; recognizes palindromic sequences</td>
+<td>Requires Mg$^{2+}$, no ATP needed</td>
+</tr>
+<tr>
+<td><strong>Type III</strong></td>
+<td>Recognizes and methylates same site; cleaves 24-26 bp away on one strand; requires two opposite sites for double-strand cleavage</td>
+<td>Requires Mg$^{2+}$, ATP</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="3-vectors-in-recombinant-dna-technology">3. Vectors in Recombinant DNA Technology</h3>
+<ul>
+<li><strong>Vector</strong>: DNA molecule used to carry foreign DNA into a host cell, capable of replication.</li>
+<li><strong>Types</strong>:<ul>
+<li><strong>Cloning vectors</strong>: For DNA cloning.</li>
+<li><strong>Expression vectors</strong>: For transcription and translation of inserted DNA.</li>
+</ul>
+</li>
+<li><strong>Essential vector properties</strong>:<ul>
+<li>Origin of replication ($ori$) for autonomous replication.</li>
+<li>Small size for ease of handling.</li>
+<li>Selectable markers for identification.</li>
+<li>Unique restriction sites for DNA insertion.</li>
+</ul>
+</li>
+</ul>
+<h4 id="types-of-cloning-vectors-">Types of Cloning Vectors:</h4>
+<table>
+<thead>
+<tr>
+<th>Vector Type</th>
+<th>Description</th>
+<th>Typical Insert Size</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Plasmids</strong></td>
+<td>Circular, double-stranded DNA; naturally occurring in bacteria; often harbor antibiotic resistance genes.</td>
+<td>Few kb to &gt;100 kb</td>
+</tr>
+<tr>
+<td><strong>Bacteriophages</strong></td>
+<td>Viruses infecting bacteria; types include λ (lambda), M13; used for efficient DNA cloning.</td>
+<td>λ phage: up to 20 kb</td>
+</tr>
+<tr>
+<td><strong>Cosmids</strong></td>
+<td>Hybrid vectors combining plasmid and λ phage cos sites; accommodate ~45 kb inserts.</td>
+<td>~45 kb</td>
+</tr>
+<tr>
+<td><strong>Yeast Artificial Chromosomes (YAC)</strong></td>
+<td>Large DNA fragments (&gt;1 Mb); contain telomeres, centromeres, and replication origins; shuttle vectors between yeast and bacteria.</td>
+<td>&gt;1 Mb</td>
+</tr>
+<tr>
+<td><strong>Bacterial Artificial Chromosomes (BAC)</strong></td>
+<td>Based on E.coli fertility factor; stable propagation; accommodates 300-350 kb inserts.</td>
+<td>300-350 kb</td>
+</tr>
+<tr>
+<td><strong>P1 Artificial Chromosomes (PAC)</strong></td>
+<td>Derived from P1 phage; circular; clone large DNA fragments.</td>
+<td><em>Not specified</em></td>
+</tr>
+<tr>
+<td><strong>Mammalian Artificial Chromosomes (MAC)</strong></td>
+<td>For gene therapy; can carry 1-10 Mb DNA; stable over many generations.</td>
+<td>1-10 Mb</td>
+</tr>
+<tr>
+<td><strong>Vectors for Plants</strong></td>
+<td>Derived from <em>Agrobacterium</em> Ti and Ri plasmids; used in plant genetic engineering.</td>
+<td><em>Not specified</em></td>
+</tr>
+</tbody>
+</table>
+<h4 id="special-vector-techniques-">Special Vector Techniques:</h4>
+<ul>
+<li><strong>TOPO Cloning</strong>: Uses DNA topoisomerase I bound to vector ends to ligate DNA fragments without ligase.</li>
+<li><strong>Plant Vectors</strong>: Ti plasmid contains $ori$, T-DNA, vir genes, and opine catabolism region.</li>
+</ul>
+<hr>
+<h3 id="4-gene-libraries">4. Gene Libraries</h3>
+<ul>
+<li><strong>Genomic Library</strong>: Collection of cloned DNA fragments representing an organism’s entire genome including coding and non-coding regions.</li>
+<li><strong>cDNA Library</strong>: Collection of cloned DNA complementary to mRNA, representing only expressed genes (no introns).</li>
+</ul>
+<h4 id="preparation-steps-for-genomic-library-">Preparation Steps for Genomic Library:</h4>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Isolation of Genomic DNA</td>
+<td>Cell lysis, protease digestion, phenol-chloroform extraction, DNA precipitation, gel analysis</td>
+</tr>
+<tr>
+<td>Fragment Generation</td>
+<td>DNA digestion with restriction enzymes (e.g., EcoRI, BamHI)</td>
+</tr>
+<tr>
+<td>Cloning into Vector</td>
+<td>Ligation of DNA fragments into suitable vectors</td>
+</tr>
+<tr>
+<td>Transformation</td>
+<td>Introduction of recombinant DNA into host cells</td>
+</tr>
+</tbody>
+</table>
+<h4 id="preparation-steps-for-cdna-library-">Preparation Steps for cDNA Library:</h4>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Isolation of mRNA</td>
+<td>Binding of mRNA to poly-T beads, washing, elution, purity check</td>
+</tr>
+<tr>
+<td>Synthesis of cDNA</td>
+<td>Reverse transcription using oligo dT primers, RNA hydrolysis, second strand synthesis</td>
+</tr>
+<tr>
+<td>Cloning and Transformation</td>
+<td>Ligation into vectors and host transformation</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="5-screening-for-cloned-dna">5. Screening for Cloned DNA</h3>
+<ul>
+<li><strong>DNA Hybridization</strong>: Using complementary probes to identify desired sequences.</li>
+<li><strong>Immunological Screening</strong>: Using antibodies to detect protein expressed by clones.</li>
+<li><strong>Enzymatic Screening</strong>: Detects clones expressing enzymes with known activity.</li>
+</ul>
+<hr>
+<h3 id="6-dna-sequencing">6. DNA Sequencing</h3>
+<ul>
+<li><strong>Purpose</strong>: Determine the nucleotide sequence of DNA.</li>
+<li><strong>Methods</strong>:<ul>
+<li><strong>Maxam-Gilbert</strong>: Chemical modification and cleavage at specific bases.</li>
+<li><strong>Sanger (Chain-Termination)</strong>: Uses ddNTPs to terminate DNA synthesis; fragments separated by size.</li>
+<li><strong>Dye-Terminator</strong>: Fluorescently labeled ddNTPs for single-reaction sequencing.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Applications</strong>:</p>
+<ul>
+<li>Study protein structure/function.</li>
+<li>Mutation detection.</li>
+<li>Kinship analysis.</li>
+<li>DNA fingerprinting.</li>
+</ul>
+<hr>
+<h3 id="7-gene-mapping">7. Gene Mapping</h3>
+<ul>
+<li><strong>Goal</strong>: Identify gene locus and distances between genes.</li>
+<li><strong>Types</strong>:<ul>
+<li><strong>Genetic mapping</strong>: Based on recombination frequencies.</li>
+<li><strong>Physical mapping</strong>: Based on DNA fragment co-occurrence and physical measurement.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="8-high-throughput-sequencing-hts-and-next-generation-sequencing-ngs-">8. High Throughput Sequencing (HTS) and Next Generation Sequencing (NGS)</h3>
+<ul>
+<li><strong>HTS</strong>: Simultaneous sequencing of millions of DNA molecules.</li>
+<li><strong>NGS</strong>: Massively parallel sequencing; enables comprehensive genetic variation analysis.</li>
+<li><strong>Applications</strong>: Whole-genome sequencing, exome sequencing, targeted sequencing, metagenomics, epigenetics, RNA sequencing.</li>
+</ul>
+<p><strong>Advantages</strong>:</p>
+<ul>
+<li>No prior genome knowledge needed.</li>
+<li>Cost-effective, fast.</li>
+<li>Higher accuracy and sensitivity than Sanger sequencing.</li>
+</ul>
+<hr>
+<h3 id="9-polymerase-chain-reaction-pcr-">9. Polymerase Chain Reaction (PCR)</h3>
+<ul>
+<li><strong>Definition</strong>: In vitro amplification of specific DNA fragments.</li>
+<li><strong>Components</strong>: DNA template, primers, Taq polymerase, dNTPs, buffers, Mg$^{2+}$.</li>
+<li><strong>Steps</strong>:<ul>
+<li>Denaturation: DNA strands separate at ~94°C.</li>
+<li>Annealing: Primers bind at 50-65°C.</li>
+<li>Extension: DNA polymerase synthesizes new strands at 70-72°C.</li>
+</ul>
+</li>
+</ul>
+<h4 id="types-of-pcr-">Types of PCR:</h4>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Real-time PCR (qPCR)</td>
+<td>Measures amplification in real-time using fluorescent probes (e.g., TaqMan, SYBR Green).</td>
+</tr>
+<tr>
+<td>RT-PCR</td>
+<td>Converts RNA to cDNA, then amplifies DNA; used for gene expression analysis.</td>
+</tr>
+<tr>
+<td>Multiplex PCR</td>
+<td>Amplifies multiple targets simultaneously using multiple primer sets.</td>
+</tr>
+<tr>
+<td>Hot Start PCR</td>
+<td>Prevents nonspecific amplification by activating Taq polymerase at elevated temperatures.</td>
+</tr>
+<tr>
+<td>Nested PCR</td>
+<td>Two successive PCR runs with internal primers to increase specificity.</td>
+</tr>
+<tr>
+<td>Asymmetric PCR</td>
+<td>Amplifies one DNA strand preferentially, useful for sequencing and probes.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="10-analysis-of-gene-expression">10. Analysis of Gene Expression</h3>
+<ul>
+<li><strong>Techniques</strong>:<ul>
+<li>Northern blotting: Detects specific RNA transcripts.</li>
+<li>Real-time PCR: Quantitative gene expression measurement.</li>
+<li>Microarray analysis: Measures expression of thousands of genes simultaneously using DNA probes on chips.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="11-introduction-of-recombinant-dna-into-host-cells">11. Introduction of Recombinant DNA into Host Cells</h3>
+<ul>
+<li><strong>Methods</strong>:</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Method Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Physical methods</td>
+<td>Electroporation, microinjection, gene gun, magnetofection, impalefection, sonication</td>
+</tr>
+<tr>
+<td>Chemical methods</td>
+<td>Liposome-mediated, calcium phosphate, DEAE-Dextran, polyethylene glycol-mediated transfer</td>
+</tr>
+<tr>
+<td>Biological methods</td>
+<td>Transfection (non-viral), transformation (uptake of DNA), transduction (bacteriophage-mediated)</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="12-knockout-mice">12. Knockout Mice</h3>
+<ul>
+<li>Genetically engineered mice with specific genes inactivated.</li>
+<li>Used to study gene function by observing effects of gene loss.</li>
+<li>Knockout involves replacing target gene with drug resistance marker and relies on cellular recombination.</li>
+</ul>
+<hr>
+<h3 id="13-cloning">13. Cloning</h3>
+<ul>
+<li><strong>Types</strong>:<ul>
+<li>Gene cloning: Copies of DNA segments.</li>
+<li>Reproductive cloning: Copies of whole animals.</li>
+<li>Therapeutic cloning: Studies gene function and produces biologically important molecules.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="14-mutagenesis">14. Mutagenesis</h3>
+<ul>
+<li>Process to induce mutations to alter gene function.</li>
+<li>Methods include natural, chemical, and biological (transposon) mutagenesis.</li>
+</ul>
+<h4 id="transposon-mutagenesis-systems-">Transposon Mutagenesis Systems:</h4>
+<table>
+<thead>
+<tr>
+<th>System</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tn5</td>
+<td>Bacterial composite transposon flanked by insertion sequences; used for targeted mutation.</td>
+</tr>
+<tr>
+<td>Sleeping Beauty</td>
+<td>Non-viral vector to insert gene cassettes into vertebrate genomes.</td>
+</tr>
+</tbody>
+</table>
+<h4 id="site-directed-mutagenesis">Site-directed Mutagenesis</h4>
+<ul>
+<li>Introduces specific mutations using synthetic primers.</li>
+<li>Methods include PCR-based, whole plasmid, in vivo, and CRISPR.</li>
+<li>Applications: Protein engineering, gene function studies, SNP screening, gene editing.</li>
+</ul>
+<hr>
+<h3 id="15-transgenic-organisms">15. Transgenic Organisms</h3>
+<ul>
+<li>Organisms genetically modified with foreign DNA (transgene).</li>
+</ul>
+<h4 id="transgenic-plants">Transgenic Plants</h4>
+<ul>
+<li>Modified for traits such as improved shelf life, stress tolerance, pest resistance, and enhanced production of industrial/pharmaceutical proteins.</li>
+</ul>
+<h4 id="transgenic-animals">Transgenic Animals</h4>
+<ul>
+<li>Created by microinjecting transgenes into fertilized eggs.</li>
+<li>Used to improve livestock health, nutrition, and environmental impact.</li>
+</ul>
+<hr>
+<h3 id="16-rna-interference-rnai-">16. RNA Interference (RNAi)</h3>
+<ul>
+<li>Post-transcriptional gene silencing mechanism.</li>
+<li>Double-stranded RNA is processed into siRNAs which guide the RNA-induced silencing complex (RISC) to degrade target mRNA.</li>
+<li>Applications include gene function studies, therapeutics, and agriculture.</li>
+</ul>
+<hr>
+<h3 id="key-insights">Key Insights</h3>
+<ul>
+<li><strong>Recombinant DNA technology integrates molecular biology tools (enzymes, vectors, PCR, sequencing) to manipulate genes and genomes.</strong></li>
+<li><strong>Vectors are specialized DNA molecules crucial for cloning and expression of foreign genes, varying in capacity and host compatibility.</strong></li>
+<li><strong>Gene libraries (genomic and cDNA) enable comprehensive study and isolation of genes.</strong></li>
+<li><strong>Advanced sequencing technologies (NGS, HTS) have revolutionized genomics with rapid, high-throughput, and cost-effective analysis.</strong></li>
+<li><strong>PCR and its variants are foundational for DNA amplification and gene expression quantification.</strong></li>
+<li><strong>Gene delivery methods are diverse, including physical, chemical, and biological approaches tailored to host systems.</strong></li>
+<li><strong>Mutagenesis and transgenic technologies facilitate functional genomics, gene editing, and biotechnological applications.</strong></li>
+<li><strong>RNA interference offers a powerful tool for regulating gene expression post-transcriptionally.</strong></li>
+</ul>
+</div>
+<div class="bottom-buttons">
+    <button id="mainMenuBtn">🏠 Main Menu</button>
+    <button id="quizBtn">🎯 Play Quiz</button>
+    <button id="nextLessonBtn">➡ Next Lesson</button>
+</div>
+<script>
+
+// MAIN MENU BUTTON
+document.getElementById("mainMenuBtn").addEventListener("click", function(){
+    window.location.href = "index.html";
+});
+
+// PLAY QUIZ BUTTON
+document.getElementById("quizBtn").addEventListener("click", function(){
+    window.location.href = "biotechnology_quiz/recombinant_dna.html";
+});
+
+// NEXT LESSON BUTTON
+document.getElementById("nextLessonBtn").addEventListener("click", function(){
+    window.location.href = "Plant_biotechnology.html";
+});
+
+</script>
+</body>
+</html>

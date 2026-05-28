@@ -1,0 +1,675 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+
+    <!-- RESPONSIVE FOR ALL SCREEN TYPES -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- PAGE TITLE -->
+    <title>Bioinformatics</title>
+
+    <!-- OPTIONAL GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- MathJax for LaTeX Rendering -->
+    <script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: {
+            fontCache: 'global'
+        }
+    };
+    </script>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+
+    <!-- CUSTOM CSS -->
+    <style>
+
+        /* GENERAL PAGE STYLE */
+        body{
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background: #f4f7fb;
+            color: #222;
+            text-align: justify;
+        }
+
+        /* CONTENT CONTAINER */
+        .container{
+            max-width: 1100px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* H3 SECTION STYLE */
+        h3{
+            padding: 12px 18px;
+            border-radius: 8px;
+            color: white;
+            margin-top: 35px;
+            font-size: 1.3rem;
+        }
+
+        /* DIFFERENT COLORS FOR EACH H3 */
+        h3:nth-of-type(5n+1){
+            background: #0077b6;
+        }
+
+        h3:nth-of-type(5n+2){
+            background: #9b2226;
+        }
+
+        h3:nth-of-type(5n+3){
+            background: #2a9d8f;
+        }
+
+        h3:nth-of-type(5n+4){
+            background: #6a4c93;
+        }
+
+        h3:nth-of-type(5n+5){
+            background: #e76f51;
+        }
+
+        /* H4 STYLE */
+        h4{
+            color: #0b4f6c;
+            margin-top: 20px;
+        }
+
+        /* TABLE STYLE */
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table th,
+        table td{
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        table th{
+            background: #0b4f6c;
+            color: white;
+        }
+
+        /* BUTTON CONTAINER */
+        .bottom-buttons{
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* BUTTON STYLE */
+        .bottom-buttons button{
+            padding: 14px 22px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* BUTTON COLORS */
+        #mainMenuBtn{
+            background: #0077b6;
+        }
+
+        #quizBtn{
+            background: #2a9d8f;
+        }
+
+        #nextLessonBtn{
+            background: #9b2226;
+        }
+
+        /* HOVER EFFECT */
+        .bottom-buttons button:hover{
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        /* LIST STYLE */
+        ul li{
+            margin-bottom: 10px;
+        }
+
+        /* IMAGE RESPONSIVE */
+        img{
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media screen and (max-width: 768px){
+
+            body{
+                padding: 10px;
+            }
+
+            .container{
+                padding: 15px;
+            }
+
+            h3{
+                font-size: 1.1rem;
+            }
+
+            table{
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+
+            .bottom-buttons{
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .bottom-buttons button{
+                width: 100%;
+            }
+        }
+
+        @media screen and (max-width: 480px){
+
+            body{
+                font-size: 15px;
+            }
+
+            h3{
+                font-size: 1rem;
+                padding: 10px;
+            }
+
+            .bottom-buttons button{
+                font-size: 0.95rem;
+                padding: 12px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+<div class="container">
+<p>Bioinformatics is an interdisciplinary field that integrates biology, computer science, and information technology to store, analyze, and interpret biological data. It primarily focuses on managing biological data such as nucleotide sequences, protein sequences, and protein structures to extract meaningful biological insights. This summary outlines the core concepts, tools, and applications of bioinformatics as presented in the source material.</p>
+<hr>
+<h3 id="1-basics-and-scope-of-bioinformatics">1. Basics and Scope of Bioinformatics</h3>
+<p><strong>Bioinformatics Definition:</strong><br>The term was introduced by Paulien Hogeweg and Ben Hisper in the 1970s, describing the study of informatics processes in biotic systems. The field involves not only the storage but also the assembly, analysis, and dissemination of biological data.</p>
+<p><strong>Scope and Applications:</strong></p>
+<ul>
+<li><p><strong>Medicine/Drug Designing:</strong>  </p>
+<ul>
+<li>Computer-Aided Drug Design (CADD) reduces time and cost in drug development.  </li>
+<li>Utilizes chemical libraries and combinatorial chemistry to identify lead molecules.  </li>
+<li>Personalized medicine benefits from comparative genomic studies of healthy vs diseased states.</li>
+</ul>
+</li>
+<li><p><strong>Agricultural Sciences (Agri-informatics):</strong>  </p>
+<ul>
+<li>Uses genetic databases to study plants’ responses to biotic/abiotic stresses.  </li>
+<li>Aims to improve soil quality and plant yield through nutrient and microbial analysis.</li>
+</ul>
+</li>
+<li><p><strong>Animal Studies:</strong>  </p>
+<ul>
+<li>Genomic sequencing helps understand genetic diseases in animals.  </li>
+<li>Enhances livestock production and health.</li>
+</ul>
+</li>
+<li><p><strong>Plant Studies:</strong>  </p>
+<ul>
+<li>Identification of genes related to drought or antibiotic resistance.  </li>
+<li>Improves nutritional content by enhancing micronutrients and vitamins.</li>
+</ul>
+</li>
+<li><p><strong>Environmental Studies:</strong>  </p>
+<ul>
+<li>Bioremediation uses microbes to degrade pollutants.  </li>
+<li>Bioinformatics helps study microbial genomes and pathways for pollutant degradation.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="2-biological-databases">2. Biological Databases</h3>
+<p>Biological databases are essential repositories that store biological information in structured formats, facilitating data retrieval and analysis. They are broadly classified into sequence databases and structure databases.</p>
+<table>
+<thead>
+<tr>
+<th><strong>Database Type</strong></th>
+<th><strong>Description</strong></th>
+<th><strong>Examples</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sequence Databases</strong></td>
+<td>Contain nucleotide and protein sequence data.</td>
+<td>NCBI (GenBank), EMBL-EBI, DNA Databank of Japan (DDBJ), Protein Information Resource (PIR)</td>
+</tr>
+<tr>
+<td><strong>Structure Databases</strong></td>
+<td>Provide 3D structural data of biological macromolecules, with visualization and analysis tools.</td>
+<td>Protein Data Bank (PDB)</td>
+</tr>
+<tr>
+<td><strong>Other Databases</strong></td>
+<td>Include protein family/domain databases and organism-specific databases.</td>
+<td>UniProt, Prosite, STRING, KEGG</td>
+</tr>
+</tbody>
+</table>
+<h4 id="key-sequence-databases-">Key Sequence Databases:</h4>
+<ul>
+<li><p><strong>NCBI (National Centre for Biotechnology Information):</strong>  </p>
+<ul>
+<li>Provides genomic, biomedical, clinical, and chemical compound data.  </li>
+<li>GenBank stores publicly available nucleotide sequences, each with unique accession numbers.</li>
+</ul>
+</li>
+<li><p><strong>EMBL-EBI (European Molecular Biology Laboratory - European Bioinformatics Institute):</strong>  </p>
+<ul>
+<li>Offers services in genomics, proteomics, structural biology, metabolomics, and chemical biology.  </li>
+<li>Supports multi-omics and in vivo gene editing.</li>
+</ul>
+</li>
+<li><p><strong>DDBJ (DNA Databank of Japan):</strong>  </p>
+<ul>
+<li>Hosts sequence data and offers tools like BLAST, ClustalW, MAFFT for analysis.  </li>
+<li>Provides various databases (e.g., BioProject, BioSample) and submission tools.</li>
+</ul>
+</li>
+<li><p><strong>PIR (Protein Information Resource):</strong>  </p>
+<ul>
+<li>Consists of PRO (protein ontology), iPTMnet (post-translational modifications), and iProLINK (literature integration).  </li>
+</ul>
+</li>
+</ul>
+<h4 id="key-structure-database-">Key Structure Database:</h4>
+<ul>
+<li><strong>Protein Data Bank (PDB):</strong>  <ul>
+<li>Stores 3D structures of proteins and nucleic acids.  </li>
+<li>Allows searching, visualization, structure validation, analysis, and downloading of coordinate files.</li>
+</ul>
+</li>
+</ul>
+<h4 id="other-important-databases-">Other Important Databases:</h4>
+<ul>
+<li><strong>UniProt:</strong> Composite database for protein sequences, disease association, subcellular localization, and sequence analysis.  </li>
+<li><strong>Prosite:</strong> Database of protein families and domains, identifying conserved sequence motifs (protein signatures).  </li>
+<li><strong>STRING:</strong> Predicts protein-protein interactions based on experimental data, genomic context, and text mining.  </li>
+<li><strong>KEGG:</strong> Contains data on biological pathways, biochemical reactions, disease networks, and related drugs.</li>
+</ul>
+<hr>
+<h3 id="3-sequence-analysis">3. Sequence Analysis</h3>
+<p>Sequence analysis involves comparing DNA, RNA, or protein sequences to infer biological function, evolutionary relationships, or structural features.</p>
+<h4 id="types-of-sequence-alignment-">Types of Sequence Alignment:</h4>
+<ul>
+<li><strong>Pairwise Alignment:</strong> Compares two sequences to find regions of similarity, indicating structural or evolutionary relationships.  </li>
+<li><strong>Multiple Sequence Alignment (MSA):</strong> Compares more than two sequences, used to infer evolutionary relationships.</li>
+</ul>
+<h4 id="alignment-categories-">Alignment Categories:</h4>
+<ul>
+<li><strong>Local Alignment:</strong> Finds regions of high similarity within parts of sequences.  </li>
+<li><strong>Global Alignment:</strong> Aligns sequences end-to-end over their entire length.</li>
+</ul>
+<h4 id="methods-of-sequence-alignment-">Methods of Sequence Alignment:</h4>
+<ul>
+<li><strong>Dot Matrix:</strong> Visualizes matches as dots on a matrix; diagonals indicate regions of similarity.  </li>
+<li><strong>Dynamic Programming:</strong> Breaks alignment into subproblems to find an optimal solution (e.g., Needleman-Wunsch for global, Smith-Waterman for local alignment).  </li>
+<li><strong>Scoring Matrices:</strong> Assign scores to matches, mismatches, and gaps. Common matrices include:  <ul>
+<li><strong>PAM (Point Accepted Mutation):</strong> Models evolutionary changes; PAM1 represents 1 mutation per 100 amino acids.  </li>
+<li><strong>BLOSUM (Blocks Substitution Matrix):</strong> Based on observed substitutions; BLOSUM62 is widely used.</li>
+</ul>
+</li>
+</ul>
+<h4 id="tools-for-sequence-alignment-">Tools for Sequence Alignment:</h4>
+<table>
+<thead>
+<tr>
+<th><strong>Alignment Type</strong></th>
+<th><strong>Algorithms</strong></th>
+<th><strong>Tools</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Multiple Sequence</td>
+<td>Dynamic Programming, Progressive, Iterative</td>
+<td>Clustal, MUSCLE, MAFFT, T-COFFEE</td>
+</tr>
+<tr>
+<td>Pairwise Sequence</td>
+<td>Needleman-Wunsch (Global), Smith-Waterman (Local)</td>
+<td>BLAST, EMBOSS-Needle, EMBOSS-Water</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p><strong>BLAST:</strong> Basic Local Alignment Search Tool; finds local alignments and statistically significant matches.<br>Variants include:  </p>
+<ul>
+<li><strong>blastn:</strong> Nucleotide vs nucleotide  </li>
+<li><strong>blastp:</strong> Protein vs protein  </li>
+<li><strong>blastx:</strong> Translated nucleotide vs protein  </li>
+<li><strong>tblastn:</strong> Protein vs translated nucleotide</li>
+</ul>
+</li>
+<li><p><strong>Clustal W/Omega:</strong> Multiple alignment tools that produce alignments and dendrograms indicating sequence relationships.</p>
+</li>
+</ul>
+<hr>
+<h3 id="4-phylogenetic-analysis">4. Phylogenetic Analysis</h3>
+<p>Phylogenetics studies evolutionary relationships among species or genes, visualized as trees (phylograms, cladograms, dendrograms).</p>
+<h4 id="key-terminologies-">Key Terminologies:</h4>
+<table>
+<thead>
+<tr>
+<th><strong>Term</strong></th>
+<th><strong>Definition</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Phylum</td>
+<td>Major taxonomic division above class.</td>
+</tr>
+<tr>
+<td>Taxon</td>
+<td>Any named group of organisms.</td>
+</tr>
+<tr>
+<td>Clade</td>
+<td>Group sharing a common ancestor and all descendants (monophyletic group).</td>
+</tr>
+<tr>
+<td>Tree</td>
+<td>Data structure representing evolutionary relationships; root node is the oldest ancestor.</td>
+</tr>
+<tr>
+<td>Dendrogram</td>
+<td>Tree-like diagram summarizing clustering/grouping.</td>
+</tr>
+<tr>
+<td>Orthologues</td>
+<td>Homologues from speciation, usually similar function.</td>
+</tr>
+<tr>
+<td>Paralogues</td>
+<td>Homologues from gene duplication, usually different functions.</td>
+</tr>
+<tr>
+<td>Xenologues</td>
+<td>Homologues from horizontal gene transfer.</td>
+</tr>
+<tr>
+<td>Horizontal Gene Transfer</td>
+<td>Transfer of genes between organisms by mechanisms other than vertical inheritance.</td>
+</tr>
+<tr>
+<td>Ultrametric Tree</td>
+<td>Tree with all tips equidistant from root, indicating time.</td>
+</tr>
+<tr>
+<td>Cladogram</td>
+<td>Tree showing relationships without time scale.</td>
+</tr>
+<tr>
+<td>Phylogram</td>
+<td>Tree with branch lengths representing amount of change.</td>
+</tr>
+<tr>
+<td>Outgroup</td>
+<td>Sequence known to be less closely related, used to root trees.</td>
+</tr>
+</tbody>
+</table>
+<h4 id="methods-of-phylogenetic-tree-construction-">Methods of Phylogenetic Tree Construction:</h4>
+<ol>
+<li><p><strong>Character Based Methods:</strong> Use aligned sequence data directly.</p>
+<ul>
+<li><strong>Maximum Parsimony (MP):</strong> Selects tree with minimum evolutionary changes.  </li>
+<li><strong>Maximum Likelihood (ML):</strong> Selects tree that maximizes probability of observed data under a model.</li>
+</ul>
+</li>
+<li><p><strong>Distance Based Methods:</strong> Use pairwise distance matrices.</p>
+<ul>
+<li><strong>Neighbor Joining (NJ):</strong> Efficient algorithm adjusting for variable rates of evolution.  </li>
+<li><strong>Minimum Evolution (ME):</strong> Chooses tree with shortest total branch length.  </li>
+<li><strong>UPGMA (Unweighted Pair Group Method with Arithmetic Mean):</strong> Clusters taxa based on average distances, assumes constant rate of evolution.</li>
+</ul>
+</li>
+</ol>
+<h4 id="evolutionary-models-">Evolutionary Models:</h4>
+<ul>
+<li>Assume sites evolve independently and identically distributed.  </li>
+<li>Models may incorporate rate heterogeneity among sites to reflect natural selection constraints.</li>
+</ul>
+<h4 id="tree-evaluation-">Tree Evaluation:</h4>
+<ul>
+<li><strong>Bootstrapping:</strong> Resampling method to estimate branch support; reports frequency of branch occurrence in replicates.  </li>
+<li><strong>Jackknife:</strong> Similar resampling method for evaluating tree reliability.</li>
+</ul>
+<h4 id="phylogenetic-software-">Phylogenetic Software:</h4>
+<table>
+<thead>
+<tr>
+<th><strong>Software</strong></th>
+<th><strong>Description</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PHYLIP</td>
+<td>Free package with 30 programs for various phylogenetic analyses.</td>
+</tr>
+<tr>
+<td>MEGA</td>
+<td>Statistical analysis and tree visualization tool.</td>
+</tr>
+<tr>
+<td>PAUP</td>
+<td>Phylogenetic inference using parsimony and distance methods.</td>
+</tr>
+<tr>
+<td>iTOL</td>
+<td>Interactive Tree Of Life; tree annotation and visualization.</td>
+</tr>
+<tr>
+<td>GCG Package</td>
+<td>Includes distance-based clustering tools and tree-building algorithms.</td>
+</tr>
+<tr>
+<td>POWER</td>
+<td>Online tool for reconstructing phylogenetic trees.</td>
+</tr>
+<tr>
+<td>Phylogeny.fr</td>
+<td>Web platform with multiple modes for phylogenetic analysis.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="5-protein-structure-prediction-and-molecular-modeling">5. Protein Structure Prediction and Molecular Modeling</h3>
+<p>Protein structure prediction seeks to determine the 3D conformation of biomolecules, essential for understanding their function.</p>
+<h4 id="experimental-structure-determination-">Experimental Structure Determination:</h4>
+<ul>
+<li>Methods include X-ray crystallography, Nuclear Magnetic Resonance (NMR), and Cryo-Electron Microscopy.</li>
+</ul>
+<h4 id="computational-structure-prediction-approaches-">Computational Structure Prediction Approaches:</h4>
+<ul>
+<li><p><strong>Ab Initio (Energy-Based) Methods:</strong>  </p>
+<ul>
+<li>Predict structure based on physical and chemical principles, optimizing for minimum free energy.</li>
+</ul>
+</li>
+<li><p><strong>Knowledge-Based Methods:</strong>  </p>
+<ul>
+<li><strong>Homology Modeling:</strong> Uses sequence similarity to known structures to model target protein.  </li>
+<li><strong>Fold Recognition (Threading):</strong> Detects known folds in target proteins despite low sequence similarity by scoring alignments.  </li>
+<li><strong>Free Modeling:</strong> Hierarchical methods for proteins with no known homologs.</li>
+</ul>
+</li>
+</ul>
+<h4 id="molecular-modeling-concepts-">Molecular Modeling Concepts:</h4>
+<ul>
+<li>Uses internal coordinates (bond lengths, angles, dihedral angles) and Cartesian coordinate systems for atomic positions.  </li>
+<li>Simulates structure and behavior of biomolecules to predict function.</li>
+</ul>
+<h4 id="homology-modeling-steps-">Homology Modeling Steps:</h4>
+<ol>
+<li>Identify related known structures (templates).  </li>
+<li>Select suitable templates via sequence alignment (e.g., BLAST).  </li>
+<li>Align target sequence with templates; adjust alignments if similarity is low.  </li>
+<li>Generate backbone coordinates from templates.  </li>
+<li>Model loops where insertions/deletions occur.  </li>
+<li>Model side chains by searching conformations for minimum energy.  </li>
+<li>Optimize model through energy minimization.  </li>
+<li>Validate the model to ensure structural accuracy.</li>
+</ol>
+<h4 id="key-molecular-modeling-databases-">Key Molecular Modeling Databases:</h4>
+<table>
+<thead>
+<tr>
+<th><strong>Database</strong></th>
+<th><strong>Description</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MMDB</td>
+<td>Molecular Modeling DataBase with macromolecular structures.</td>
+</tr>
+<tr>
+<td>PDB</td>
+<td>Protein Data Bank for 3D structural data.</td>
+</tr>
+<tr>
+<td>SWISS-MODEL</td>
+<td>Automated homology modeling server.</td>
+</tr>
+<tr>
+<td>ChemDB</td>
+<td>Database of small molecules and chemoinformatics resources.</td>
+</tr>
+<tr>
+<td>BindingDB</td>
+<td>Contains binding affinity data for biomolecules.</td>
+</tr>
+<tr>
+<td>MODBASE</td>
+<td>Database of annotated comparative protein structure models.</td>
+</tr>
+</tbody>
+</table>
+<h4 id="molecular-modeling-tools-">Molecular Modeling Tools:</h4>
+<table>
+<thead>
+<tr>
+<th><strong>Software</strong></th>
+<th><strong>Task</strong></th>
+<th><strong>Website</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ChemSketch</td>
+<td>2D molecule builder and 3D viewer with fast optimization</td>
+<td>acdlabs.com</td>
+</tr>
+<tr>
+<td>CHARMM</td>
+<td>Macromolecular mechanics and dynamics simulations</td>
+<td>charmm.org</td>
+</tr>
+<tr>
+<td>GROMACS</td>
+<td>High-performance molecular dynamics simulation</td>
+<td>gromacs.org</td>
+</tr>
+<tr>
+<td>UCSF Chimera</td>
+<td>Visualization, amino acid rotamers, modeling tools</td>
+<td>cgl.ucsf.edu/chimera</td>
+</tr>
+<tr>
+<td>ArgusLab</td>
+<td>3D molecule builder and manipulator</td>
+<td>arguslab.com</td>
+</tr>
+<tr>
+<td>MODBASE</td>
+<td>Database of comparative protein structure models</td>
+<td>modbase.compbio.ucsf.edu</td>
+</tr>
+</tbody>
+</table>
+<h4 id="energy-calculations-and-minimization-">Energy Calculations and Minimization:</h4>
+<ul>
+<li><strong>Steric Energy:</strong> Sum of bonded and non-bonded interactions including van der Waals and electrostatic forces.  </li>
+<li><strong>Energy Minimization:</strong> Finds lowest energy conformation using methods like steepest descent and conjugate gradient.  </li>
+<li><strong>Molecular Dynamics:</strong> Simulates atomic motions over time, incorporating thermodynamics and quantum/classical mechanics.  </li>
+<li><strong>Local vs Global Minima:</strong> Energy minimization aims at local minima, which may not be the absolute lowest (global) energy state.</li>
+</ul>
+<h4 id="molecular-docking-">Molecular Docking:</h4>
+<ul>
+<li>Predicts preferred orientation and binding affinity between two molecules forming a stable complex.  </li>
+<li>Types:  <ul>
+<li><strong>Protein-Protein Docking:</strong> Both molecules mostly rigid; explores binding conformations.  </li>
+<li><strong>Protein-Ligand Docking:</strong> Flexible ligand docked to rigid receptor; explores conformations with Monte Carlo or molecular dynamics.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="key-insights">Key Insights</h3>
+<ul>
+<li><strong>Bioinformatics integrates biological data with computational tools to generate insights that accelerate research in medicine, agriculture, and environmental science.</strong>  </li>
+<li><strong>Accurate data acquisition from well-curated biological databases is critical for meaningful bioinformatics analysis.</strong>  </li>
+<li><strong>Sequence alignment and phylogenetic analysis enable understanding of functional and evolutionary relationships among biomolecules.</strong>  </li>
+<li><strong>Protein structure prediction combines experimental data with computational methods to model biomolecular structures when experimental determination is unavailable.</strong>  </li>
+<li><strong>Molecular modeling and docking play vital roles in drug discovery by predicting molecular interactions and binding affinities.</strong></li>
+</ul>
+</div>
+<div class="bottom-buttons">
+    <button id="mainMenuBtn">🏠 Main Menu</button>
+    <button id="quizBtn">🎯 Play Quiz</button>
+    <button id="nextLessonBtn">➡ Next Lesson</button>
+</div>
+<script>
+
+// MAIN MENU BUTTON
+document.getElementById("mainMenuBtn").addEventListener("click", function(){
+    window.location.href = "index.html";
+});
+
+// PLAY QUIZ BUTTON
+document.getElementById("quizBtn").addEventListener("click", function(){
+    window.location.href = "biotechnology_quiz/bioinformatics.html";
+});
+
+// NEXT LESSON BUTTON
+document.getElementById("nextLessonBtn").addEventListener("click", function(){
+    window.location.href = "Biophysics.html";
+});
+
+</script>
+</body>
+</html>

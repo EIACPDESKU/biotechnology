@@ -1,0 +1,674 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+
+    <!-- RESPONSIVE FOR ALL SCREEN TYPES -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- PAGE TITLE -->
+    <title>Biophysics</title>
+
+    <!-- OPTIONAL GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- MathJax for LaTeX Rendering -->
+    <script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: {
+            fontCache: 'global'
+        }
+    };
+    </script>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+
+    <!-- CUSTOM CSS -->
+    <style>
+
+        /* GENERAL PAGE STYLE */
+        body{
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background: #f4f7fb;
+            color: #222;
+            text-align: justify;
+        }
+
+        /* CONTENT CONTAINER */
+        .container{
+            max-width: 1100px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* H3 SECTION STYLE */
+        h3{
+            padding: 12px 18px;
+            border-radius: 8px;
+            color: white;
+            margin-top: 35px;
+            font-size: 1.3rem;
+        }
+
+        /* DIFFERENT COLORS FOR EACH H3 */
+        h3:nth-of-type(5n+1){
+            background: #0077b6;
+        }
+
+        h3:nth-of-type(5n+2){
+            background: #9b2226;
+        }
+
+        h3:nth-of-type(5n+3){
+            background: #2a9d8f;
+        }
+
+        h3:nth-of-type(5n+4){
+            background: #6a4c93;
+        }
+
+        h3:nth-of-type(5n+5){
+            background: #e76f51;
+        }
+
+        /* H4 STYLE */
+        h4{
+            color: #0b4f6c;
+            margin-top: 20px;
+        }
+
+        /* TABLE STYLE */
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table th,
+        table td{
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        table th{
+            background: #0b4f6c;
+            color: white;
+        }
+
+        /* BUTTON CONTAINER */
+        .bottom-buttons{
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* BUTTON STYLE */
+        .bottom-buttons button{
+            padding: 14px 22px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* BUTTON COLORS */
+        #mainMenuBtn{
+            background: #0077b6;
+        }
+
+        #quizBtn{
+            background: #2a9d8f;
+        }
+
+        #nextLessonBtn{
+            background: #9b2226;
+        }
+
+        /* HOVER EFFECT */
+        .bottom-buttons button:hover{
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        /* LIST STYLE */
+        ul li{
+            margin-bottom: 10px;
+        }
+
+        /* IMAGE RESPONSIVE */
+        img{
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media screen and (max-width: 768px){
+
+            body{
+                padding: 10px;
+            }
+
+            .container{
+                padding: 15px;
+            }
+
+            h3{
+                font-size: 1.1rem;
+            }
+
+            table{
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+
+            .bottom-buttons{
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .bottom-buttons button{
+                width: 100%;
+            }
+        }
+
+        @media screen and (max-width: 480px){
+
+            body{
+                font-size: 15px;
+            }
+
+            h3{
+                font-size: 1rem;
+                padding: 10px;
+            }
+
+            .bottom-buttons button{
+                font-size: 0.95rem;
+                padding: 12px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+<div class="container">
+<p>This chapter provides an extensive overview of the fundamental concepts, molecular structures, interactions, and experimental techniques relevant to the study of biological macromolecules—primarily proteins and nucleic acids—from a biophysical and structural biology perspective. It emphasizes the crucial relationship between molecular structure, function, and environmental influence, highlighting the role of advanced techniques such as spectroscopy, NMR, and X-ray crystallography in elucidating these aspects. The chapter also explores biomolecular interactions, including DNA-protein and DNA-drug interactions, alongside the implications for drug design and disease treatment.</p>
+<hr>
+<h3 id="1-introduction-to-biomolecules-and-their-importance">1. Introduction to Biomolecules and Their Importance</h3>
+<ul>
+<li><strong>Biomolecules</strong> encompass macromolecules such as proteins, carbohydrates, lipids, and nucleic acids, as well as smaller molecules like metabolites.</li>
+<li>Molecular interactions among these biomolecules govern vital cellular processes including metabolism, replication, and gene expression.</li>
+<li>Understanding these interactions is essential to comprehend living system development, disease mechanisms, and therapeutic design.</li>
+<li>Protein and nucleic acid structures are influenced by their environment (pH, ionic strength, temperature, and sub-molecular composition).</li>
+<li>Key biomolecular interactions include DNA-protein, DNA-drug, and protein-protein interactions.</li>
+</ul>
+<hr>
+<h3 id="2-proteins-structure-and-function">2. Proteins: Structure and Function</h3>
+<h4 id="2-1-protein-structural-organization">2.1 Protein Structural Organization</h4>
+<p>Proteins are polymers of amino acids connected by peptide bonds. Their structures are organized hierarchically:</p>
+<table>
+<thead>
+<tr>
+<th>Structural Level</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Primary</td>
+<td>Amino acid sequence and disulfide bond locations</td>
+</tr>
+<tr>
+<td>Secondary</td>
+<td>Local, stable structures such as α-helices and β-sheets</td>
+</tr>
+<tr>
+<td>Tertiary</td>
+<td>Three-dimensional folding of a single polypeptide</td>
+</tr>
+<tr>
+<td>Quaternary</td>
+<td>Assembly and spatial arrangement of multiple polypeptides</td>
+</tr>
+</tbody>
+</table>
+<h4 id="2-2-peptide-bond-fundamentals">2.2 Peptide Bond Fundamentals</h4>
+<ul>
+<li>Peptide bonds exhibit partial double-bond character due to electron delocalization between carbonyl oxygen and amide nitrogen, resulting in <strong>planarity</strong> and restricted rotation.</li>
+<li>Backbone dihedral angles are denoted as torsion angles: $\phi$ (N–Cα) and $\psi$ (Cα–C), constrained by steric hindrance.</li>
+<li>These angles define permissible conformations critical for protein folding.</li>
+</ul>
+<h4 id="2-3-secondary-structures-in-proteins">2.3 Secondary Structures in Proteins</h4>
+<h5 id="2-3-1-helix">2.3.1 α-Helix</h5>
+<ul>
+<li>The most common and stable protein secondary structure.</li>
+<li>Stabilized by hydrogen bonds between the carbonyl oxygen of residue $i$ and the amide hydrogen of residue $i+4$.</li>
+<li>Each turn includes 3.6 amino acid residues; helices are predominantly <strong>right-handed</strong>.</li>
+<li>Five main factors influence α-helix stability:<ul>
+<li>Electrostatic repulsion/attraction among charged side chains.</li>
+<li>Steric bulk of adjacent side chains.</li>
+<li>Interactions between side chains spaced 3-4 residues apart (e.g., ion pairs, hydrophobic/aromatic interactions).</li>
+<li>Presence of <strong>proline</strong> (causes kinks) and <strong>glycine</strong> (flexible, often destabilizes helices).</li>
+<li>Helical dipole effects, with selective placement of charged residues near helix termini.</li>
+</ul>
+</li>
+</ul>
+<h5 id="2-3-2-other-helical-types">2.3.2 Other Helical Types</h5>
+<table>
+<thead>
+<tr>
+<th>Helix Type</th>
+<th>Frequency</th>
+<th>$\phi$ (°)</th>
+<th>$\psi$ (°)</th>
+<th>Length per Turn (Å)</th>
+<th>Residues per Turn</th>
+<th>Hydrogen Bond Pattern</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>α-helix</td>
+<td>Abundant</td>
+<td>-57.8</td>
+<td>-47</td>
+<td>5.4–5.5</td>
+<td>3.6</td>
+<td>i to i+4</td>
+</tr>
+<tr>
+<td>3$_{10}$</td>
+<td>Infrequent</td>
+<td>-74</td>
+<td>-4</td>
+<td>6.0</td>
+<td>3.0</td>
+<td>i to i+3</td>
+</tr>
+<tr>
+<td>π-helix</td>
+<td>Rare</td>
+<td>-57.1</td>
+<td>-69.7</td>
+<td>5.0</td>
+<td>4.4</td>
+<td>i to i+5</td>
+</tr>
+</tbody>
+</table>
+<h5 id="2-3-3-conformation">2.3.3 β-Conformation</h5>
+<ul>
+<li>Polypeptide chains adopt an extended zigzag structure forming <strong>β-sheets</strong>.</li>
+<li>Hydrogen bonds occur between adjacent strands; sheets can be parallel or antiparallel.</li>
+<li>Side chains alternate directions, creating the characteristic pleated sheet.</li>
+<li>Repeat distances:<ul>
+<li>Parallel: ~6.5 Å per repeat</li>
+<li>Antiparallel: ~7 Å per repeat</li>
+</ul>
+</li>
+</ul>
+<h5 id="2-3-4-turns">2.3.4 β-Turns</h5>
+<ul>
+<li>Connect adjacent antiparallel β-strands.</li>
+<li>Typically 4 amino acids with a hydrogen bond between the carbonyl oxygen of residue 1 and amide hydrogen of residue 4.</li>
+<li>Glycine and proline are common due to flexibility and unique backbone conformations.</li>
+<li>Two main types: Type I (more frequent) and Type II (always has glycine as the third residue).</li>
+</ul>
+<h4 id="2-4-tertiary-structure">2.4 Tertiary Structure</h4>
+<ul>
+<li>Represents the full 3D architecture of a protein.</li>
+<li>Proteins are classified as:<ul>
+<li><strong>Fibrous proteins:</strong> elongated, structural roles, repetitive secondary structures.</li>
+<li><strong>Globular proteins:</strong> compact, functionally diverse, mix of secondary structures.</li>
+</ul>
+</li>
+</ul>
+<h4 id="2-5-ramachandran-plot">2.5 Ramachandran Plot</h4>
+<ul>
+<li>Visualizes allowed and disallowed regions of backbone dihedral angles ($\phi$, $\psi$).</li>
+<li>Useful for validating protein structures.</li>
+<li>Glycine displays greater conformational flexibility than other amino acids.</li>
+</ul>
+<h4 id="2-6-structural-motifs-and-domains">2.6 Structural Motifs and Domains</h4>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Motif</th>
+<th>Domain</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Definition</td>
+<td>Supersecondary structure</td>
+<td>Independent tertiary structure</td>
+</tr>
+<tr>
+<td>Stability</td>
+<td>Not stable independently</td>
+<td>Stable independently</td>
+</tr>
+<tr>
+<td>Composition</td>
+<td>Secondary elements and connectors</td>
+<td>Independently folding unit</td>
+</tr>
+<tr>
+<td>Function</td>
+<td>Mainly structural</td>
+<td>Primarily functional</td>
+</tr>
+</tbody>
+</table>
+<p>Common motifs:</p>
+<ul>
+<li><strong>β-α-β motif:</strong> parallel β-sheets linked by α-helices.</li>
+<li><strong>β-hairpin:</strong> loop connecting antiparallel β-strands.</li>
+<li><strong>α-α motif:</strong> two α-helices connected by a short loop.</li>
+<li><strong>Greek key:</strong> four antiparallel β-strands folded resembling a Greek key.</li>
+</ul>
+<h4 id="2-7-dna-binding-structural-motifs-in-proteins">2.7 DNA-Binding Structural Motifs in Proteins</h4>
+<ul>
+<li><strong>Helix-turn-helix:</strong> two helices connected by a turn; recognition helix binds DNA major groove.</li>
+<li><strong>Zinc-finger:</strong> coordination of zinc ion stabilizes a β-sheet and α-helix structure for DNA binding.</li>
+<li><strong>Leucine-zipper:</strong> two α-helices form a coiled-coil via hydrophobic leucine residues; binds DNA as homo- or heterodimers.</li>
+<li><strong>Helix-loop-helix:</strong> two α-helices connected by a loop; involved in DNA binding and protein dimerization.</li>
+</ul>
+<hr>
+<h3 id="3-nucleic-acids-structure-and-forms">3. Nucleic Acids: Structure and Forms</h3>
+<ul>
+<li>Composed of nucleotides: nitrogenous base, pentose sugar (β-furanose), and phosphate group.</li>
+<li>DNA contains 2’-deoxy-D-ribose; RNA contains D-ribose.</li>
+<li>Bases: Purines (adenine, guanine) and pyrimidines (cytosine, thymine in DNA; uracil in RNA).</li>
+<li>Phosphodiester linkage connects the 5’ phosphate of one nucleotide to the 3’ hydroxyl of the next.</li>
+</ul>
+<h4 id="3-1-dna-structure">3.1 DNA Structure</h4>
+<ul>
+<li>Determined via X-ray diffraction (Rosalind Franklin, Maurice Wilkins).</li>
+<li>Watson-Crick model: right-handed double helix with antiparallel strands.</li>
+<li>Complementary base pairing: A–T (2 hydrogen bonds), G–C (3 hydrogen bonds).</li>
+<li>Sugar-phosphate backbone faces outward; bases stack inside.</li>
+<li>Major and minor grooves on the DNA surface provide interaction sites.</li>
+</ul>
+<h4 id="3-2-dna-structural-variants">3.2 DNA Structural Variants</h4>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>A-DNA</th>
+<th>B-DNA (Standard)</th>
+<th>Z-DNA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Helical sense</td>
+<td>Right-handed</td>
+<td>Right-handed</td>
+<td>Left-handed</td>
+</tr>
+<tr>
+<td>Diameter</td>
+<td>~26 Å</td>
+<td>~20 Å</td>
+<td>~18 Å</td>
+</tr>
+<tr>
+<td>Base pairs per turn</td>
+<td>11</td>
+<td>10</td>
+<td>12</td>
+</tr>
+<tr>
+<td>Helix rise per bp</td>
+<td>2.6 Å</td>
+<td>3.4 Å</td>
+<td>3.7 Å</td>
+</tr>
+<tr>
+<td>Sugar puckering</td>
+<td>C3’-endo</td>
+<td>C2’-endo</td>
+<td>C2’-endo (pyrimidines), C3’-endo (purines)</td>
+</tr>
+<tr>
+<td>Glycosyl bond conformation</td>
+<td>Anti</td>
+<td>Anti</td>
+<td>Anti (pyrimidines), Syn (purines)</td>
+</tr>
+<tr>
+<td>Occurrence</td>
+<td>Dehydrated solutions</td>
+<td>Physiological</td>
+<td>Alternating purines and pyrimidines (e.g. GC repeats)</td>
+</tr>
+</tbody>
+</table>
+<h4 id="3-3-unusual-dna-structures">3.3 Unusual DNA Structures</h4>
+<ul>
+<li><strong>Triplex DNA:</strong> formed by Hoogsteen hydrogen bonds involving protonated cytosines; stabilized under acidic conditions.</li>
+<li><strong>G-quadruplexes:</strong> four-stranded structures rich in guanine; highly stable and can be intra- or intermolecular.</li>
+<li><strong>i-Motif:</strong> four-stranded DNA formed by intercalated cytosine-cytosine+ base pairs; found in regulatory genome regions and influenced by molecular crowding.</li>
+</ul>
+<h4 id="3-4-rna-structure">3.4 RNA Structure</h4>
+<ul>
+<li>Single-stranded RNA forms right-handed helices stabilized by base stacking.</li>
+<li>Self-complementary sequences produce complex secondary structures.</li>
+</ul>
+<hr>
+<h3 id="4-denaturation-of-proteins-and-nucleic-acids">4. Denaturation of Proteins and Nucleic Acids</h3>
+<ul>
+<li><strong>Protein denaturation:</strong> loss of secondary and tertiary structures without breaking peptide bonds.</li>
+<li>Common denaturants and effects:</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Denaturant</th>
+<th>Effect on Protein Structure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>High temperature/UV radiation</td>
+<td>Disrupts hydrogen bonds and dispersion forces</td>
+</tr>
+<tr>
+<td>Organic solvents (e.g., ethanol)</td>
+<td>Compete for hydrogen bonding, disrupt protein intramolecular H-bonds</td>
+</tr>
+<tr>
+<td>Heavy metal salts (Hg, Ag, Pb)</td>
+<td>Bind to carboxyl and SH groups, disrupting native linkages</td>
+</tr>
+<tr>
+<td>Urea</td>
+<td>Forms H-bonds with peptide groups, weakening interactions</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>DNA denaturation (melting):</strong> loss of hydrogen bonds and stacking interactions separates strands.</li>
+<li>Melting temperature ($T_m$) depends on GC content due to triple hydrogen bonding.</li>
+<li>UV-Vis spectrophotometry is used to monitor DNA melting based on absorbance changes.</li>
+</ul>
+<hr>
+<h3 id="5-biomolecular-interactions">5. Biomolecular Interactions</h3>
+<h4 id="5-1-dna-protein-interactions">5.1 DNA-Protein Interactions</h4>
+<ul>
+<li>Govern essential biological functions including gene expression, replication, and metabolism.</li>
+<li>Proteins recognize DNA sequences via <strong>primary sequence recognition</strong> (hydrogen bonding in grooves) and <strong>secondary sequence recognition</strong> (DNA conformation, groove dimensions).</li>
+<li>Binding specificity involves a balance of affinity and discrimination among DNA sites.</li>
+<li>Typical recognition sites are about 12 base pairs long to avoid random occurrence.</li>
+</ul>
+<h4 id="5-2-analysis-of-dna-protein-binding">5.2 Analysis of DNA-Protein Binding</h4>
+<ul>
+<li><strong>Electromobility Shift Assay (EMSA):</strong> detects DNA-protein complexes based on reduced electrophoretic mobility compared to free DNA.</li>
+</ul>
+<h4 id="5-3-dna-drug-interactions">5.3 DNA-Drug Interactions</h4>
+<ul>
+<li>Drugs targeting DNA can inhibit replication and transcription, often serving as antibiotics or anticancer agents.</li>
+<li>Modes of interaction:<ul>
+<li><strong>Intercalators:</strong> planar molecules inserting between base pairs (e.g., Actinomycin D, Anthracyclines).</li>
+<li><strong>Non-covalent minor groove binders:</strong> flexible molecules binding AT-rich regions (e.g., Netropsin, Distamycin).</li>
+<li><strong>Covalent binders:</strong> alkylating agents forming covalent adducts with DNA bases (e.g., Mitomycin C, Nitrogen mustards).</li>
+</ul>
+</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Covalent Drug Compound</th>
+<th>Binding Site and Mode</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mitomycin C</td>
+<td>Covalent bonds to N2/N7 of guanine in minor/major groove via carbocation species</td>
+</tr>
+<tr>
+<td>Alkylinitrosoureas</td>
+<td>Bind N7 of guanine in major groove</td>
+</tr>
+<tr>
+<td>Aflatoxin B1 oxide</td>
+<td>Bind N7 of guanine in minor groove via epoxide</td>
+</tr>
+<tr>
+<td>Anthramycin</td>
+<td>Bind N2 of guanine in minor groove via carbinolamine moiety</td>
+</tr>
+<tr>
+<td>Mitozolamides</td>
+<td>Bind N7 of guanine in major groove</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Some drugs inhibit polymerase function (e.g., Rifamycin B and Rifampicin inhibit prokaryotic RNA polymerase).</li>
+<li>Others form complexes with DNA and inhibit polymerase indirectly (e.g., Luteoskyrin requires Mg$^{2+}$ ions).</li>
+</ul>
+<h4 id="5-4-protein-protein-interactions-ppis-">5.4 Protein-Protein Interactions (PPIs)</h4>
+<ul>
+<li>Critical for cellular processes and signaling.</li>
+<li>Experimental approaches:<ul>
+<li><strong>Binary methods:</strong> yeast two-hybrid (Y2H) for detecting direct interactions.</li>
+<li><strong>Co-complex methods:</strong> tandem affinity purification (TAP-MS), co-immunoprecipitation (CoIP) to detect protein complexes.</li>
+</ul>
+</li>
+<li>Data from different methods require computational modeling for interpretation.</li>
+<li>Examples include interactions within hemoglobin and myoglobin subunits and signaling via G-protein coupled receptors (GPCRs).</li>
+</ul>
+<hr>
+<h3 id="6-experimental-techniques-to-study-biomolecules">6. Experimental Techniques to Study Biomolecules</h3>
+<h4 id="6-1-uv-visible-uv-vis-spectroscopy">6.1 UV-Visible (UV-Vis) Spectroscopy</h4>
+<ul>
+<li>Measures absorption of light by chromophores in biomolecules.</li>
+<li>Quantified by Beer-Lambert law:</li>
+</ul>
+<p>$$A_{\lambda} = \varepsilon \cdot c \cdot l = \log \frac{I_0}{I}$$</p>
+<p>where $A_{\lambda}$ is absorbance, $\varepsilon$ is molar extinction coefficient, $c$ is concentration, and $l$ is path length.</p>
+<ul>
+<li>Applications:<ul>
+<li>Quantification of biomolecule concentration.</li>
+<li>Monitoring enzyme reactions.</li>
+<li>Studying folding/unfolding of proteins and nucleic acids.</li>
+</ul>
+</li>
+</ul>
+<h4 id="6-2-circular-dichroism-cd-spectroscopy">6.2 Circular Dichroism (CD) Spectroscopy</h4>
+<ul>
+<li>Measures differential absorption of left- and right-circularly polarized light by chiral biomolecules.</li>
+<li>Provides information on secondary structure content of proteins and nucleic acids.</li>
+<li>CD spectra are mirror images for enantiomers and relate to optical rotatory dispersion (ORD).</li>
+</ul>
+<h4 id="6-3-fluorescence-spectroscopy">6.3 Fluorescence Spectroscopy</h4>
+<ul>
+<li>Some chromophores emit light upon relaxation from excited states.</li>
+<li>Fluorescence emission occurs at longer wavelengths than absorption.</li>
+<li>Useful for studying molecular environments, dynamics, and interactions.</li>
+<li>Related phenomena include phosphorescence and chemiluminescence.</li>
+</ul>
+<h4 id="6-4-nuclear-magnetic-resonance-nmr-spectroscopy">6.4 Nuclear Magnetic Resonance (NMR) Spectroscopy</h4>
+<ul>
+<li>Exploits magnetic spin properties of nuclei (e.g., $^1$H) to determine molecular structure and dynamics in solution.</li>
+<li>Provides dynamic and conformational information.</li>
+<li>Generally limited to molecules &lt; 50 kDa.</li>
+</ul>
+<h4 id="6-5-x-ray-crystallography">6.5 X-ray Crystallography</h4>
+<ul>
+<li>Determines atomic-resolution 3D structures from diffraction patterns of crystalline biomolecules.</li>
+<li>Requires well-ordered crystals.</li>
+<li>Provides precise atomic coordinates but limited in capturing dynamics.</li>
+<li>Based on Bragg&#39;s law:</li>
+</ul>
+<p>$$2d \sin \theta = n\lambda$$</p>
+<p>where $d$ is interplanar spacing, $\theta$ is incident angle, $\lambda$ is X-ray wavelength.</p>
+<ul>
+<li>Electron density maps are derived from diffraction data to model atomic positions.</li>
+<li>Hydrogen atoms are rarely visible due to low electron density.</li>
+</ul>
+<hr>
+<h3 id="7-key-conclusions-and-insights">7. Key Conclusions and Insights</h3>
+<ul>
+<li><strong>Structure-function relationships</strong> of biomolecules are central to understanding biological processes.</li>
+<li>Protein structures exhibit hierarchical organization from primary sequence to quaternary assemblies.</li>
+<li>DNA structure is dynamic, with multiple conformations (A, B, Z forms) and unusual structures (triplex, quadruplex) influencing function.</li>
+<li>Biomolecular interactions such as DNA-protein and DNA-drug interactions are highly specific and modulated by structural complementarity and chemical bonding.</li>
+<li>Advanced spectroscopic and structural techniques provide complementary insights into biomolecular structures, dynamics, and interactions.</li>
+<li>Understanding these molecular details enables rational drug design and therapeutic interventions targeting specific biomolecular mechanisms.</li>
+</ul>
+<hr>
+<h3 id="keywords">Keywords</h3>
+<ul>
+<li>Protein, DNA, RNA, Peptide bond, α-helix, β-sheet, β-turn, Ramachandran plot, Structural motif, Domain, DNA-protein interaction, DNA-drug interaction, Protein-protein interaction, UV-Vis spectroscopy, Circular dichroism, Fluorescence spectroscopy, NMR, X-ray crystallography, Biomolecular interactions, DNA melting, Intercalators, Covalent binders, G-quadruplex, i-motif, Helix-turn-helix, Zinc finger, Leucine zipper, Helix-loop-helix, Electromobility shift assay.</li>
+</ul>
+
+</div>
+<div class="bottom-buttons">
+    <button id="mainMenuBtn">🏠 Main Menu</button>
+    <button id="quizBtn">🎯 Play Quiz</button>
+    <button id="nextLessonBtn">➡ Next Lesson</button>
+</div>
+<script>
+
+// MAIN MENU BUTTON
+document.getElementById("mainMenuBtn").addEventListener("click", function(){
+    window.location.href = "index.html";
+});
+
+// PLAY QUIZ BUTTON
+document.getElementById("quizBtn").addEventListener("click", function(){
+    window.location.href = "biotechnology_quiz/biophysics.html";
+});
+
+// NEXT LESSON BUTTON
+document.getElementById("nextLessonBtn").addEventListener("click", function(){
+    window.location.href = "Fermentation_Technology.html";
+});
+
+</script>
+</body>
+</html>

@@ -1,0 +1,472 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+
+    <!-- RESPONSIVE FOR ALL SCREEN TYPES -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- PAGE TITLE -->
+    <title>Molecular_biology</title>
+
+    <!-- OPTIONAL GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- MathJax for LaTeX Rendering -->
+    <script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: {
+            fontCache: 'global'
+        }
+    };
+    </script>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+
+    <!-- CUSTOM CSS -->
+    <style>
+
+        /* GENERAL PAGE STYLE */
+        body{
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background: #f4f7fb;
+            color: #222;
+            text-align: justify;
+        }
+
+        /* CONTENT CONTAINER */
+        .container{
+            max-width: 1100px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* H3 SECTION STYLE */
+        h3{
+            padding: 12px 18px;
+            border-radius: 8px;
+            color: white;
+            margin-top: 35px;
+            font-size: 1.3rem;
+        }
+
+        /* DIFFERENT COLORS FOR EACH H3 */
+        h3:nth-of-type(5n+1){
+            background: #0077b6;
+        }
+
+        h3:nth-of-type(5n+2){
+            background: #9b2226;
+        }
+
+        h3:nth-of-type(5n+3){
+            background: #2a9d8f;
+        }
+
+        h3:nth-of-type(5n+4){
+            background: #6a4c93;
+        }
+
+        h3:nth-of-type(5n+5){
+            background: #e76f51;
+        }
+
+        /* H4 STYLE */
+        h4{
+            color: #0b4f6c;
+            margin-top: 20px;
+        }
+
+        /* TABLE STYLE */
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table th,
+        table td{
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        table th{
+            background: #0b4f6c;
+            color: white;
+        }
+
+        /* BUTTON CONTAINER */
+        .bottom-buttons{
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* BUTTON STYLE */
+        .bottom-buttons button{
+            padding: 14px 22px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* BUTTON COLORS */
+        #mainMenuBtn{
+            background: #0077b6;
+        }
+
+        #quizBtn{
+            background: #2a9d8f;
+        }
+
+        #nextLessonBtn{
+            background: #9b2226;
+        }
+
+        /* HOVER EFFECT */
+        .bottom-buttons button:hover{
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        /* LIST STYLE */
+        ul li{
+            margin-bottom: 10px;
+        }
+
+        /* IMAGE RESPONSIVE */
+        img{
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media screen and (max-width: 768px){
+
+            body{
+                padding: 10px;
+            }
+
+            .container{
+                padding: 15px;
+            }
+
+            h3{
+                font-size: 1.1rem;
+            }
+
+            table{
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+
+            .bottom-buttons{
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .bottom-buttons button{
+                width: 100%;
+            }
+        }
+
+        @media screen and (max-width: 480px){
+
+            body{
+                font-size: 15px;
+            }
+
+            h3{
+                font-size: 1rem;
+                padding: 10px;
+            }
+
+            .bottom-buttons button{
+                font-size: 0.95rem;
+                padding: 12px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+<div class="container">
+<p>This content provides a comprehensive overview of molecular biology, emphasizing fundamental concepts, mechanisms, and applications relevant to life sciences and biotechnology. It covers the structure and function of nucleic acids, key molecular processes such as DNA replication, transcription, translation, gene expression regulation, DNA repair, and applied molecular biology techniques like recombinant DNA technology. Additionally, it discusses clinical and biomedical implications, including genetic disorders and DNA diagnostics.</p>
+<hr>
+<h3 id="key-insights-and-core-concepts">Key Insights and Core Concepts</h3>
+<h4 id="1-molecular-biology-s-impact-">1. <strong>Molecular Biology’s Impact</strong></h4>
+<ul>
+<li>Molecular biology has revolutionized life sciences, influencing fields like <strong>biochemistry, biophysics, biotechnology, cell biology, and genetics</strong> over the past four decades.</li>
+<li>Advances such as <strong>high-throughput biology, next-generation sequencing,</strong> and <strong>recombinant DNA technology</strong> have unveiled the complexity of the genome and mechanisms governing genetic information transmission.</li>
+<li>Processes like <strong>gene expression, DNA replication, DNA repair, and chromatid segregation</strong> involve complex regulatory networks including <strong>non-coding RNAs, epigenetic mechanisms,</strong> and <strong>post-transcriptional modifications</strong>.</li>
+<li>Molecular biology research is pivotal for <strong>drug discovery</strong> and the development of <strong>personalized medicine</strong>.</li>
+</ul>
+<hr>
+<h4 id="2-nucleic-acids-structure-and-function-">2. <strong>Nucleic Acids: Structure and Function</strong></h4>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>DNA</th>
+<th>RNA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sugar</td>
+<td>Deoxyribose (lacks 2’ hydroxyl group)</td>
+<td>Ribose (has 2’ hydroxyl group)</td>
+</tr>
+<tr>
+<td>Nitrogenous Bases</td>
+<td>Adenine (A), Guanine (G), Cytosine (C), Thymine (T)</td>
+<td>Adenine (A), Guanine (G), Cytosine (C), Uracil (U)</td>
+</tr>
+<tr>
+<td>Strand Structure</td>
+<td>Double-stranded helix, antiparallel</td>
+<td>Single or double-stranded</td>
+</tr>
+<tr>
+<td>Function</td>
+<td>Genetic blueprint, hereditary material</td>
+<td>Messenger for protein synthesis, regulation, some catalysis</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Nucleotides</strong> consist of a nitrogenous base, pentose sugar, and phosphate group.</li>
+<li>The <strong>double helix</strong> structure of DNA is stabilized by complementary base pairing (A-T, G-C), hydrogen bonds, and base stacking.</li>
+<li>RNA plays diverse roles including <strong>messenger RNA (mRNA), transfer RNA (tRNA),</strong> and <strong>ribosomal RNA (rRNA)</strong> in protein synthesis.</li>
+</ul>
+<hr>
+<h4 id="3-dna-replication-">3. <strong>DNA Replication</strong></h4>
+<ul>
+<li><strong>Semiconservative replication</strong>: Each daughter DNA molecule contains one original (parental) and one newly synthesized strand.</li>
+<li>In <em>E. coli</em>, replication starts at a single origin <strong>(oriC)</strong>, proceeds bidirectionally, and replicates 4.6 million base pairs in ~42 minutes.</li>
+<li>DNA polymerase III is the main enzyme for synthesis; DNA polymerases I and II are involved in DNA repair.</li>
+<li>Replication involves:<ul>
+<li><strong>Initiation:</strong> Origin recognition and helicase-driven strand separation.</li>
+<li><strong>Elongation:</strong> DNA polymerase synthesizes the leading strand continuously (5’ to 3’) and the lagging strand discontinuously via Okazaki fragments.</li>
+<li><strong>Termination:</strong> Circular chromosomes are separated by topoisomerase IV; this process is targeted by quinolone antibiotics.</li>
+</ul>
+</li>
+<li>The <strong>sliding clamp</strong> stabilizes DNA polymerase during synthesis, and <strong>DNA ligase</strong> seals nicks between DNA fragments.</li>
+</ul>
+<hr>
+<h4 id="4-transcription-">4. <strong>Transcription</strong></h4>
+<ul>
+<li>Conversion of DNA into RNA by <strong>RNA polymerase</strong>, synthesizing RNA complementary to the template DNA strand.</li>
+<li><strong>Promoters</strong> upstream of genes regulate transcription initiation; conserved sequences at -10 and -35 regions influence transcription efficiency.</li>
+<li>Elongation proceeds with RNA polymerase moving 5’ to 3’, unwinding DNA ahead and rewinding behind.</li>
+<li>Termination occurs via:<ul>
+<li><strong>Rho-dependent termination</strong> (protein-mediated).</li>
+<li><strong>Rho-independent termination</strong> (intrinsic RNA hairpin formation causes polymerase stalling and release).</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h4 id="5-post-transcriptional-processing-">5. <strong>Post-transcriptional Processing</strong></h4>
+<ul>
+<li>RNA undergoes <strong>modifications before translation</strong>:<ul>
+<li>Removal of <strong>introns</strong> and ligation of <strong>exons</strong> by <strong>spliceosomes</strong>.</li>
+<li><strong>Alternative splicing</strong> enables production of multiple protein variants from one gene, affecting ~70% of human genes.</li>
+<li>RNA export from nucleus to cytoplasm via the <strong>nuclear pore complex</strong>.</li>
+<li>Regulation of <strong>RNA stability</strong> controls protein synthesis levels; RNA-binding proteins and microRNAs modulate degradation rates.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h4 id="6-translation-">6. <strong>Translation</strong></h4>
+<ul>
+<li>Translation converts mRNA codons into amino acid sequences to form proteins.</li>
+<li>The <strong>genetic code</strong> consists of 64 codons encoding 20 amino acids plus start (AUG) and stop codons (UAA, UAG, UGA).</li>
+<li>The ribosome has three sites:<ul>
+<li><strong>A site:</strong> Binds incoming charged tRNAs.</li>
+<li><strong>P site:</strong> Holds tRNAs with growing polypeptide.</li>
+<li><strong>E site:</strong> Releases uncharged tRNAs.</li>
+</ul>
+</li>
+<li>Translation is powered by <strong>GTP hydrolysis</strong>, with elongation rates allowing rapid protein synthesis.</li>
+<li>The genetic code is nearly universal, supporting the theory of common ancestry.</li>
+</ul>
+<hr>
+<h4 id="7-regulation-of-gene-expression-">7. <strong>Regulation of Gene Expression</strong></h4>
+<ul>
+<li>Gene expression is tightly regulated, primarily at the <strong>transcriptional level</strong>.</li>
+<li><strong>Regulatory proteins</strong> (activators and repressors) bind promoter or enhancer regions to modulate RNA polymerase activity.</li>
+<li><strong>Homeobox genes</strong> encode transcription factors with homeodomains critical for embryonic development; humans have ~235 such genes.</li>
+<li>Mutations in regulatory genes, including <strong>tumor-suppressor genes</strong> and <strong>proto-oncogenes</strong>, are linked to cancer.</li>
+</ul>
+<hr>
+<h4 id="8-dna-repair-mechanisms-">8. <strong>DNA Repair Mechanisms</strong></h4>
+<ul>
+<li>DNA is constantly damaged chemically and physically; repair is essential to prevent mutations.</li>
+<li>Major repair pathways include:<ul>
+<li><strong>Direct reversal:</strong> Enzymes like glycosylases remove damaged bases without breaking DNA backbone.</li>
+<li><strong>Excision repair:</strong><ul>
+<li><strong>Base Excision Repair (BER)</strong></li>
+<li><strong>Nucleotide Excision Repair (NER)</strong></li>
+<li><strong>Mismatch Repair (MMR)</strong></li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Repair enzymes recognize and excise incorrect bases or nucleotides and fill the gaps with correct sequences.</li>
+<li>DNA repair is critical for genome integrity and prevention of genetic diseases.</li>
+</ul>
+<hr>
+<h4 id="9-purine-and-pyrimidine-metabolism-and-antimetabolites-">9. <strong>Purine and Pyrimidine Metabolism and Antimetabolites</strong></h4>
+<ul>
+<li><strong>Antimetabolites</strong> are compounds that inhibit normal metabolite functions, especially folic acid, purine, and pyrimidine metabolism.</li>
+<li>Examples:<ul>
+<li><strong>Methotrexate:</strong> A folic acid analog inhibiting dihydrofolate reductase, blocking DNA/RNA synthesis.</li>
+<li><strong>Pyrimidine analogs:</strong> Interfere with cytosine, thymine, and uracil metabolism.</li>
+<li><strong>Purine analogs:</strong> Mimic adenine and guanine, blocking nucleic acid synthesis (e.g., azathioprine used as an immunosuppressant).</li>
+</ul>
+</li>
+<li>Antimetabolites are utilized in chemotherapy and antibiotic development.</li>
+</ul>
+<hr>
+<h4 id="10-genetic-engineering-recombinant-dna-technology-">10. <strong>Genetic Engineering: Recombinant DNA Technology</strong></h4>
+<ul>
+<li>Genetic engineering manipulates DNA in vitro to create recombinant DNA molecules with desired traits.</li>
+<li>Example: Production of human insulin by inserting the insulin gene into <em>E. coli</em> plasmids.</li>
+<li>Techniques involve:<ul>
+<li>Use of <strong>restriction enzymes</strong> to cut DNA at palindromic sequences producing sticky or blunt ends.</li>
+<li><strong>DNA ligase</strong> to covalently join DNA fragments.</li>
+</ul>
+</li>
+<li>Horizontal gene transfer methods in bacteria include <strong>conjugation, transduction,</strong> and <strong>transformation</strong>.</li>
+<li>Recombinant DNA technology underpins modern biotechnology and genetic research.</li>
+</ul>
+<hr>
+<h4 id="11-dna-diagnostics-and-genetic-disorders-">11. <strong>DNA Diagnostics and Genetic Disorders</strong></h4>
+<ul>
+<li>DNA analysis is crucial in forensics, paternity testing, genetic disease diagnosis, pathogen detection, and evolutionary studies.</li>
+<li>Humans have 23 chromosome pairs and a maternally inherited mitochondrial genome.</li>
+<li>Genetic disorders arise from gene mutations or chromosomal abnormalities; they differ from congenital disorders caused by non-genetic factors.</li>
+<li>Genetic counseling and prenatal tests (e.g., amniocentesis) help assess risk for inherited diseases like Down syndrome and PKU.</li>
+<li>PKU is caused by mutations in phenylalanine metabolism enzymes, leading to toxic accumulation and intellectual disabilities unless managed by diet.</li>
+</ul>
+<hr>
+<h4 id="12-telomeres-and-telomerase-">12. <strong>Telomeres and Telomerase</strong></h4>
+<ul>
+<li><strong>Telomeres</strong> are protective chromosome end sequences that shorten with each cell division, limiting cell lifespan (replicative senescence).</li>
+<li><strong>Telomerase</strong> is an enzyme that extends telomeres by adding repeat sequences at the 3’ end, counteracting shortening.</li>
+<li>Telomerase consists of an RNA component (TERC) providing the template and a reverse transcriptase protein (TERT) catalyzing DNA synthesis.</li>
+<li>Telomerase activity is linked to aging and cancer cell immortality.</li>
+</ul>
+<hr>
+<h4 id="13-apoptosis-and-cell-death-">13. <strong>Apoptosis and Cell Death</strong></h4>
+<ul>
+<li>Cells die via programmed cell death (<strong>apoptosis</strong>) or accidental death (<strong>necrosis</strong>).</li>
+<li>Apoptosis involves cell shrinkage, chromatin condensation, membrane blebbing, and formation of vesicles cleared by phagocytes.</li>
+<li>Necrosis results in cell swelling, membrane rupture, and release of damaging cell contents.</li>
+<li>Apoptosis is regulated by caspase enzymes activated in cascades via internal or external stimuli involving death receptors.</li>
+</ul>
+<hr>
+<h3 id="timeline-table-key-molecular-biology-processes">Timeline Table: Key Molecular Biology Processes</h3>
+<table>
+<thead>
+<tr>
+<th>Process</th>
+<th>Key Features/Events</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DNA Replication</td>
+<td>Semiconservative, bidirectional, leading and lagging strand synthesis, replication forks, Okazaki fragments</td>
+</tr>
+<tr>
+<td>Transcription</td>
+<td>Initiation at promoters, RNA polymerase activity, elongation, rho-dependent and independent termination</td>
+</tr>
+<tr>
+<td>Post-transcriptional Processing</td>
+<td>RNA splicing, alternative splicing, nuclear export, RNA stability regulation</td>
+</tr>
+<tr>
+<td>Translation</td>
+<td>Ribosomal decoding of mRNA codons, tRNA charging, polypeptide elongation, termination at stop codons</td>
+</tr>
+<tr>
+<td>DNA Repair</td>
+<td>Direct reversal, excision repair (BER, NER, MMR), genome integrity maintenance</td>
+</tr>
+<tr>
+<td>Recombinant DNA Technology</td>
+<td>Restriction enzyme cutting, ligation, transformation, transgenic organisms</td>
+</tr>
+<tr>
+<td>Cell Death</td>
+<td>Apoptosis (programmed), necrosis (accidental)</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="keywords">Keywords</h3>
+<ul>
+<li>High-throughput biology</li>
+<li>Next-generation sequencing</li>
+<li>Recombinant DNA technology</li>
+<li>Gene expression regulation</li>
+<li>DNA replication</li>
+<li>DNA repair mechanisms</li>
+<li>Post-transcriptional modifications</li>
+<li>Alternative splicing</li>
+<li>Genetic code</li>
+<li>Telomerase</li>
+<li>Apoptosis</li>
+<li>Antimetabolites</li>
+<li>Genetic disorders</li>
+<li>Molecular diagnostics</li>
+</ul>
+
+</div>
+<div class="bottom-buttons">
+    <button id="mainMenuBtn">🏠 Main Menu</button>
+    <button id="quizBtn">🎯 Play Quiz</button>
+    <button id="nextLessonBtn">➡ Next Lesson</button>
+</div>
+<script>
+
+// MAIN MENU BUTTON
+document.getElementById("mainMenuBtn").addEventListener("click", function(){
+    window.location.href = "index.html";
+});
+
+// PLAY QUIZ BUTTON
+document.getElementById("quizBtn").addEventListener("click", function(){
+    window.location.href = "biotechnology_quiz/molecular_biology.html";
+});
+
+// NEXT LESSON BUTTON
+document.getElementById("nextLessonBtn").addEventListener("click", function(){
+    window.location.href = "Plant_physiology.html";
+});
+
+</script>
+</body>
+</html>

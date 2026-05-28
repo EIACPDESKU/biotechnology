@@ -1,0 +1,546 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+
+    <!-- RESPONSIVE FOR ALL SCREEN TYPES -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- PAGE TITLE -->
+    <title>Biostatistics</title>
+
+    <!-- OPTIONAL GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- MathJax for LaTeX Rendering -->
+    <script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: {
+            fontCache: 'global'
+        }
+    };
+    </script>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+
+    <!-- CUSTOM CSS -->
+    <style>
+
+        /* GENERAL PAGE STYLE */
+        body{
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background: #f4f7fb;
+            color: #222;
+            text-align: justify;
+        }
+
+        /* CONTENT CONTAINER */
+        .container{
+            max-width: 1100px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* H3 SECTION STYLE */
+        h3{
+            padding: 12px 18px;
+            border-radius: 8px;
+            color: white;
+            margin-top: 35px;
+            font-size: 1.3rem;
+        }
+
+        /* DIFFERENT COLORS FOR EACH H3 */
+        h3:nth-of-type(5n+1){
+            background: #0077b6;
+        }
+
+        h3:nth-of-type(5n+2){
+            background: #9b2226;
+        }
+
+        h3:nth-of-type(5n+3){
+            background: #2a9d8f;
+        }
+
+        h3:nth-of-type(5n+4){
+            background: #6a4c93;
+        }
+
+        h3:nth-of-type(5n+5){
+            background: #e76f51;
+        }
+
+        /* H4 STYLE */
+        h4{
+            color: #0b4f6c;
+            margin-top: 20px;
+        }
+
+        /* TABLE STYLE */
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table th,
+        table td{
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        table th{
+            background: #0b4f6c;
+            color: white;
+        }
+
+        /* BUTTON CONTAINER */
+        .bottom-buttons{
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* BUTTON STYLE */
+        .bottom-buttons button{
+            padding: 14px 22px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* BUTTON COLORS */
+        #mainMenuBtn{
+            background: #0077b6;
+        }
+
+        #quizBtn{
+            background: #2a9d8f;
+        }
+
+        #nextLessonBtn{
+            background: #9b2226;
+        }
+
+        /* HOVER EFFECT */
+        .bottom-buttons button:hover{
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        /* LIST STYLE */
+        ul li{
+            margin-bottom: 10px;
+        }
+
+        /* IMAGE RESPONSIVE */
+        img{
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media screen and (max-width: 768px){
+
+            body{
+                padding: 10px;
+            }
+
+            .container{
+                padding: 15px;
+            }
+
+            h3{
+                font-size: 1.1rem;
+            }
+
+            table{
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+
+            .bottom-buttons{
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .bottom-buttons button{
+                width: 100%;
+            }
+        }
+
+        @media screen and (max-width: 480px){
+
+            body{
+                font-size: 15px;
+            }
+
+            h3{
+                font-size: 1rem;
+                padding: 10px;
+            }
+
+            .bottom-buttons button{
+                font-size: 0.95rem;
+                padding: 12px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+<div class="container">
+<p>This chapter provides a comprehensive overview of <strong>biostatistics</strong>, emphasizing its application in biological sciences for designing experiments, collecting data, analyzing results, and interpreting findings. It covers fundamental statistical concepts, measures of central tendency and dispersion, probability theory, distributions, correlation and regression analysis, and hypothesis testing methods relevant to biological data.</p>
+<hr>
+<h3 id="1-introduction-to-biostatistics">1. Introduction to Biostatistics</h3>
+<ul>
+<li><strong>Biostatistics</strong> is a branch of <strong>applied mathematics</strong> focused on the collection, classification, analysis, and interpretation of biological data.</li>
+<li>It helps to understand variability, derive general laws from samples, design biological experiments, and validate experiment results.</li>
+<li>It is broadly classified into:<ul>
+<li><strong>Pure Statistics</strong> (descriptive, analytical, inductive, inferential)</li>
+<li><strong>Applied Statistics</strong> (application in biological data)</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="2-categories-of-statistics">2. Categories of Statistics</h3>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Description</th>
+<th>Examples/Functions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Descriptive</td>
+<td>Summarizes data features; reduces complexity</td>
+<td>Measures of central tendency (mean, median, mode), frequency tables, graphs</td>
+</tr>
+<tr>
+<td>Analytical</td>
+<td>Compares variables; establishes relationships</td>
+<td>Correlation, regression</td>
+</tr>
+<tr>
+<td>Inductive</td>
+<td>Draws conclusions and predictions from sample data</td>
+<td>Forecasting, decision making</td>
+</tr>
+<tr>
+<td>Inferential</td>
+<td>Hypothesis testing to accept or reject hypotheses</td>
+<td>Complex analysis, quality control</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Inferential statistics involve hypothesis testing including <strong>null and alternative hypotheses</strong>, <strong>alpha level</strong>, <strong>p-value</strong>, and managing false-positive and false-negative errors.</li>
+</ul>
+<hr>
+<h3 id="3-basic-statistical-concepts">3. Basic Statistical Concepts</h3>
+<ul>
+<li><strong>Variables:</strong> Characteristics that vary among individuals (e.g., body weight, age, income).</li>
+<li><strong>Data:</strong> Values obtained from observations or measurements.</li>
+<li><strong>Population:</strong> Entire group under study.</li>
+<li><strong>Sample:</strong> Subset of population.</li>
+<li><p>Types of samples:</p>
+<ul>
+<li>Simple random</li>
+<li>Systematic</li>
+<li>Stratified</li>
+<li>Cluster</li>
+<li>Convenience (nonrandom)</li>
+</ul>
+</li>
+<li><p><strong>Data Types:</strong></p>
+<ul>
+<li>Ungrouped data: individual observations.</li>
+<li>Grouped data: observations grouped by frequency.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="4-measures-of-central-tendency">4. Measures of Central Tendency</h3>
+<p>Measures that describe the center or typical value in a data set.</p>
+<h4 id="4-1-mode">4.1 Mode</h4>
+<ul>
+<li>Definition: Value(s) occurring most frequently.</li>
+<li>Can be unimodal, bimodal, or multimodal.</li>
+<li>Sensitive to data fluctuations, not mathematically manipulable.</li>
+<li>Useful for quick, practical insights, e.g., peak disease occurrence.</li>
+</ul>
+<p><strong>Example:</strong> Data points (minutes to pain relief):<br>$8, 8, 10, 10, 10, 12, 13, 14, 15, 16, 18$<br>Mode = $10$</p>
+<h4 id="4-2-median">4.2 Median</h4>
+<ul>
+<li>Definition: The middle value when data is sorted.</li>
+<li>Calculation:<ul>
+<li>Odd number of values: middle value.</li>
+<li>Even number: mean of two central values.</li>
+</ul>
+</li>
+<li>Robust to extreme values; preferred in skewed data.</li>
+<li>Used in sociological studies and survival analysis.</li>
+</ul>
+<p><strong>Example:</strong> Same data as above, median = $12$.</p>
+<h4 id="4-3-arithmetic-mean">4.3 Arithmetic Mean</h4>
+<ul>
+<li>Definition: Sum of values divided by number of values ($\bar{X} = \frac{\sum X_i}{N}$).</li>
+<li>Most commonly used measure, amenable to algebraic treatment.</li>
+<li>Sensitive to extreme values.</li>
+<li>Useful for further statistical analysis.</li>
+</ul>
+<p><strong>Example:</strong> Sum = 134, $N=11$, mean = $12.2$ minutes.</p>
+<hr>
+<h3 id="5-measures-of-dispersion">5. Measures of Dispersion</h3>
+<p>Describes the spread or variability in data.</p>
+<h4 id="5-1-range">5.1 Range</h4>
+<ul>
+<li>Difference between maximum and minimum values.</li>
+<li>Does not describe internal spread.</li>
+<li>Sensitive to extreme values.</li>
+</ul>
+<p>Example (pain relief data):<br>Range = $18 - 8 = 10$ minutes.</p>
+<h4 id="5-2-mean-deviation-variance-and-standard-deviation">5.2 Mean Deviation, Variance, and Standard Deviation</h4>
+<ul>
+<li><strong>Mean Deviation:</strong> Average of absolute deviations from the mean or median.</li>
+<li><strong>Variance ($\sigma^2$):</strong> Average of squared deviations from the mean.<br>$$ \sigma^2 = \frac{1}{N} \sum (X_i - \bar{X})^2 $$</li>
+<li><strong>Standard Deviation ($\sigma$):</strong> Square root of variance; measure of spread in original units.<br>$$ \sigma = \sqrt{\sigma^2} $$</li>
+</ul>
+<h4 id="5-3-coefficient-of-variation-cv-">5.3 Coefficient of Variation (CV)</h4>
+<ul>
+<li>Standard deviation expressed as percentage of mean:<br>$$ CV = \frac{\sigma}{\bar{X}} \times 100\% $$</li>
+<li>Useful for comparing variability across different data sets.</li>
+</ul>
+<hr>
+<h3 id="6-frequency-distributions-and-grouped-data">6. Frequency Distributions and Grouped Data</h3>
+<ul>
+<li>Data grouped by classes or frequencies.</li>
+<li>Calculation of mean, median, and mode adapted for grouped data.</li>
+<li>Median class and mode class determined by cumulative frequencies and highest frequency classes respectively.</li>
+<li><strong>Quartiles</strong> and <strong>percentiles</strong> divide data into portions:<ul>
+<li>1st quartile ($Q_1$): 25th percentile</li>
+<li>Median ($Q_2$): 50th percentile</li>
+<li>3rd quartile ($Q_3$): 75th percentile</li>
+</ul>
+</li>
+<li><strong>Interquartile Range (IQR):</strong><br>$$ IQR = Q_3 - Q_1 $$<br>Measures spread of middle 50% of data.</li>
+</ul>
+<hr>
+<h3 id="7-correlation-and-regression">7. Correlation and Regression</h3>
+<ul>
+<li><p><strong>Correlation:</strong> Measures strength and direction of linear relationship between two variables ($r$ ranges from -1 to +1).</p>
+<ul>
+<li>Positive correlation: both variables increase together.</li>
+<li>Negative correlation: one variable increases, the other decreases.</li>
+</ul>
+</li>
+<li><p><strong>Pearson’s Correlation Coefficient ($r$):</strong><br>$$ r = \frac{\sum (X_i - \bar{X})(Y_i - \bar{Y})}{\sqrt{\sum (X_i - \bar{X})^2 \sum (Y_i - \bar{Y})^2}} $$</p>
+</li>
+<li><p><strong>Regression Analysis:</strong><br>Defines dependency; estimates value of one variable based on another.<br>Linear regression equation:<br>$$ Y = a + bX $$<br>where $a$ = intercept, $b$ = slope.</p>
+</li>
+</ul>
+<hr>
+<h3 id="8-introduction-to-probability">8. Introduction to Probability</h3>
+<ul>
+<li>Probability measures likelihood of events occurring; ranges from 0 to 1.</li>
+<li><p>Key terms:</p>
+<ul>
+<li><strong>Experiment:</strong> Planned data collection process.</li>
+<li><strong>Sample space ($S$):</strong> Set of all possible outcomes.</li>
+<li><strong>Event:</strong> Subset of sample space.</li>
+<li><strong>Complementary event:</strong> Event that $A$ does not occur, denoted $A^c$.</li>
+</ul>
+</li>
+<li><p>Types of events:</p>
+<ul>
+<li>Impossible and sure events</li>
+<li>Simple events (one outcome)</li>
+<li>Compound events (multiple outcomes)</li>
+</ul>
+</li>
+<li><p>Probability formulas:</p>
+<ul>
+<li>Probability of event $E$:<br>$$ P(E) = \frac{\text{Number of favorable outcomes}}{\text{Total outcomes}} $$</li>
+<li>Complement rule:<br>$$ P(A^c) = 1 - P(A) $$</li>
+<li>Union and intersection of events:<ul>
+<li>$P(A \cup B) = P(A) + P(B) - P(A \cap B)$</li>
+<li>$P(A \cap B)$ = probability both events occur</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><p>Conditional probability:
+$$ P(A|B) = \frac{P(A \cap B)}{P(B)} $$</p>
+</li>
+</ul>
+<hr>
+<h3 id="9-permutations-and-combinations">9. Permutations and Combinations</h3>
+<ul>
+<li><strong>Permutation:</strong> Arrangement of $n$ objects in order:<br>$$ n! = n \times (n-1) \times \dots \times 1 $$</li>
+<li>Number of permutations of $n$ objects taken $r$ at a time:<br>$$ P(n,r) = \frac{n!}{(n-r)!} $$</li>
+<li><strong>Combination:</strong> Selection of $r$ objects from $n$ without regard to order:<br>$$ C(n,r) = \binom{n}{r} = \frac{n!}{r!(n-r)!} $$</li>
+</ul>
+<hr>
+<h3 id="10-probability-distributions">10. Probability Distributions</h3>
+<h4 id="10-1-binomial-distribution">10.1 Binomial Distribution</h4>
+<ul>
+<li>Models number of successes in $n$ independent trials with success probability $p$.</li>
+<li>Probability of $x$ successes:<br>$$ P(X=x) = \binom{n}{x} p^x (1-p)^{n-x} $$</li>
+<li>Mean and variance:<br>$$ E(X) = np, \quad Var(X) = npq $$<br>where $q = 1-p$.</li>
+</ul>
+<h4 id="10-2-poisson-distribution">10.2 Poisson Distribution</h4>
+<ul>
+<li>Models number of events occurring in fixed intervals when events happen independently at a constant rate $\lambda$.</li>
+<li>Probability of observing $x$ events:<br>$$ P(X=x) = \frac{e^{-\lambda} \lambda^x}{x!} $$</li>
+<li>Mean and variance both equal to $\lambda$.</li>
+</ul>
+<h4 id="10-3-normal-distribution">10.3 Normal Distribution</h4>
+<ul>
+<li>Continuous, symmetric, bell-shaped distribution defined by mean $\mu$ and standard deviation $\sigma$.</li>
+<li>Standardized normal variable:<br>$$ Z = \frac{X - \mu}{\sigma} $$</li>
+<li>Allows calculation of probabilities for ranges of values using Z-tables.</li>
+</ul>
+<hr>
+<h3 id="11-hypothesis-testing-and-chi-square-test">11. Hypothesis Testing and Chi-Square Test</h3>
+<ul>
+<li><p>Hypothesis testing involves:</p>
+<ul>
+<li>Formulating null ($H_0$) and alternative ($H_A$) hypotheses.</li>
+<li>Choosing significance level ($\alpha$).</li>
+<li>Using test statistics to accept or reject $H_0$.</li>
+</ul>
+</li>
+<li><p><strong>Chi-square ($\chi^2$) Goodness-of-Fit Test:</strong></p>
+<ul>
+<li>Tests if observed frequency distribution fits expected distribution.</li>
+<li>Test statistic:<br>$$ \chi^2 = \sum \frac{(O_i - E_i)^2}{E_i} $$</li>
+<li>Degrees of freedom = number of categories - 1.</li>
+<li>Reject $H_0$ if $\chi^2$ calculated &gt; $\chi^2$ critical value from table.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Example:</strong> Testing if observed customer distribution matches owner’s claim; null hypothesis rejected when $\chi^2{calculated} = 11.44 &gt; \chi^2{critical} = 11.07$.</p>
+<hr>
+<h3 id="12-key-formulas-summary">12. Key Formulas Summary</h3>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Formula/Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mean</td>
+<td>$$ \bar{X} = \frac{\sum X_i}{N} $$</td>
+</tr>
+<tr>
+<td>Median (odd N)</td>
+<td>Middle value after sorting</td>
+</tr>
+<tr>
+<td>Median (even N)</td>
+<td>$$ \text{Median} = \frac{(N/2)^{th} + (N/2 +1)^{th}}{2} $$</td>
+</tr>
+<tr>
+<td>Mode</td>
+<td>Most frequent value</td>
+</tr>
+<tr>
+<td>Range</td>
+<td>$$ \text{Range} = X<em>{max} - X</em>{min} $$</td>
+</tr>
+<tr>
+<td>Variance</td>
+<td>$$ \sigma^2 = \frac{1}{N} \sum (X_i - \bar{X})^2 $$</td>
+</tr>
+<tr>
+<td>Standard Deviation</td>
+<td>$$ \sigma = \sqrt{\sigma^2} $$</td>
+</tr>
+<tr>
+<td>Coefficient of Variation</td>
+<td>$$ CV = \frac{\sigma}{\bar{X}} \times 100\% $$</td>
+</tr>
+<tr>
+<td>Pearson Correlation ($r$)</td>
+<td>$$ r = \frac{\sum (X_i - \bar{X})(Y_i - \bar{Y})}{\sqrt{\sum (X_i - \bar{X})^2 \sum (Y_i - \bar{Y})^2}} $$</td>
+</tr>
+<tr>
+<td>Linear Regression</td>
+<td>$$ Y = a + bX $$</td>
+</tr>
+<tr>
+<td>Binomial Probability</td>
+<td>$$ P(X=x) = \binom{n}{x} p^x (1-p)^{n-x} $$</td>
+</tr>
+<tr>
+<td>Poisson Probability</td>
+<td>$$ P(X=x) = \frac{e^{-\lambda} \lambda^x}{x!} $$</td>
+</tr>
+<tr>
+<td>Chi-square Statistic</td>
+<td>$$ \chi^2 = \sum \frac{(O_i - E_i)^2}{E_i} $$</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="13-key-insights">13. Key Insights</h3>
+<ul>
+<li><strong>Measures of central tendency</strong> (mean, median, mode) summarize typical data values but differ in sensitivity to outliers.</li>
+<li><strong>Dispersion measures</strong> (range, variance, standard deviation) describe data variability, with standard deviation being the most informative.</li>
+<li><strong>Correlation</strong> quantifies the strength of linear relationships; <strong>regression</strong> models dependence.</li>
+<li><strong>Probability theory</strong> underpins inferential statistics, supporting conclusions about populations from samples.</li>
+<li><strong>Hypothesis testing</strong> provides a framework to validate scientific claims.</li>
+<li>Statistical distributions (binomial, Poisson, normal) model diverse biological phenomena.</li>
+<li>Proper sampling and understanding types of data are crucial for reliable statistical analysis.</li>
+</ul>
+</div>
+<div class="bottom-buttons">
+    <button id="mainMenuBtn">🏠 Main Menu</button>
+    <button id="quizBtn">🎯 Play Quiz</button>
+    <button id="nextLessonBtn">➡ Next Lesson</button>
+</div>
+<script>
+
+// MAIN MENU BUTTON
+document.getElementById("mainMenuBtn").addEventListener("click", function(){
+    window.location.href = "index.html";
+});
+
+// PLAY QUIZ BUTTON
+document.getElementById("quizBtn").addEventListener("click", function(){
+    window.location.href = "biotechnology_quiz/biostatistics.html";
+});
+
+// NEXT LESSON BUTTON
+document.getElementById("nextLessonBtn").addEventListener("click", function(){
+    window.location.href = "Bioinformatics.html";
+});
+
+</script>
+</body>
+</html>

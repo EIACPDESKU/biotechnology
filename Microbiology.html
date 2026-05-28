@@ -1,0 +1,607 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+
+    <!-- RESPONSIVE FOR ALL SCREEN TYPES -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- PAGE TITLE -->
+    <title>Microbiology</title>
+
+    <!-- OPTIONAL GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- MathJax for LaTeX Rendering -->
+    <script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: {
+            fontCache: 'global'
+        }
+    };
+    </script>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+
+    <!-- CUSTOM CSS -->
+    <style>
+
+        /* GENERAL PAGE STYLE */
+        body{
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background: #f4f7fb;
+            color: #222;
+            text-align: justify;
+        }
+
+        /* CONTENT CONTAINER */
+        .container{
+            max-width: 1100px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* H3 SECTION STYLE */
+        h3{
+            padding: 12px 18px;
+            border-radius: 8px;
+            color: white;
+            margin-top: 35px;
+            font-size: 1.3rem;
+        }
+
+        /* DIFFERENT COLORS FOR EACH H3 */
+        h3:nth-of-type(5n+1){
+            background: #0077b6;
+        }
+
+        h3:nth-of-type(5n+2){
+            background: #9b2226;
+        }
+
+        h3:nth-of-type(5n+3){
+            background: #2a9d8f;
+        }
+
+        h3:nth-of-type(5n+4){
+            background: #6a4c93;
+        }
+
+        h3:nth-of-type(5n+5){
+            background: #e76f51;
+        }
+
+        /* H4 STYLE */
+        h4{
+            color: #0b4f6c;
+            margin-top: 20px;
+        }
+
+        /* TABLE STYLE */
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table th,
+        table td{
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        table th{
+            background: #0b4f6c;
+            color: white;
+        }
+
+        /* BUTTON CONTAINER */
+        .bottom-buttons{
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* BUTTON STYLE */
+        .bottom-buttons button{
+            padding: 14px 22px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* BUTTON COLORS */
+        #mainMenuBtn{
+            background: #0077b6;
+        }
+
+        #quizBtn{
+            background: #2a9d8f;
+        }
+
+        #nextLessonBtn{
+            background: #9b2226;
+        }
+
+        /* HOVER EFFECT */
+        .bottom-buttons button:hover{
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        /* LIST STYLE */
+        ul li{
+            margin-bottom: 10px;
+        }
+
+        /* IMAGE RESPONSIVE */
+        img{
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media screen and (max-width: 768px){
+
+            body{
+                padding: 10px;
+            }
+
+            .container{
+                padding: 15px;
+            }
+
+            h3{
+                font-size: 1.1rem;
+            }
+
+            table{
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+
+            .bottom-buttons{
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .bottom-buttons button{
+                width: 100%;
+            }
+        }
+
+        @media screen and (max-width: 480px){
+
+            body{
+                font-size: 15px;
+            }
+
+            h3{
+                font-size: 1rem;
+                padding: 10px;
+            }
+
+            .bottom-buttons button{
+                font-size: 0.95rem;
+                padding: 12px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+<div class="container">
+<p>This chapter provides a comprehensive overview of microbiology, covering fundamental concepts, microbial classification, cultivation techniques, microbial growth, fermentation, microbial roles in food and environment, stress responses, virology, microbial interactions with plants and animals, nutrient cycling, bioremediation, and wastewater treatment. It integrates historical perspectives, cellular biology, taxonomy, and applied microbiology, emphasizing microbes&#39; significance in health, industry, and ecology.</p>
+<hr>
+<h3 id="1-introduction-to-microbiology">1. Introduction to Microbiology</h3>
+<ul>
+<li><strong>Microbiology</strong> is the study of microscopic organisms including unicellular, multicellular, and acellular entities such as bacteria, fungi, viruses, algae, and protozoa.</li>
+<li>Microorganisms are ubiquitous, inhabiting diverse environments such as soil, water, hot springs, ocean floors, atmosphere, rocks, and the human body.</li>
+<li>Two major cell types:<ul>
+<li><strong>Prokaryotic</strong>: Simple cells without nucleus (e.g., blue-green algae).</li>
+<li><strong>Eukaryotic</strong>: Complex cells with nucleus and membrane-bound organelles.</li>
+</ul>
+</li>
+<li>Microbes are crucial in biotechnology, molecular biology, immunology, food technology, genetic engineering, and environmental sustainability.</li>
+</ul>
+<hr>
+<h3 id="2-origin-of-life">2. Origin of Life</h3>
+<ul>
+<li>Two main hypotheses:<ul>
+<li><strong>Abiogenesis</strong> (Spontaneous Generation): Life arises from non-living matter; historically supported by Aristotle, Needham, Spallanzani.</li>
+<li><strong>Biogenesis</strong>: Life arises from pre-existing life; supported by Redi, Schwann, Tyndall.</li>
+</ul>
+</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Scientist</th>
+<th>Contribution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Antonie van Leeuwenhoek</td>
+<td>First observed microorganisms, designed first microscope</td>
+</tr>
+<tr>
+<td>Louis Pasteur</td>
+<td>Disproved spontaneous generation, developed pasteurization and vaccines</td>
+</tr>
+<tr>
+<td>Ferdinand Julius Cohn</td>
+<td>Classified bacteria shapes</td>
+</tr>
+<tr>
+<td>Robert Hooke</td>
+<td>Coined the term “cell”</td>
+</tr>
+<tr>
+<td>Robert Koch</td>
+<td>Established Koch’s postulates proving bacterial causation of disease</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="3-pure-culture-techniques">3. Pure Culture Techniques</h3>
+<ul>
+<li>Pure cultures contain only one microorganism species grown under controlled lab conditions.</li>
+<li><strong>Five I’s of Microbiology</strong>: Inoculation, Isolation, Incubation, Inspection, Identification.</li>
+<li>Aerobic and anaerobic culture methods are detailed, including:<ul>
+<li><strong>Streak culture</strong>: Isolation of colonies on agar plates.</li>
+<li><strong>Lawn culture</strong>: Uniform bacterial growth useful for phage typing and antibiotic testing.</li>
+<li><strong>Pour plate vs Spread plate</strong>:</li>
+</ul>
+</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Pour Plate Method</th>
+<th>Spread Plate Method</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Preparation</td>
+<td>Inoculum mixed with molten agar before pouring</td>
+<td>Inoculum spread on solidified agar surface</td>
+</tr>
+<tr>
+<td>Colony location</td>
+<td>Embedded within and on medium</td>
+<td>Only on surface of agar</td>
+</tr>
+<tr>
+<td>Area for growth</td>
+<td>Larger</td>
+<td>Smaller</td>
+</tr>
+<tr>
+<td>Application</td>
+<td>Counting total colonies, identification</td>
+<td>Isolation of specific colonies</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Anaerobic cultures achieved by oxygen displacement, absorption, reduction, or vacuum production.</li>
+<li>Special techniques include capillary pipette and micromanipulator methods for isolating single cells.</li>
+</ul>
+<hr>
+<h3 id="4-preservation-of-pure-cultures">4. Preservation of Pure Cultures</h3>
+<ul>
+<li>Essential to maintain viability and purity; methods include:<ul>
+<li><strong>Refrigeration</strong>: Short-term storage at 0-4°C.</li>
+<li><strong>Paraffin method</strong>: Anaerobic, room temperature, long-term.</li>
+<li><strong>Cryopreservation</strong>: Freezing at -196°C in liquid nitrogen with protectants.</li>
+<li><strong>Lyophilization (Freeze-drying)</strong>: Freezing and vacuum drying to dormancy for years.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="5-measurement-of-microbial-growth">5. Measurement of Microbial Growth</h3>
+<ul>
+<li>Methods include:<ul>
+<li>Petroff-Hausser counting chamber for direct counting.</li>
+<li>Serial dilution and colony counting for viable cells.</li>
+<li>Membrane filtration for low microbial concentration samples.</li>
+<li>Turbidity measurement (optical density $OD$ proportional to bacterial concentration).</li>
+<li>Mass determination by wet or dry biomass weight.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="6-sterilization">6. Sterilization</h3>
+<ul>
+<li>Destruction of all microbial life forms via:<ul>
+<li><strong>Physical methods</strong>: Heat (autoclave, pasteurization, flaming, incineration, hot air oven), radiation (UV, X-rays, gamma rays), filtration.</li>
+<li><strong>Chemical methods</strong>: Ethylene oxide, gluteraldehyde, formaldehyde, hydrogen peroxide, peracetic acid.</li>
+</ul>
+</li>
+<li>Autoclave conditions: $121^\circ C$ for 20 minutes at 15 psi.</li>
+<li>Pasteurization: Heating milk at $60^\circ C$ for 30 min or $72^\circ C$ for 15 sec.</li>
+</ul>
+<hr>
+<h3 id="7-cell-structure">7. Cell Structure</h3>
+<ul>
+<li><p><strong>Prokaryotic cells</strong> lack nucleus; classified into Bacteria and Archaea.</p>
+<ul>
+<li>Bacteria shapes: Cocci, Bacilli, Spirilla.</li>
+<li>Cell envelope includes plasma membrane, mesosomes, cell wall (peptidoglycan), glycocalyx, capsule, cytoplasm, nucleoid, plasmids, and appendages (flagella, fimbriae, pili).</li>
+<li>Archaea differ by membrane chemistry, lack peptidoglycan, survive extreme environments.</li>
+</ul>
+</li>
+<li><p><strong>Eukaryotic cells</strong> have nucleus, membrane-bound organelles.</p>
+<ul>
+<li>Include Protists, Fungi, Plants, Animals.</li>
+<li>Fungi have chitin cell walls; plants have cellulose walls and chloroplasts.</li>
+<li>Animals lack cell walls, have complex tissues and motility.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="8-taxonomy">8. Taxonomy</h3>
+<ul>
+<li>Biological classification system organizing organisms hierarchically: Kingdom, Phylum, Class, Order, Family, Genus, Species.</li>
+<li>Objectives:<ul>
+<li>Classify organisms based on phenotypic traits.</li>
+<li>Assign Latinized binomial names (genus and species).</li>
+<li>Facilitate identification.</li>
+</ul>
+</li>
+<li>Types:<ul>
+<li>Classical taxonomy: Morphological, biochemical, pathogenic traits.</li>
+<li>Molecular taxonomy: Based on DNA/protein sequence analysis.</li>
+</ul>
+</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Characteristic Type</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Morphological</td>
+<td>Cell shape, arrangement, flagella, spores</td>
+</tr>
+<tr>
+<td>Cultural</td>
+<td>Oxygen requirements, temperature, pH tolerance</td>
+</tr>
+<tr>
+<td>Physiological/Biochemical</td>
+<td>Nutrition type, metabolism, nitrogen source</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="9-microbial-growth">9. Microbial Growth</h3>
+<ul>
+<li><p>Growth phases in batch culture:</p>
+<ul>
+<li><strong>Lag phase:</strong> Cells metabolically active but not dividing.</li>
+<li><strong>Log phase:</strong> Exponential growth, doubling at a specific rate $\mu$ where $dX/dt = \mu X$.</li>
+<li><strong>Stationary phase:</strong> Growth rate equals death rate; nutrient depletion and waste accumulation.</li>
+<li><strong>Death phase:</strong> Decline in viable cells due to adverse conditions.</li>
+</ul>
+</li>
+<li><p><strong>Generation time (doubling time)</strong> is time to double biomass; calculated as:</p>
+</li>
+</ul>
+<p>$$t_d = \frac{0.693}{\mu}$$</p>
+<ul>
+<li>Continuous culture allows constant nutrient supply and waste removal maintaining steady growth.</li>
+<li>Fed-batch culture involves periodic addition of nutrients without removing culture, increasing biomass and metabolites.</li>
+<li>Specialized growth types: synchronous growth (cells in same stage), diauxic growth (utilization of two sugars sequentially).</li>
+</ul>
+<hr>
+<h3 id="10-microbial-fermentation">10. Microbial Fermentation</h3>
+<ul>
+<li>Biochemical transformation of substrates by microbial enzymes.</li>
+<li>Two types:<ul>
+<li><strong>Solid State Fermentation (SSF):</strong> Microbial growth on solid substrates (e.g., mushroom cultivation).</li>
+<li><strong>Submerged Fermentation (SmF):</strong> Microbes submerged in nutrient liquid; scalable but costly.</li>
+</ul>
+</li>
+<li>Used for production of enzymes, organic acids, solvents, amino acids.</li>
+</ul>
+<hr>
+<h3 id="11-role-of-microbes-in-food-industry">11. Role of Microbes in Food Industry</h3>
+<ul>
+<li>Microbial fermentation used in dairy (yogurt, cheese), alcoholic beverages (beer, wine), and food preservation.</li>
+<li>Important microbes:<ul>
+<li><strong>Bacteria:</strong> Lactobacillus, Streptococcus (e.g., yogurt production).</li>
+<li><strong>Yeasts:</strong> Saccharomyces cerevisiae (beer, bread).</li>
+<li><strong>Molds:</strong> Penicillium (cheese ripening).</li>
+</ul>
+</li>
+<li>Pathogenic spoilage organisms include Salmonella, Listeria, Clostridium.</li>
+<li><strong>Single Cell Proteins (SCP):</strong> Microbial biomass as protein-rich food/feed.</li>
+</ul>
+<hr>
+<h3 id="12-production-of-dairy-products">12. Production of Dairy Products</h3>
+<ul>
+<li>Milk composition: proteins (~2.5%), lactose (5%), fats (3.6%), water (87.5%).</li>
+<li>Fermentation converts lactose to lactic acid, preserving milk.</li>
+<li>Cheese production includes inoculation, curdling, cutting, molding, pressing, salting, drying.</li>
+</ul>
+<hr>
+<h3 id="13-microbial-stress-response">13. Microbial Stress-Response</h3>
+<ul>
+<li>Microbes face environmental stresses (temperature, pH, oxygen, nutrients).</li>
+<li>Stress responses include elimination of stressor, damage repair, or escaping conditions.</li>
+<li>Examples: heat/cold shock, oxidative stress, sporulation, DNA repair mechanisms.</li>
+</ul>
+<hr>
+<h3 id="14-virology">14. Virology</h3>
+<ul>
+<li>Viruses are submicroscopic infectious agents with either DNA or RNA but never both.</li>
+<li>Viruses depend on host cellular machinery for replication.</li>
+<li>Virus structure: nucleic acid core, protein capsid, sometimes lipid envelope.</li>
+<li>Replication steps: attachment, penetration, uncoating, replication, assembly, release.</li>
+<li>Virions are complete infectious virus particles.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Virus Properties</th>
+<th>Living Traits</th>
+<th>Non-living Traits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Genetic material + protein</td>
+<td>Infectious; cause disease</td>
+<td>Can be crystallized indefinitely</td>
+</tr>
+<tr>
+<td>Replicate inside host</td>
+<td>Cause mutations</td>
+<td>Metabolically inert outside host</td>
+</tr>
+<tr>
+<td>No energy synthesis enzymes</td>
+<td>Enzymatic changes possible in vitro</td>
+<td>No functional autonomy</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="15-viroids-and-prions">15. Viroids and Prions</h3>
+<ul>
+<li><strong>Viroids:</strong> Small infectious RNA molecules without protein coat; infect plants.</li>
+<li><strong>Prions:</strong> Misfolded proteins causing neurodegenerative diseases; non-replicating but pathogenic (e.g., mad cow disease).</li>
+</ul>
+<hr>
+<h3 id="16-plant-microbe-interactions">16. Plant-Microbe Interactions</h3>
+<ul>
+<li>Microbes colonize plants as epiphytes (surface) or endophytes (interior).</li>
+<li>Relationships:<ul>
+<li><strong>Mutualism:</strong> Both benefit (e.g., Rhizobium in root nodules).</li>
+<li><strong>Commensalism:</strong> One benefits, other unaffected (e.g., barnacles on sharks).</li>
+<li><strong>Amensalism:</strong> One harmed, other unaffected (e.g., algal blooms).</li>
+<li><strong>Parasitism:</strong> One benefits at expense of other (pathogens).</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="17-animal-microbe-interactions">17. Animal-Microbe Interactions</h3>
+<ul>
+<li>Human body harbors normal flora critical for health.</li>
+<li>Flora found on skin, respiratory tract, gut, genitourinary tract.</li>
+<li>Sterile sites (e.g., brain, blood) normally free of microbes.</li>
+<li>Skin flora includes groups like diphtheroids, micrococci, staphylococci, and fungi.</li>
+</ul>
+<hr>
+<h3 id="18-nutrient-cycling">18. Nutrient Cycling</h3>
+<ul>
+<li>Natural recycling of essential elements (carbon, nitrogen, oxygen, water) between biotic and abiotic components.</li>
+<li><strong>Carbon cycle:</strong> Photosynthesis fixes CO$_2$, respiration and combustion release it.</li>
+<li><strong>Nitrogen cycle:</strong> Nitrogen fixation by bacteria converts N$_2$ to ammonia; nitrification, denitrification complete cycle.</li>
+<li>Maintains ecosystem equilibrium and nutrient availability.</li>
+</ul>
+<hr>
+<h3 id="19-bioremediation">19. Bioremediation</h3>
+<ul>
+<li>Use of microbes to clean contaminated environments.</li>
+<li>Two microbial sources:<ul>
+<li>Indigenous microbes stimulated by adding nutrients or oxygen.</li>
+<li>Exogenous microbes introduced to degrade pollutants.</li>
+</ul>
+</li>
+<li>Techniques include:<ul>
+<li><strong>In situ</strong>: Bioventing, biostimulation, biosparging, bioaugmentation, phytoremediation.</li>
+<li><strong>Ex situ</strong>: Biopiles, composting, land farming.</li>
+</ul>
+</li>
+<li>Requires oxygen, nutrients, appropriate pH, moisture for optimal microbial activity.</li>
+</ul>
+<hr>
+<h3 id="20-wastewater-treatment">20. Wastewater Treatment</h3>
+<ul>
+<li>Multi-step process to remove contaminants from sewage:<ol>
+<li><strong>Preliminary treatment:</strong> Screening, grit removal.</li>
+<li><strong>Primary treatment:</strong> Sedimentation to remove solids, oils.</li>
+<li><strong>Secondary treatment:</strong> Microbial degradation of organic matter.</li>
+<li><strong>Tertiary treatment:</strong> Chemical disinfection, nutrient removal.</li>
+<li><strong>Sludge processing:</strong> Thickening, digestion (anaerobic), dewatering.</li>
+<li><strong>Effluent discharge:</strong> Treated water released or reused.</li>
+</ol>
+</li>
+</ul>
+<hr>
+<h3 id="key-insights">Key Insights</h3>
+<ul>
+<li>Microbiology integrates cellular biology, taxonomy, ecology, and industrial applications.</li>
+<li>Microbial cultivation techniques enable pure culture isolation critical for study and industrial use.</li>
+<li>Microbial growth follows distinct phases with mathematical models describing kinetics.</li>
+<li>Microbes play crucial roles in food production, environmental nutrient cycling, bioremediation, and health.</li>
+<li>Viruses, viroids, and prions represent non-cellular infectious agents with unique biology.</li>
+<li>Understanding microbial stress responses and interactions with hosts informs disease control and biotechnology.</li>
+<li>Wastewater treatment utilizes microbial processes to reduce pollution and recycle resources.</li>
+</ul>
+<hr>
+<h3 id="references">References</h3>
+<ul>
+<li>Bergey’s Manual of Determinative Bacteriology (1994)</li>
+<li>Prescott’s Microbiology, Willey et al. (2007)</li>
+<li>Microbiology: An Introduction, Tortora et al. (2016)</li>
+<li>Hall Principles of Fermentation Technology, Stanbury et al. (2016)</li>
+<li>Modern Industrial Microbiology and Biotechnology, Okafor (2007)</li>
+<li>Medical Microbiology, Greenwood et al. (2012)</li>
+<li>General Microbiology, Stanier et al. (2005)</li>
+</ul>
+
+</div>
+<div class="bottom-buttons">
+    <button id="mainMenuBtn">🏠 Main Menu</button>
+    <button id="quizBtn">🎯 Play Quiz</button>
+    <button id="nextLessonBtn">➡ Next Lesson</button>
+</div>
+<script>
+
+// MAIN MENU BUTTON
+document.getElementById("mainMenuBtn").addEventListener("click", function(){
+    window.location.href = "index.html";
+});
+
+// PLAY QUIZ BUTTON
+document.getElementById("quizBtn").addEventListener("click", function(){
+    window.location.href = "biotechnology_quiz/microbiology.html";
+});
+
+// NEXT LESSON BUTTON
+document.getElementById("nextLessonBtn").addEventListener("click", function(){
+    window.location.href = "Immunology.html";
+});
+
+</script>
+</body>
+</html>

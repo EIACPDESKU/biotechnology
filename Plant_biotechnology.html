@@ -1,0 +1,700 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+
+    <!-- RESPONSIVE FOR ALL SCREEN TYPES -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- PAGE TITLE -->
+    <title>Plant Biotechnology</title>
+
+    <!-- OPTIONAL GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- MathJax for LaTeX Rendering -->
+    <script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: {
+            fontCache: 'global'
+        }
+    };
+    </script>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+
+    <!-- CUSTOM CSS -->
+    <style>
+
+        /* GENERAL PAGE STYLE */
+        body{
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background: #f4f7fb;
+            color: #222;
+            text-align: justify;
+        }
+
+        /* CONTENT CONTAINER */
+        .container{
+            max-width: 1100px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* H3 SECTION STYLE */
+        h3{
+            padding: 12px 18px;
+            border-radius: 8px;
+            color: white;
+            margin-top: 35px;
+            font-size: 1.3rem;
+        }
+
+        /* DIFFERENT COLORS FOR EACH H3 */
+        h3:nth-of-type(5n+1){
+            background: #0077b6;
+        }
+
+        h3:nth-of-type(5n+2){
+            background: #9b2226;
+        }
+
+        h3:nth-of-type(5n+3){
+            background: #2a9d8f;
+        }
+
+        h3:nth-of-type(5n+4){
+            background: #6a4c93;
+        }
+
+        h3:nth-of-type(5n+5){
+            background: #e76f51;
+        }
+
+        /* H4 STYLE */
+        h4{
+            color: #0b4f6c;
+            margin-top: 20px;
+        }
+
+        /* TABLE STYLE */
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table th,
+        table td{
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        table th{
+            background: #0b4f6c;
+            color: white;
+        }
+
+        /* BUTTON CONTAINER */
+        .bottom-buttons{
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* BUTTON STYLE */
+        .bottom-buttons button{
+            padding: 14px 22px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* BUTTON COLORS */
+        #mainMenuBtn{
+            background: #0077b6;
+        }
+
+        #quizBtn{
+            background: #2a9d8f;
+        }
+
+        #nextLessonBtn{
+            background: #9b2226;
+        }
+
+        /* HOVER EFFECT */
+        .bottom-buttons button:hover{
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        /* LIST STYLE */
+        ul li{
+            margin-bottom: 10px;
+        }
+
+        /* IMAGE RESPONSIVE */
+        img{
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media screen and (max-width: 768px){
+
+            body{
+                padding: 10px;
+            }
+
+            .container{
+                padding: 15px;
+            }
+
+            h3{
+                font-size: 1.1rem;
+            }
+
+            table{
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+
+            .bottom-buttons{
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .bottom-buttons button{
+                width: 100%;
+            }
+        }
+
+        @media screen and (max-width: 480px){
+
+            body{
+                font-size: 15px;
+            }
+
+            h3{
+                font-size: 1rem;
+                padding: 10px;
+            }
+
+            .bottom-buttons button{
+                font-size: 0.95rem;
+                padding: 12px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+<div class="container">
+<p>Plant biotechnology integrates a variety of advanced technologies to enhance crop yield, quality, and industrial products. It profoundly impacts agriculture, horticulture, and forestry by enabling the large-scale production of improved plants through methods such as micropropagation, genetic engineering, somatic hybridization, and synthetic seed technology. This summary captures the fundamental concepts, techniques, and applications discussed in the source content, emphasizing key insights and their roles in modern plant biotechnology.</p>
+<hr>
+<h3 id="core-concepts-in-plant-biotechnology">Core Concepts in Plant Biotechnology</h3>
+<ul>
+<li><strong>Plant Biotechnology</strong>: A multidisciplinary field that combines tissue culture, genetic engineering, and molecular breeding (e.g., Marker-Assisted Selection, MAS) to improve plants qualitatively and quantitatively.</li>
+<li><strong>Tissue Culture</strong>: In vitro cultivation of plant parts under sterile conditions, essential for clonal propagation, virus elimination, secondary metabolite production, and genetic modification.</li>
+<li><strong>Genetic Engineering</strong>: Manipulates plant genomes for trait improvement via recombinant DNA technology.</li>
+<li><strong>Molecular Breeding</strong>: Uses molecular markers for rapid and precise selection of desired traits.</li>
+</ul>
+<hr>
+<h3 id="plant-tissue-culture-techniques-and-applications">Plant Tissue Culture Techniques and Applications</h3>
+<p><strong>Key applications of tissue culture include:</strong></p>
+<ul>
+<li>Crop improvement (pest/disease resistance, abiotic stress tolerance).</li>
+<li>Pharmaceutical and industrial production (edible vaccines, bioplastics, secondary metabolites).</li>
+<li>Plant breeding for genetic diversity and hybridization.</li>
+<li>Production of virus-free plants and germplasm preservation.</li>
+</ul>
+<h4 id="types-of-culture">Types of Culture</h4>
+<table>
+<thead>
+<tr>
+<th>Culture Type</th>
+<th>Description &amp; Application</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Callus Culture</td>
+<td>Undifferentiated cell masses produced from explants; used for organogenesis, embryogenesis, and somaclonal variation.</td>
+</tr>
+<tr>
+<td>Cell Suspension Culture</td>
+<td>Single-cell cultures in liquid media; used for large-scale secondary metabolite and recombinant protein production.</td>
+</tr>
+<tr>
+<td>Organ Culture</td>
+<td>Culturing isolated organs like roots, leaves, or stems for specific purposes (e.g., seed germination improvement).</td>
+</tr>
+<tr>
+<td>Embryo Culture</td>
+<td>Culturing immature embryos to overcome seed dormancy and hybridization barriers.</td>
+</tr>
+<tr>
+<td>Ovule/Ovary Culture</td>
+<td>Used for haploid production and overcoming embryo abortion in wide crosses.</td>
+</tr>
+<tr>
+<td>Anther/Microspore Culture</td>
+<td>Production of haploid plants for rapid homozygous line development.</td>
+</tr>
+<tr>
+<td>Protoplast Culture</td>
+<td>Culturing plant cells without cell walls, used for somatic hybridization and direct gene transfer.</td>
+</tr>
+<tr>
+<td>Meristem Culture</td>
+<td>Culturing apical meristems to produce virus-free plants.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="media-and-growth-conditions">Media and Growth Conditions</h3>
+<ul>
+<li><strong>Basal Media</strong>: Provide essential macronutrients (e.g., $N$, $P$, $K$, $Ca$, $Mg$), micronutrients (e.g., $Mn$, $Zn$, $Fe$), vitamins (B-complex, ascorbic acid), and carbon sources (sucrose, maltose).</li>
+<li><strong>Common Media Types</strong>:</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Medium</th>
+<th>Common Uses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Murashige and Skoog (MS)</td>
+<td>General tissue culture, organogenesis, regeneration</td>
+</tr>
+<tr>
+<td>Woody Plant Medium (WPM)</td>
+<td>Woody species culture, better for trees than MS</td>
+</tr>
+<tr>
+<td>Knudson’s Medium</td>
+<td>Orchid and fern tissue culture</td>
+</tr>
+<tr>
+<td>White Medium</td>
+<td>Root, shoot, and callus culture</td>
+</tr>
+<tr>
+<td>Linsmaier and Skoog</td>
+<td>Organogenesis, micropropagation, suspension culture</td>
+</tr>
+<tr>
+<td>Gamborg (B5)</td>
+<td>Protoplast culture</td>
+</tr>
+<tr>
+<td>Nitsch and Nitsch</td>
+<td>Anther culture</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Growth Regulators</strong>: Auxins (e.g., IAA, NAA, 2,4-D), cytokinins (e.g., BAP, zeatin), gibberellins, abscisic acid, and jasmonic acid regulate morphogenesis, rooting, and shoot proliferation.</li>
+<li><strong>Sterile Conditions</strong>: Critical for successful culture; involves surface sterilization of explants using chemicals (e.g., sodium hypochlorite, ethanol) and use of laminar flow cabinets with HEPA filters.</li>
+<li><strong>Culture Conditions</strong>: Typically maintained at $22–25^\circ C$, 16-hour photoperiod, and $50–90\%$ relative humidity; cultures grown in petri plates, test tubes, Magenta boxes, or flasks.</li>
+</ul>
+<hr>
+<h3 id="plant-regeneration-and-morphogenesis">Plant Regeneration and Morphogenesis</h3>
+<ul>
+<li><strong>Totipotency</strong>: Plant cells can regenerate into whole plants via dedifferentiation (forming callus) and redifferentiation (organogenesis or embryogenesis).</li>
+<li><strong>Morphogenesis Routes</strong>:<ul>
+<li><strong>Organogenesis</strong>: Formation of shoots or roots directly or indirectly (via callus).</li>
+<li><strong>Somatic Embryogenesis</strong>: Formation of bipolar embryos from somatic cells; preferred for clonal propagation and production of synthetic seeds.</li>
+</ul>
+</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Regeneration Method</th>
+<th>Description</th>
+<th>Advantages/Disadvantages</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Direct Organogenesis</td>
+<td>Shoots form directly from explants without callus phase</td>
+<td>Ensures clonal fidelity; preferred for propagation</td>
+</tr>
+<tr>
+<td>Indirect Organogenesis</td>
+<td>Organs formed via callus phase</td>
+<td>Allows somaclonal variation; useful for transgenics</td>
+</tr>
+<tr>
+<td>Somatic Embryogenesis</td>
+<td>Bipolar embryos from somatic cells; can be direct or via callus</td>
+<td>Mimics natural seed germination; scalable</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Synthetic Seeds</strong>: Somatic embryos encapsulated in alginate matrix, mimicking zygotic seeds; useful for storage, transport, and large-scale propagation.</li>
+</ul>
+<hr>
+<h3 id="micropropagation-large-scale-clonal-propagation">Micropropagation: Large-Scale Clonal Propagation</h3>
+<ul>
+<li>Clonal propagation through in vitro multiplication of genetically identical plants.</li>
+<li><strong>Stages of Micropropagation</strong>:</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stage 0</td>
+<td>Preparation of mother plants for quality explants</td>
+</tr>
+<tr>
+<td>Stage 1</td>
+<td>Establishment of aseptic cultures; contamination control</td>
+</tr>
+<tr>
+<td>Stage 2</td>
+<td>Multiplication via callusing, adventitious bud formation, or axillary branching</td>
+</tr>
+<tr>
+<td>Stage 3</td>
+<td>Rooting of regenerated shoots using auxins and hormones</td>
+</tr>
+<tr>
+<td>Stage 4</td>
+<td>Acclimatization/hardening of plants to withstand field conditions</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Advantages</strong>:<ul>
+<li>Rapid, mass production of disease-free, uniform plants.</li>
+<li>Useful for woody species and sterile hybrids.</li>
+<li>Shortens breeding cycles.</li>
+<li>Enables long-term cryopreservation.</li>
+</ul>
+</li>
+<li><strong>Disadvantages</strong>:<ul>
+<li>High initial costs.</li>
+<li>Challenges in rooting and acclimatization.</li>
+<li>Risk of somaclonal variation affecting uniformity.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="haploid-and-doubled-haploid-production">Haploid and Doubled Haploid Production</h3>
+<ul>
+<li>Haploids contain a single set of chromosomes and are valuable for breeding and genetic studies.</li>
+<li><strong>Methods</strong>:<ul>
+<li>Anther or pollen culture.</li>
+<li>Ovule culture.</li>
+</ul>
+</li>
+<li><strong>Applications</strong>:<ul>
+<li>Rapid production of homozygous lines via chromosome doubling (e.g., colchicine treatment).</li>
+<li>Mutation studies.</li>
+<li>Production of virus-free lines.</li>
+</ul>
+</li>
+<li><strong>Limitations</strong>:<ul>
+<li>Species-dependent success rates.</li>
+<li>Ovule culture less efficient compared to anther culture.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="somaclonal-variation">Somaclonal Variation</h3>
+<ul>
+<li>Heritable genetic or epigenetic variations arising during tissue culture.</li>
+<li><strong>Causes</strong>:<ul>
+<li>Genetic mutations (transition, transversion, insertions, deletions).</li>
+<li>Chromosomal rearrangements.</li>
+<li>Culture environment and growth regulator effects.</li>
+</ul>
+</li>
+<li><strong>Detection</strong>:<ul>
+<li>Morphological and karyotypic analysis.</li>
+<li>Molecular markers (RAPD, RFLP, AFLP, SSR).</li>
+</ul>
+</li>
+<li><strong>Pros and Cons</strong>:<ul>
+<li>Can generate useful variants for stress resistance, disease tolerance, and secondary metabolite improvement.</li>
+<li>Undesirable for clonal uniformity; requires extensive field trials.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="somatic-hybridization-protoplast-fusion-">Somatic Hybridization (Protoplast Fusion)</h3>
+<ul>
+<li>Fusion of protoplasts (plant cells without cell walls) from different species or genera to overcome sexual incompatibility.</li>
+<li><strong>Process</strong>:<ol>
+<li>Protoplast isolation (enzymatic or mechanical).</li>
+<li>Protoplast fusion (chemical agents like PEG or electrofusion).</li>
+<li>Culture and regeneration of hybrid plants.</li>
+<li>Verification of hybridity (cytology, DNA markers, GISH/FISH).</li>
+</ol>
+</li>
+<li><strong>Applications</strong>:<ul>
+<li>Transfer of nuclear and cytoplasmic genes.</li>
+<li>Creation of fertile hybrids from sterile plants.</li>
+<li>Transfer of traits like male sterility, herbicide resistance.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="transgenic-plants-genetic-engineering-and-gene-transfer">Transgenic Plants: Genetic Engineering and Gene Transfer</h3>
+<ul>
+<li>Genetic engineering introduces foreign genes into plants for trait improvement.</li>
+<li><strong>Steps</strong>:<ol>
+<li>Identification and isolation of gene of interest.</li>
+<li>Cloning into vectors.</li>
+<li>Gene transfer into plant genome.</li>
+<li>Selection and regeneration of transformed plants.</li>
+<li>Molecular confirmation of transgenes.</li>
+</ol>
+</li>
+</ul>
+<h4 id="gene-transfer-methods">Gene Transfer Methods</h4>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Description</th>
+<th>Applications/Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Agrobacterium-Mediated</strong></td>
+<td>Uses Ti plasmid to transfer T-DNA into plant cells; most common in dicots</td>
+<td>Natural genetic engineer; vector-based system</td>
+</tr>
+<tr>
+<td><strong>PEG-Mediated</strong></td>
+<td>Chemical uptake of DNA by protoplasts</td>
+<td>Useful for protoplast transformation</td>
+</tr>
+<tr>
+<td><strong>Electroporation</strong></td>
+<td>Electric pulses increase membrane permeability</td>
+<td>Applied to monocots and dicots</td>
+</tr>
+<tr>
+<td><strong>Microinjection</strong></td>
+<td>Direct injection of DNA using micropipettes</td>
+<td>Labor-intensive; high success but low throughput</td>
+</tr>
+<tr>
+<td><strong>Particle Gun (Biolistics)</strong></td>
+<td>DNA-coated microprojectiles bombard cells</td>
+<td>Effective for monocots and recalcitrant species</td>
+</tr>
+<tr>
+<td><strong>Liposome-Mediated</strong></td>
+<td>DNA enclosed in lipid vesicles fuses with cells</td>
+<td>Protects DNA, low toxicity</td>
+</tr>
+<tr>
+<td><strong>Sonication</strong></td>
+<td>Ultrasonic waves facilitate DNA uptake</td>
+<td>Experimental method</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="structure-and-role-of-ti-plasmid-in-agrobacterium-mediated-transformation">Structure and Role of Ti Plasmid in Agrobacterium-Mediated Transformation</h3>
+<table>
+<thead>
+<tr>
+<th>Ti Plasmid Region</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Region A (T-DNA)</td>
+<td>Contains onc (tumor-inducing) genes and os (opine synthesis) genes; replaced with gene of interest in vectors</td>
+</tr>
+<tr>
+<td>Region B</td>
+<td>Replication region</td>
+</tr>
+<tr>
+<td>Region C</td>
+<td>Conjugation region</td>
+</tr>
+<tr>
+<td>Region D (vir)</td>
+<td>Virulence genes essential for T-DNA transfer</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Vir genes</strong> regulate T-DNA excision and transfer, activated by plant wound signals (phenolic compounds).</li>
+<li>T-DNA is flanked by 25 bp border sequences crucial for transfer.</li>
+<li>Disarmed Ti plasmids lacking tumor genes are used as vectors.</li>
+</ul>
+<hr>
+<h3 id="examples-of-transgenic-plant-applications">Examples of Transgenic Plant Applications</h3>
+<table>
+<thead>
+<tr>
+<th>Trait</th>
+<th>Description &amp; Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Herbicide Tolerance</td>
+<td>Expression of EPSP synthase (glyphosate tolerance); bar gene for bialaphos resistance</td>
+</tr>
+<tr>
+<td>Insect Resistance</td>
+<td>Bt toxin genes from Bacillus thuringiensis producing insecticidal proteins (e.g., in tomato, tobacco)</td>
+</tr>
+<tr>
+<td>Virus Resistance</td>
+<td>Expression of viral coat protein genes for cross-protection (e.g., TMV in tobacco)</td>
+</tr>
+<tr>
+<td>Molecular Farming</td>
+<td>Production of pharmaceuticals (antibodies, vaccines, human proteins) in plants as bioreactors</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="advantages-of-plant-biotechnology">Advantages of Plant Biotechnology</h3>
+<ul>
+<li>Accelerates crop improvement and breeding cycles.</li>
+<li>Enables production of disease-free, uniform planting material.</li>
+<li>Overcomes sexual barriers via somatic hybridization.</li>
+<li>Provides novel sources of genetic variability (somaclonal variation).</li>
+<li>Facilitates production of valuable secondary metabolites and pharmaceuticals.</li>
+</ul>
+<hr>
+<h3 id="challenges-and-limitations">Challenges and Limitations</h3>
+<ul>
+<li>High initial cost and technical expertise required for tissue culture and genetic engineering.</li>
+<li>Somaclonal variation can be unpredictable and undesirable for uniformity.</li>
+<li>Acclimatization of tissue-cultured plants to field conditions is often difficult.</li>
+<li>Species-specific responses necessitate empirical optimization of culture media and conditions.</li>
+<li>Regulatory and biosafety concerns with transgenic plants.</li>
+</ul>
+<hr>
+<h3 id="summary-table-key-techniques-applications-and-challenges">Summary Table: Key Techniques, Applications, and Challenges</h3>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>Application</th>
+<th>Advantages</th>
+<th>Challenges</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tissue Culture</td>
+<td>Clonal propagation, virus elimination, secondary metabolite production</td>
+<td>Rapid multiplication, disease-free plants</td>
+<td>Contamination risk, somaclonal variation</td>
+</tr>
+<tr>
+<td>Haploid Production</td>
+<td>Rapid homozygous line development</td>
+<td>Accelerates breeding</td>
+<td>Species-dependent efficiency</td>
+</tr>
+<tr>
+<td>Somatic Hybridization</td>
+<td>Overcome sexual incompatibility</td>
+<td>Combines nuclear and cytoplasmic traits</td>
+<td>Protoplast culture complexity</td>
+</tr>
+<tr>
+<td>Genetic Engineering</td>
+<td>Trait improvement (herbicide, insect resistance, virus resistance)</td>
+<td>Precise gene transfer, molecular farming</td>
+<td>Technical complexity, regulation</td>
+</tr>
+<tr>
+<td>Micropropagation</td>
+<td>Mass clonal propagation</td>
+<td>Large-scale production</td>
+<td>Rooting, acclimatization issues</td>
+</tr>
+<tr>
+<td>Synthetic Seeds</td>
+<td>Germplasm storage and propagation</td>
+<td>Ease of storage and transport</td>
+<td><em>Not specified</em></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="key-insights-and-conclusions">Key Insights and Conclusions</h3>
+<ul>
+<li><strong>Plant biotechnology harnesses the totipotency of plant cells and integrates advanced molecular tools to revolutionize crop production and product manufacturing.</strong></li>
+<li><strong>Tissue culture techniques provide foundational platforms for mass propagation, pathogen elimination, and genetic manipulation.</strong></li>
+<li><strong>Somatic embryogenesis and synthetic seeds enable scalable and cost-effective plant multiplication.</strong></li>
+<li><strong>Genetic engineering, particularly Agrobacterium-mediated transformation, remains the most efficient method for stable gene transfer in many plant species.</strong></li>
+<li><strong>Somaclonal variation, while a challenge for uniformity, represents a valuable source of novel genetic variation for crop improvement.</strong></li>
+<li><strong>Micropropagation and haploid technologies significantly shorten breeding cycles and enhance genetic gains in plant breeding.</strong></li>
+<li><strong>Molecular farming leverages transgenic plants as biofactories for pharmaceuticals, offering promising alternatives to traditional production systems.</strong></li>
+<li><strong>Successful application of these technologies depends on optimization of culture media, growth regulators, sterile techniques, and acclimatization protocols tailored to specific species and goals.</strong></li>
+</ul>
+</div>
+<div class="bottom-buttons">
+    <button id="mainMenuBtn">🏠 Main Menu</button>
+    <button id="quizBtn">🎯 Play Quiz</button>
+    <button id="nextLessonBtn">➡ Next Lesson</button>
+</div>
+<script>
+
+// MAIN MENU BUTTON
+document.getElementById("mainMenuBtn").addEventListener("click", function(){
+    window.location.href = "index.html";
+});
+
+// PLAY QUIZ BUTTON
+document.getElementById("quizBtn").addEventListener("click", function(){
+    window.location.href = "biotechnology_quiz/plant_biotechnology.html";
+});
+
+// NEXT LESSON BUTTON
+document.getElementById("nextLessonBtn").addEventListener("click", function(){
+    window.location.href = "Animal_biotechnology.html";
+});
+
+</script>
+</body>
+</html>

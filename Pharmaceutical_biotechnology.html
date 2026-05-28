@@ -1,0 +1,683 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+
+    <!-- RESPONSIVE FOR ALL SCREEN TYPES -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- PAGE TITLE -->
+    <title>Pharmaceutical</title>
+
+    <!-- OPTIONAL GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- MathJax for LaTeX Rendering -->
+    <script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: {
+            fontCache: 'global'
+        }
+    };
+    </script>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+
+    <!-- CUSTOM CSS -->
+    <style>
+
+        /* GENERAL PAGE STYLE */
+        body{
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background: #f4f7fb;
+            color: #222;
+            text-align: justify;
+        }
+
+        /* CONTENT CONTAINER */
+        .container{
+            max-width: 1100px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* H3 SECTION STYLE */
+        h3{
+            padding: 12px 18px;
+            border-radius: 8px;
+            color: white;
+            margin-top: 35px;
+            font-size: 1.3rem;
+        }
+
+        /* DIFFERENT COLORS FOR EACH H3 */
+        h3:nth-of-type(5n+1){
+            background: #0077b6;
+        }
+
+        h3:nth-of-type(5n+2){
+            background: #9b2226;
+        }
+
+        h3:nth-of-type(5n+3){
+            background: #2a9d8f;
+        }
+
+        h3:nth-of-type(5n+4){
+            background: #6a4c93;
+        }
+
+        h3:nth-of-type(5n+5){
+            background: #e76f51;
+        }
+
+        /* H4 STYLE */
+        h4{
+            color: #0b4f6c;
+            margin-top: 20px;
+        }
+
+        /* TABLE STYLE */
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table th,
+        table td{
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        table th{
+            background: #0b4f6c;
+            color: white;
+        }
+
+        /* BUTTON CONTAINER */
+        .bottom-buttons{
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* BUTTON STYLE */
+        .bottom-buttons button{
+            padding: 14px 22px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* BUTTON COLORS */
+        #mainMenuBtn{
+            background: #0077b6;
+        }
+
+        #quizBtn{
+            background: #2a9d8f;
+        }
+
+        #nextLessonBtn{
+            background: #9b2226;
+        }
+
+        /* HOVER EFFECT */
+        .bottom-buttons button:hover{
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        /* LIST STYLE */
+        ul li{
+            margin-bottom: 10px;
+        }
+
+        /* IMAGE RESPONSIVE */
+        img{
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media screen and (max-width: 768px){
+
+            body{
+                padding: 10px;
+            }
+
+            .container{
+                padding: 15px;
+            }
+
+            h3{
+                font-size: 1.1rem;
+            }
+
+            table{
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+
+            .bottom-buttons{
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .bottom-buttons button{
+                width: 100%;
+            }
+        }
+
+        @media screen and (max-width: 480px){
+
+            body{
+                font-size: 15px;
+            }
+
+            h3{
+                font-size: 1rem;
+                padding: 10px;
+            }
+
+            .bottom-buttons button{
+                font-size: 0.95rem;
+                padding: 12px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+<div class="container">
+<p>Pharmaceutical Biotechnology is a multidisciplinary field focusing on the discovery, development, and registration of biological drugs through bioengineering techniques including recombinant technology, gene therapy, pharmacogenomics, and genetic analysis. This chapter offers a comprehensive overview of principles, methodologies, and innovations involved in drug design, delivery, and testing, emphasizing both traditional and novel biotechnological approaches.</p>
+<hr>
+<h3 id="core-concepts-in-pharmaceutical-sciences">Core Concepts in Pharmaceutical Sciences</h3>
+<p>Pharmaceutical sciences integrate the design, delivery, pathway, and disposal of drugs, consisting of four main branches:</p>
+<ul>
+<li><strong>Pharmacology:</strong> Studies drug composition, uses, biochemical pathways, and physiological effects.</li>
+<li><strong>Pharmaceutical Chemistry (Medicinal Chemistry):</strong> Focuses on drug design optimizing pharmacokinetics and pharmacodynamics.</li>
+<li><strong>Pharmaceutics:</strong> Concerned with formulation, drug delivery, stability, and pharmacokinetics.</li>
+<li><strong>Pharmacognosy:</strong> Investigates drugs derived from natural resources such as plants.</li>
+</ul>
+<hr>
+<h3 id="sources-of-drugs">Sources of Drugs</h3>
+<p>Drugs originate from diverse sources, each with unique characteristics and advantages:</p>
+<table>
+<thead>
+<tr>
+<th>Source Type</th>
+<th>Description</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plants Origin</td>
+<td>Medicinal properties used historically; various plant parts utilized.</td>
+<td>Turmeric, leaves, roots</td>
+</tr>
+<tr>
+<td>Animal Origin</td>
+<td>Derived from bodily secretions or glands.</td>
+<td>Heparin, insulin, adrenaline</td>
+</tr>
+<tr>
+<td>Microbes</td>
+<td>Antibiotics and other lifesaving drugs from microorganisms.</td>
+<td>Penicillin (Penicillium), Streptomycin</td>
+</tr>
+<tr>
+<td>Marine Origin</td>
+<td>Marine organisms providing antiviral, anti-inflammatory, and antitumor compounds.</td>
+<td>Corals, sponges, Leptosphaeria oraemaris</td>
+</tr>
+<tr>
+<td>Minerals</td>
+<td>Trace elements necessary for physiological homeostasis.</td>
+<td>Ferrous sulfate for anemia</td>
+</tr>
+<tr>
+<td>Synthetic Derivatives</td>
+<td>Man-made drugs synthesized biochemically for purity and yield.</td>
+<td>Aspirin, paracetamol</td>
+</tr>
+<tr>
+<td>Semi-synthetic</td>
+<td>Chemical modifications of natural drugs to improve efficacy and reduce side effects.</td>
+<td>Ampicillin (from penicillin)</td>
+</tr>
+<tr>
+<td>Recombinant Drugs</td>
+<td>Developed using recombinant DNA technology.</td>
+<td>Hepatitis B vaccine, recombinant insulin</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="micromeritics-and-rheology-in-drug-formulation">Micromeritics and Rheology in Drug Formulation</h3>
+<ul>
+<li><strong>Micromeritics</strong> deals with small particle size and distribution, crucial for drug dissolution, absorption, physical stability, and manufacturing flow properties.</li>
+<li><strong>Particle Size Effects:</strong><ul>
+<li>Smaller particles increase surface area, improving dissolution and bioavailability.</li>
+<li>Particle size affects drug release, suspension stability, and flow in tablet manufacturing.</li>
+</ul>
+</li>
+<li><strong>Particle Size Measurement Techniques:</strong><ul>
+<li>Sedimentation, optical microscopy, particle volume measurement, sieving.</li>
+</ul>
+</li>
+<li><strong>Rheology</strong> studies fluid viscosity and flow behavior, influencing drug formulation and delivery (e.g., suspensions, emulsions).</li>
+</ul>
+<hr>
+<h3 id="drug-release-systems">Drug Release Systems</h3>
+<p>Drug release mechanisms are classified into:</p>
+<ol>
+<li><p><strong>Dissolution Controlled Systems:</strong></p>
+<ul>
+<li>Release via softening matrix or encapsulation.</li>
+<li>Examples: cellulose, waxes, polyethylene glycol coatings.</li>
+</ul>
+</li>
+<li><p><strong>Diffusion Controlled Systems:</strong></p>
+<ul>
+<li>Drug diffuses through membranes.</li>
+<li>Types include reservoir and matrix diffusion systems.</li>
+</ul>
+</li>
+<li><p><strong>Dissolution and Diffusion-Organized Systems:</strong></p>
+<ul>
+<li>Combination of dissolution and diffusion regulating drug release.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h3 id="chemical-kinetics-of-drug-reactions">Chemical Kinetics of Drug Reactions</h3>
+<ul>
+<li><strong>Zero Order Reaction:</strong> Rate independent of reactant concentration; rate = $k$.</li>
+<li><strong>First Order Reaction:</strong> Rate proportional to the concentration of one reactant; rate = $kc$.</li>
+<li><strong>Second Order Reaction:</strong> Rate depends on the square of one reactant or product of two reactants.</li>
+<li><strong>Pseudo First Order Reaction:</strong> Constant concentration of one reactant makes reaction first order.</li>
+<li>Factors influencing rate: solvent, temperature, ionic strength, light.</li>
+</ul>
+<hr>
+<h3 id="drug-forms-pharmacokinetics-and-pharmacodynamics">Drug Forms, Pharmacokinetics, and Pharmacodynamics</h3>
+<ul>
+<li>Drugs exist as solids (tablets, capsules), fluids (suspensions, emulsions), or semi-solids (ointments).</li>
+<li><strong>Pharmacokinetics (PK):</strong> Study of drug concentration changes over time in biological fluids.</li>
+<li><strong>Pharmacodynamics (PD):</strong> Relationship between drug dose and effect, including affinity ($K_d$), potency ($EC_{50}$), and efficacy ($E_{max}$).</li>
+<li><strong>Patient and formulation factors</strong> influence drug effectiveness: age, gastric pH, transit times, excipients, dosage form, and storage.</li>
+<li><strong>Routes of Administration:</strong> Oral, rectal, parenteral (intramuscular, subcutaneous, intravenous), topical, respiratory.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Route</th>
+<th>Typical Dosage Forms</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Oral</td>
+<td>Solutions, syrups, capsules, tablets</td>
+</tr>
+<tr>
+<td>Parenteral</td>
+<td>Injections, implants, dialysis solutions</td>
+</tr>
+<tr>
+<td>Rectal</td>
+<td>Suppositories, creams, ointments</td>
+</tr>
+<tr>
+<td>Topical</td>
+<td>Creams, gels, patches, ointments</td>
+</tr>
+<tr>
+<td>Nasal</td>
+<td>Aerosols, inhalations</td>
+</tr>
+<tr>
+<td>Respiratory</td>
+<td>Aerosols, sprays, powders</td>
+</tr>
+<tr>
+<td>Eye/Ear</td>
+<td>Solutions, ointments, suspensions</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="biopharmaceuticals-and-novel-drug-delivery-systems">Biopharmaceuticals and Novel Drug Delivery Systems</h3>
+<ul>
+<li>Biopharmaceuticals include proteins and nucleic acids produced via biotechnology.</li>
+<li>Challenges: oral delivery difficult; mostly administered intravenously.</li>
+<li>Innovative delivery methods:<ul>
+<li><strong>Polymeric release systems</strong> (biodegradable polymers like polylactides).</li>
+<li><strong>Microsphere encapsulation</strong> for sustained release.</li>
+<li><strong>Polymer scaffolds</strong> protecting proteins from enzymatic degradation.</li>
+<li><strong>Magnetic Targeted Carriers (MTCs)</strong> for site-specific delivery.</li>
+<li><strong>Liposomes</strong> for targeted delivery with reduced side effects.</li>
+<li><strong>Hydrogels</strong> responsive to environmental stimuli.</li>
+<li><strong>Oral aerosols</strong>, <strong>patch delivery</strong>, and nasal microspheres.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="biosimilars">Biosimilars</h3>
+<ul>
+<li>Biosimilars are biologic products similar but not identical to approved biological drugs.</li>
+<li>Also called second-entry biologics or biogenerics.</li>
+<li>Not equivalent to generic drugs.</li>
+</ul>
+<hr>
+<h3 id="genomics-and-proteomics-in-drug-discovery">Genomics and Proteomics in Drug Discovery</h3>
+<ul>
+<li><strong>Genomics:</strong> Analysis of gene structure and mapping; static genome.</li>
+<li><strong>Proteomics:</strong> Study of protein expression and modifications; dynamic with environmental changes.</li>
+<li>Both help identify drug targets and validate lead compounds.</li>
+<li>Techniques include DNA sequencing, 2D gel electrophoresis, mass spectrometry.</li>
+<li>Tools like BLAST assist in gene homology analysis.</li>
+<li>Aid in understanding disease mechanisms and drug effects.</li>
+</ul>
+<hr>
+<h3 id="polymers-in-pharmaceuticals-and-packaging">Polymers in Pharmaceuticals and Packaging</h3>
+<ul>
+<li>Polymers classified by source, polymerization, and degradability:</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Classification</th>
+<th>Sub-type</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Source</td>
+<td>Natural</td>
+<td>Rubber, silk, cellulose</td>
+</tr>
+<tr>
+<td></td>
+<td>Semi-synthetic</td>
+<td>Cellulose nitrate, methyl cellulose</td>
+</tr>
+<tr>
+<td></td>
+<td>Synthetic</td>
+<td>Polyethylene, polyvinyl alcohol</td>
+</tr>
+<tr>
+<td>Polymerization</td>
+<td>Addition</td>
+<td>Polystyrene, polyethylene</td>
+</tr>
+<tr>
+<td></td>
+<td>Condensation</td>
+<td>Polyesters</td>
+</tr>
+<tr>
+<td>Degradability</td>
+<td>Biodegradable</td>
+<td>Polylactic acid (PLA), polycaprolactone (PCL)</td>
+</tr>
+<tr>
+<td></td>
+<td>Non-biodegradable</td>
+<td>Polyvinyl acetate (PVA), cellulose acetate (CA)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Packaging protects from external factors, preserves shelf life, and reduces ecological impact.</li>
+<li>Common packaging materials include cyclic olefin copolymer (COC) and polyvinyl chloride (PVC).</li>
+</ul>
+<hr>
+<h3 id="good-laboratory-practices-glp-">Good Laboratory Practices (GLP)</h3>
+<ul>
+<li>GLP ensures quality, consistency, and reliability in research and drug development.</li>
+<li>Emphasizes:<ul>
+<li>Organization and personnel management.</li>
+<li>Quality assurance and audits.</li>
+<li>Facilities design.</li>
+<li>Equipment calibration and reagent handling.</li>
+<li>Test systems management.</li>
+<li>Standard operating procedures (SOPs).</li>
+<li>Study design, conduct, reporting, and archival.</li>
+</ul>
+</li>
+<li>Adopted internationally by OECD, WHO, and regulatory authorities.</li>
+</ul>
+<hr>
+<h3 id="pharmacodynamics-and-pk-pd-modeling">Pharmacodynamics and PK/PD Modeling</h3>
+<ul>
+<li>Drug-receptor binding affinity ($K_d$), efficacy ($E_{max}$), and potency ($EC_{50}$) define drug effect.</li>
+<li>PK/PD models describe drug absorption, metabolism, distribution, elimination, and effect.</li>
+<li><p>Equations governing drug levels:</p>
+<p>$$\frac{dD}{dt} = \text{administration} - \text{absorption} - \text{elimination}$$</p>
+<p>$$\frac{dD}{dt} = \text{absorption} - \text{binding} + \text{release} - \text{elimination}$$</p>
+</li>
+<li><p>Integration of PK and PD informs dosing regimens and therapeutic monitoring.</p>
+</li>
+</ul>
+<hr>
+<h3 id="drug-administration-routes-and-dosage-forms">Drug Administration Routes and Dosage Forms</h3>
+<table>
+<thead>
+<tr>
+<th>Route</th>
+<th>Description and Usage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Oral</td>
+<td>Most common; easy administration; bioavailability affected by GI tract factors.</td>
+</tr>
+<tr>
+<td>Rectal</td>
+<td>Used for local or systemic effect when oral route not feasible.</td>
+</tr>
+<tr>
+<td>Parenteral</td>
+<td>Intravenous, intramuscular, subcutaneous injections; fast absorption, used in emergencies.</td>
+</tr>
+<tr>
+<td>Topical</td>
+<td>Localized treatment via skin; also used for transdermal systemic delivery.</td>
+</tr>
+<tr>
+<td>Respiratory</td>
+<td>Delivery via lungs; aerosols or gases; particles typically 0.5–1 µm diameter.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="plasma-concentration-and-bioavailability">Plasma Concentration and Bioavailability</h3>
+<ul>
+<li>Drug effectiveness correlates with plasma concentration over time.</li>
+<li>Bioavailability assessed via area under curve (AUC) from plasma concentration-time graph.</li>
+<li>Bioequivalence established when two drugs have similar AUC and peak concentrations.</li>
+<li>Direct measurement at target tissues is difficult; plasma levels used as surrogate.</li>
+<li>Advanced methods for target-site measurement include microdialysis and lumbar puncture.</li>
+</ul>
+<hr>
+<h3 id="adverse-drug-reactions-and-toxicology">Adverse Drug Reactions and Toxicology</h3>
+<ul>
+<li><strong>Adverse Drug Reactions (ADR):</strong> Unintended harmful effects at therapeutic doses; range from mild to fatal.</li>
+<li>Causes: incorrect dosage, allergies, interactions, genetics, age, lifestyle.</li>
+<li>Toxicology studies evaluate mutagenicity, teratogenicity, carcinogenicity, neurotoxicity.</li>
+<li>Animal testing remains critical for safety assessment (rats, mice, rabbits, monkeys).</li>
+<li><p>Therapeutic Index (TI) defined as:</p>
+<p>$$TI = \frac{\text{Maximum tolerated dose}}{\text{Minimum curative dose}}$$</p>
+</li>
+<li><p>LD50 (Lethal Dose 50) measures acute toxicity.</p>
+</li>
+<li>Alternatives to animal testing (3Rs: reduce, refine, replace) are emerging.</li>
+<li>Genotoxicology assays include Ames test and comet assay.</li>
+</ul>
+<hr>
+<h3 id="preclinical-drug-development">Preclinical Drug Development</h3>
+<ul>
+<li>Preclinical phase bridges drug discovery and human trials.</li>
+<li>Involves pharmacokinetic profiling (ADME), efficacy, safety, and toxicity testing.</li>
+<li>Regulatory approval required before clinical trials.</li>
+<li>Animal models simulate disease for efficacy and safety assessment.</li>
+<li>Blood-brain barrier penetration is a critical parameter for CNS drugs.</li>
+</ul>
+<hr>
+<h3 id="biological-and-novel-therapies">Biological and Novel Therapies</h3>
+<ul>
+<li>Biological therapies use biological response modifiers (BRMs) like antibodies, interferons, interleukins, and cytokines.</li>
+<li><p>Categories include:</p>
+<ul>
+<li><strong>Enzymatic/regulatory biologics:</strong> Insulin, interferons.</li>
+<li><strong>Targeted biologics:</strong> TNF antagonists, monoclonal antibodies (e.g., Rituximab).</li>
+<li><strong>Vaccines:</strong> Prevent infectious or cancerous diseases.</li>
+<li><strong>Diagnostic biologics:</strong> Imaging agents, antibody-based assays.</li>
+</ul>
+</li>
+<li><p><strong>Interferons:</strong> Antiviral, antitumor, immune modulators binding type I or II receptors.</p>
+</li>
+<li><strong>Interleukins:</strong> Immune cell activators (e.g., IL-2 promotes T-cell proliferation).</li>
+<li><strong>Growth factors:</strong> Stimulate cell growth and differentiation (e.g., GM-CSF).</li>
+</ul>
+<hr>
+<h3 id="gene-therapy-and-immunotherapy">Gene Therapy and Immunotherapy</h3>
+<ul>
+<li><strong>Gene Therapy:</strong> Replacement of defective genes in inherited diseases (e.g., Sickle Cell Anemia, Cystic Fibrosis).</li>
+<li><strong>Immunotherapy:</strong> Enhances immune system to recognize and kill cancer cells.</li>
+<li><strong>CAR-T Cell Therapy:</strong> Genetically engineered T-cells expressing chimeric antigen receptors targeting cancer cells. Approved by FDA for certain leukemias.</li>
+</ul>
+<hr>
+<h3 id="novel-anti-cancer-drug-targets">Novel Anti-Cancer Drug Targets</h3>
+<ul>
+<li><p>Target pathways include:</p>
+<ul>
+<li>Tyrosine kinase inhibitors.</li>
+<li>Epidermal Growth Factor Receptor (EGFR) inhibitors (e.g., Gefitinib).</li>
+<li>Angiogenesis inhibitors.</li>
+<li>Proteasome inhibitors.</li>
+<li>Monoclonal antibodies (e.g., Cetuximab targeting EGFR).</li>
+</ul>
+</li>
+<li><p><strong>Bio-reductive drugs:</strong> Prodrugs activated under hypoxic tumor conditions (e.g., Mitomycin C, Tirapazamine).</p>
+</li>
+<li><p><strong>Cancer Vaccines:</strong> Prevent virus-associated cancers like HPV and Hepatitis B.</p>
+</li>
+</ul>
+<hr>
+<h3 id="advances-in-drug-discovery">Advances in Drug Discovery</h3>
+<ul>
+<li>Shift from random screening of natural products to rational drug design aided by molecular biology.</li>
+<li>Structural studies via NMR, X-ray crystallography, and recombinant DNA technology.</li>
+<li><p>Emergence of <strong>Computer-Aided Drug Design (CADD)</strong> involving:</p>
+<ul>
+<li>Structure-activity relationships (SAR).</li>
+<li>Molecular docking.</li>
+<li>Virtual high throughput screening.</li>
+<li>ADME/Tox prediction software.</li>
+</ul>
+</li>
+<li><p>Cheminformatics accelerates drug discovery by managing chemical information and virtual screening, reducing cost and time.</p>
+</li>
+</ul>
+<hr>
+<h3 id="drug-discovery-workflow-in-cadd">Drug Discovery Workflow in CADD</h3>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Virtual Screening</td>
+<td>Docking potential compounds to target sites</td>
+</tr>
+<tr>
+<td>Hit Identification</td>
+<td>Selection of promising molecules</td>
+</tr>
+<tr>
+<td>Hit-to-Lead Optimization</td>
+<td>Refinement based on chemistry, biology, ADME/Tox</td>
+</tr>
+<tr>
+<td>Lead Compound Validation</td>
+<td>In vitro and in vivo testing</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="polypharmacology">Polypharmacology</h3>
+<ul>
+<li>Concept of drugs acting on multiple targets.</li>
+<li>Benefits include treatment of complex diseases like cancer, epilepsy, infections.</li>
+<li>Risks involve unintended interactions causing adverse effects.</li>
+<li>Examples: Aspirin (pain, inflammation, clotting), Sildenafil (hypertension, erectile dysfunction).</li>
+</ul>
+<hr>
+<h3 id="key-insights-and-conclusions">Key Insights and Conclusions</h3>
+<ul>
+<li><strong>Pharmaceutical biotechnology integrates molecular biology, chemistry, and computational tools</strong> to innovate drug discovery and delivery.</li>
+<li>Understanding <strong>micromeritics, rheology, pharmacokinetics, and pharmacodynamics</strong> is essential for optimizing drug formulations and efficacy.</li>
+<li><strong>Biopharmaceuticals and novel delivery systems</strong> address challenges of protein drug administration.</li>
+<li><strong>Genomics and proteomics</strong> accelerate target identification and drug validation.</li>
+<li><strong>GLP standards ensure quality and reproducibility</strong> in drug development.</li>
+<li><strong>Animal testing remains crucial</strong> for preclinical safety assessment, though alternatives are emerging.</li>
+<li><strong>Biological drugs and immunotherapies</strong> offer promising treatments for cancer and genetic diseases.</li>
+<li><strong>Computational approaches (CADD and cheminformatics)</strong> significantly reduce time and cost in drug development but require careful interpretation.</li>
+<li><strong>Polypharmacology offers multi-target treatment strategies</strong> but requires vigilance against adverse effects.</li>
+</ul>
+</div>
+<div class="bottom-buttons">
+    <button id="mainMenuBtn">🏠 Main Menu</button>
+    <button id="quizBtn">🎯 Play Quiz</button>
+    <button id="nextLessonBtn">➡ Next Lesson</button>
+</div>
+<script>
+
+// MAIN MENU BUTTON
+document.getElementById("mainMenuBtn").addEventListener("click", function(){
+    window.location.href = "index.html";
+});
+
+// PLAY QUIZ BUTTON
+document.getElementById("quizBtn").addEventListener("click", function(){
+    window.location.href = "biotechnology_quiz/pharmaceutical_biotechnology.html";
+});
+
+// NEXT LESSON BUTTON
+document.getElementById("nextLessonBtn").addEventListener("click", function(){
+    window.location.href = "Stem_cell.html";
+});
+
+</script>
+</body>
+</html>

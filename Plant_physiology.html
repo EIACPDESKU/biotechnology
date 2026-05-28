@@ -1,0 +1,531 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+
+    <!-- RESPONSIVE FOR ALL SCREEN TYPES -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- PAGE TITLE -->
+    <title>Plant Physiology</title>
+
+    <!-- OPTIONAL GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- MathJax for LaTeX Rendering -->
+    <script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: {
+            fontCache: 'global'
+        }
+    };
+    </script>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+
+    <!-- CUSTOM CSS -->
+    <style>
+
+        /* GENERAL PAGE STYLE */
+        body{
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background: #f4f7fb;
+            color: #222;
+            text-align: justify;
+        }
+
+        /* CONTENT CONTAINER */
+        .container{
+            max-width: 1100px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* H3 SECTION STYLE */
+        h3{
+            padding: 12px 18px;
+            border-radius: 8px;
+            color: white;
+            margin-top: 35px;
+            font-size: 1.3rem;
+        }
+
+        /* DIFFERENT COLORS FOR EACH H3 */
+        h3:nth-of-type(5n+1){
+            background: #0077b6;
+        }
+
+        h3:nth-of-type(5n+2){
+            background: #9b2226;
+        }
+
+        h3:nth-of-type(5n+3){
+            background: #2a9d8f;
+        }
+
+        h3:nth-of-type(5n+4){
+            background: #6a4c93;
+        }
+
+        h3:nth-of-type(5n+5){
+            background: #e76f51;
+        }
+
+        /* H4 STYLE */
+        h4{
+            color: #0b4f6c;
+            margin-top: 20px;
+        }
+
+        /* TABLE STYLE */
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table th,
+        table td{
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        table th{
+            background: #0b4f6c;
+            color: white;
+        }
+
+        /* BUTTON CONTAINER */
+        .bottom-buttons{
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* BUTTON STYLE */
+        .bottom-buttons button{
+            padding: 14px 22px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* BUTTON COLORS */
+        #mainMenuBtn{
+            background: #0077b6;
+        }
+
+        #quizBtn{
+            background: #2a9d8f;
+        }
+
+        #nextLessonBtn{
+            background: #9b2226;
+        }
+
+        /* HOVER EFFECT */
+        .bottom-buttons button:hover{
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        /* LIST STYLE */
+        ul li{
+            margin-bottom: 10px;
+        }
+
+        /* IMAGE RESPONSIVE */
+        img{
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media screen and (max-width: 768px){
+
+            body{
+                padding: 10px;
+            }
+
+            .container{
+                padding: 15px;
+            }
+
+            h3{
+                font-size: 1.1rem;
+            }
+
+            table{
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+
+            .bottom-buttons{
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .bottom-buttons button{
+                width: 100%;
+            }
+        }
+
+        @media screen and (max-width: 480px){
+
+            body{
+                font-size: 15px;
+            }
+
+            h3{
+                font-size: 1rem;
+                padding: 10px;
+            }
+
+            .bottom-buttons button{
+                font-size: 0.95rem;
+                padding: 12px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+<div class="container">
+<p>Plant physiology explores the <strong>functions and processes</strong> occurring within plants, focusing on how plants interact with their environment and regulate growth and development. It integrates knowledge from <strong>cellular, molecular, biochemical, and ecological perspectives</strong> to understand plant responses to various stimuli and environmental factors.</p>
+<hr>
+<h3 id="core-concepts-in-plant-physiology">Core Concepts in Plant Physiology</h3>
+<ul>
+<li><strong>Plant Physiology</strong> studies the natural phenomena in living plants, focusing on cellular, tissue, and organ functions.</li>
+<li>It involves critical processes such as <strong>stomatal mechanisms, water and mineral absorption, photosynthesis, respiration</strong>, and <strong>plant growth regulation</strong>.</li>
+<li>Modern plant physiology requires interdisciplinary knowledge including <strong>chemistry, biochemistry, physics, statistics, and molecular biology</strong>.</li>
+<li>The discipline is dynamic, continuously evolving with advances in methodologies and tools.</li>
+</ul>
+<hr>
+<h3 id="water-relations-in-plants">Water Relations in Plants</h3>
+<p>Water movement is a vital physiological process, involving the <strong>soil–plant–atmosphere continuum (SPAC)</strong>, where water travels from soil through roots and stems to the atmosphere.</p>
+<h4 id="key-points-">Key Points:</h4>
+<ul>
+<li>Less than 2% of soil water is usable by plants; this water is mainly absorbed by <strong>root hairs via osmosis</strong>.</li>
+<li><p><strong>Diffusion Pressure Deficit (DPD)</strong> or <strong>water potential</strong> governs water movement, expressed as:</p>
+<p>$$ \psi = \text{Osmotic Pressure (OP)} - \text{Turgor Pressure (TP)} $$</p>
+</li>
+<li><p>Water moves from regions of <strong>high water potential to low water potential</strong>.</p>
+</li>
+<li><strong>Ascent of sap</strong> theories include:<ul>
+<li><strong>Vital theory</strong> (Godlewski, 1884) – wood parenchyma cells pump water.</li>
+<li><strong>Pulsation theory</strong> (J.C. Bose, 1923) – pulsatile activity of cells.</li>
+<li><strong>Transpiration pull/cohesion-adhesion theory</strong> (Dixon and Jolly) – accepted widely; explains water movement via cohesion (hydrogen bonding) and adhesion forces in xylem.</li>
+</ul>
+</li>
+<li><strong>Transpiration</strong> occurs mainly through stomata (97%), with minor contributions from cuticular and lenticular transpiration.</li>
+<li><p>Water movement theories:</p>
+<p>| Theory          | Description                                                                                   | Limitations/Notes                            |
+|-----------------|-----------------------------------------------------------------------------------------------|----------------------------------------------|
+| Capillarity     | Water rises in narrow tubes due to adhesion and cohesion forces.                              | Limited to small heights due to gravity.     |
+| Root Tension    | Root-generated pressure pushes water upward.                                                 | Low magnitude (~2 bars); not sole mechanism. |
+| Cohesion-Adhesion | Water molecules form a continuous column in xylem, pulled by transpiration at leaves.       | Can generate tension up to 350 atm.          |</p>
+</li>
+</ul>
+<hr>
+<h3 id="translocation-of-nutrients">Translocation of Nutrients</h3>
+<ul>
+<li>Translocation primarily occurs through <strong>phloem sieve tubes</strong>, moving organic nutrients bidirectionally.</li>
+<li>Proposed mechanisms include:<ul>
+<li><strong>Cytoplasmic streaming hypothesis</strong> (De Vries, 1885) – transport by cytoplasmic flow; too slow to explain actual rates.</li>
+<li><strong>Transcellular streaming hypothesis</strong> (Thaine, 1962) – peristaltic motion of tubular strands; not directly observed.</li>
+<li><strong>Mass flow hypothesis</strong> (Münch, 1927, 1930) – transport driven by turgor pressure gradients due to osmotic differences between source (high solute) and sink (low solute) areas.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="photosynthesis">Photosynthesis</h3>
+<p>Photosynthesis is the <strong>process of converting solar energy into chemical energy</strong>, producing carbohydrates and oxygen.</p>
+<h4 id="types-of-photosynthesis-">Types of Photosynthesis:</h4>
+<ul>
+<li><p><strong>Oxygenic photosynthesis</strong> (plants, algae, cyanobacteria): </p>
+<p>$$ 6 \text{CO}_2 + 12 \text{H}_2\text{O} + \text{Light Energy} \rightarrow \text{C}_6\text{H}_{12}\text{O}_6 + 6 \text{O}_2 + 6 \text{H}_2\text{O} $$</p>
+</li>
+<li><p><strong>Anoxygenic photosynthesis</strong> (purple and green sulfur bacteria):</p>
+<p>$$ \text{CO}_2 + 2 \text{H}_2\text{A} + \text{Light Energy} \rightarrow [\text{CH}_2\text{O}] + 2 \text{A} + \text{H}_2\text{O} $$</p>
+<ul>
+<li>Where $H_2A$ is a variable electron donor.</li>
+</ul>
+</li>
+</ul>
+<h4 id="photosynthetic-components-">Photosynthetic Components:</h4>
+<ul>
+<li><strong>Pigments:</strong> Absorb light at specific wavelengths.<ul>
+<li><em>Chlorophylls</em> (a, b, c)</li>
+<li><em>Carotenoids</em> (xanthophyll, carotene)</li>
+<li><em>Phycobilins</em> (red/blue pigments in cyanobacteria and red algae)</li>
+</ul>
+</li>
+<li><strong>Chloroplasts:</strong> Organelles where photosynthesis occurs; contain <strong>grana</strong> (thylakoid stacks) and <strong>stroma</strong>.</li>
+<li><strong>Antennae complexes:</strong> Arrays of pigment molecules that capture and transfer photons.</li>
+</ul>
+<hr>
+<h3 id="photosynthesis-reactions">Photosynthesis Reactions</h3>
+<p>Divided into two main stages:</p>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Location</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Light-dependent</td>
+<td>Thylakoid membrane</td>
+<td>Photon excites electrons in chlorophyll; ATP and NADPH produced; oxygen released from water.</td>
+</tr>
+<tr>
+<td>Light-independent (Calvin cycle)</td>
+<td>Stroma</td>
+<td>Uses ATP and NADPH to fix CO2 into sugars (G3P), regenerates RuBP.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Photophosphorylation:</strong> Light energy drives ATP formation via electron transport and chemiosmosis.</li>
+<li><strong>Calvin Cycle:</strong> Carbon fixation, reduction, and regeneration of RuBP; produces glucose precursors.</li>
+</ul>
+<hr>
+<h3 id="adaptations-in-photosynthesis">Adaptations in Photosynthesis</h3>
+<ul>
+<li><p><strong>C-4 Cycle:</strong> </p>
+<ul>
+<li>Adds a pre-step to carbon fixation to reduce photorespiration by converting CO2 to oxaloacetate (4C), then malate, which delivers CO2 to bundle sheath cells.</li>
+<li>Uses enzyme <strong>PEP carboxylase</strong> with higher CO2 affinity.</li>
+<li>Found in plants like corn, sugarcane.</li>
+<li>Requires extra ATP but effective in high-temperature environments.</li>
+</ul>
+</li>
+<li><p><strong>CAM Cycle:</strong> </p>
+<ul>
+<li>Temporal separation of CO2 fixation; CO2 is fixed at night into malate stored in vacuoles, released during the day.</li>
+<li>Adaptation to arid environments minimizing water loss.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="plant-respiration">Plant Respiration</h3>
+<ul>
+<li><strong>Aerobic respiration</strong> is the primary energy-producing process, converting glucose into CO2 and ATP.</li>
+<li>Key pathways:<ul>
+<li><strong>Glycolysis:</strong> Anaerobic breakdown of glucose into pyruvate in cytoplasm.</li>
+<li><strong>Pyruvate oxidation:</strong> Conversion of pyruvate to acetyl-CoA in mitochondria.</li>
+<li><strong>Citric acid cycle (Krebs cycle):</strong> Oxidizes acetyl-CoA producing NADH, FADH2, GTP/ATP, and CO2.</li>
+<li><strong>Electron transport chain (ETC):</strong> Transfers electrons from NADH and FADH2 to oxygen, pumping protons to generate ATP via chemiosmosis.</li>
+</ul>
+</li>
+</ul>
+<h4 id="chemiosmosis-">Chemiosmosis:</h4>
+<ul>
+<li>Proton gradient formed across mitochondrial membrane drives ATP synthase to phosphorylate ADP to ATP.</li>
+<li>Oxygen acts as final electron acceptor, forming water.</li>
+</ul>
+<hr>
+<h3 id="photorespiration">Photorespiration</h3>
+<ul>
+<li>Occurs when Rubisco enzyme oxygenates RuBP instead of carboxylating it, producing phosphoglycolate (a 2C compound) that must be recycled.</li>
+<li><strong>Photorespiration reduces photosynthetic efficiency</strong> but may protect plants under stress by consuming excess ATP and NADPH.</li>
+<li>Recycling involves chloroplasts, peroxisomes, and mitochondria.</li>
+</ul>
+<hr>
+<h3 id="plant-growth-regulators-phytohormones-">Plant Growth Regulators (Phytohormones)</h3>
+<ul>
+<li>Organic compounds regulating plant growth and development, synthesized in minute amounts and transported to target sites.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Hormone</th>
+<th>Function</th>
+<th>Key Features</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Auxins</td>
+<td>Promote cell elongation, apical dominance, fruit growth</td>
+<td>Natural: Indole-3-acetic acid (IAA); Synthetic: 2,4-D, IBA; signal transduction via AUX/IAA and ARF proteins</td>
+</tr>
+<tr>
+<td>Cytokinins</td>
+<td>Stimulate cell division in roots and shoots</td>
+<td>Derived from adenine; natural (zeatin), synthetic forms; signaling through CRE1/AHK receptors and phosphorelay system</td>
+</tr>
+<tr>
+<td>Gibberellins</td>
+<td>Seed germination, stem elongation</td>
+<td>Tetracyclic diterpenoids; regulate transcription repressors (GAI, RGA, SPY)</td>
+</tr>
+<tr>
+<td>Ethylene</td>
+<td>Ripening and aging processes</td>
+<td>Produced from methionine; signaling involves membrane receptors, protein kinases (EIN2, EIN3)</td>
+</tr>
+<tr>
+<td>Abscisic Acid</td>
+<td>Inhibitory hormone; seed dormancy, stomatal closure, stress response</td>
+<td>Derived from xanthoxin; activates stress gene expression via ABRE elements and transcription factors (AREB, DREB)</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="plant-defence-mechanisms">Plant Defence Mechanisms</h3>
+<ul>
+<li>Plants have evolved <strong>innate immunity (basal resistance)</strong> triggered by recognition of microbial patterns (MAMPs).</li>
+<li>If pathogens suppress basal resistance, plants initiate <strong>hypersensitive response (HR)</strong> involving localized cell death to limit pathogen spread.</li>
+<li><strong>Systemic Acquired Resistance (SAR):</strong> Long-lasting, broad-spectrum resistance following HR activation; can be artificially induced by chemicals.</li>
+<li><strong>RNA silencing:</strong> Genetic defense against viruses by degrading viral RNA and retaining memory for future attacks.</li>
+<li>Plants respond to insect herbivory by producing <strong>volatile organic compounds (VOCs)</strong> that repel pests and attract predators.</li>
+</ul>
+<hr>
+<h3 id="stress-resistance-and-adaptation">Stress Resistance and Adaptation</h3>
+<ul>
+<li>Stress resistance involves acclimation via gene expression changes to establish new homeostasis.</li>
+<li>Responses are time-dependent and involve hierarchical gene regulation to adapt to environmental stressors.</li>
+</ul>
+<hr>
+<h3 id="photoperiodism-and-vernalization">Photoperiodism and Vernalization</h3>
+<ul>
+<li><p><strong>Photoperiodism:</strong> Plant response to day length affecting flowering, mediated by <strong>phytochromes</strong> which exist in two forms:</p>
+<p>$$ \text{Pr} \leftrightarrow \text{Pfr} $$</p>
+<ul>
+<li>Pr absorbs red light (660 nm), Pfr absorbs far-red light (730 nm).</li>
+<li>Pr promotes flowering in short-day plants; Pfr promotes flowering in long-day plants.</li>
+</ul>
+</li>
+<li><p><strong>Vernalization:</strong> Induction of flowering by exposure to cold temperatures (1–10°C), accelerating crop maturation and enabling cultivation in non-native regions.</p>
+</li>
+</ul>
+<hr>
+<h3 id="quantitative-and-comparative-tables">Quantitative and Comparative Tables</h3>
+<table>
+<thead>
+<tr>
+<th><strong>Photosynthesis Type</strong></th>
+<th><strong>Electron Donor</strong></th>
+<th><strong>Oxygen Produced</strong></th>
+<th><strong>Typical Organisms</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Oxygenic</td>
+<td>Water (H$_2$O)</td>
+<td>Yes</td>
+<td>Plants, algae, cyanobacteria</td>
+</tr>
+<tr>
+<td>Anoxygenic</td>
+<td>H$_2$S, H$_2$, or others (H$_2$A)</td>
+<td>No</td>
+<td>Purple and green sulfur bacteria</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th><strong>Plant Growth Regulator</strong></th>
+<th><strong>Natural/Synthetic</strong></th>
+<th><strong>Primary Role</strong></th>
+<th><strong>Signaling Components</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Auxin</td>
+<td>Both</td>
+<td>Cell elongation, apical dominance</td>
+<td>AUX/IAA, ARF, TIR1</td>
+</tr>
+<tr>
+<td>Cytokinin</td>
+<td>Both</td>
+<td>Cell division</td>
+<td>CRE1/AHK receptors, AHPs, response regulators</td>
+</tr>
+<tr>
+<td>Gibberellin</td>
+<td>Natural</td>
+<td>Stem elongation, seed germination</td>
+<td>DELLA proteins (GAI, RGA), SPY</td>
+</tr>
+<tr>
+<td>Ethylene</td>
+<td>Natural</td>
+<td>Fruit ripening, aging</td>
+<td>CTR1, EIN2, EIN3</td>
+</tr>
+<tr>
+<td>Abscisic Acid</td>
+<td>Natural</td>
+<td>Stress response, seed dormancy</td>
+<td>ABRE, AREB, DREB transcription factors</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="key-insights">Key Insights</h3>
+<ul>
+<li><strong>Plant physiology integrates complex biochemical and physical processes</strong> to maintain growth, development, and adaptation in diverse environments.</li>
+<li><strong>Water movement</strong> in plants is explained primarily by the <strong>cohesion-adhesion theory</strong> supported by transpiration pull.</li>
+<li><strong>Phloem translocation</strong> of organic nutrients follows a <strong>pressure-flow mechanism</strong> driven by osmotic gradients.</li>
+<li>Photosynthesis is a two-stage process involving <strong>light-dependent reactions generating ATP/NADPH</strong> and the <strong>Calvin cycle fixing CO$_2$ into sugars</strong>.</li>
+<li><strong>C-4 and CAM pathways</strong> are specialized adaptations to reduce photorespiration and conserve water.</li>
+<li><strong>Respiration</strong> involves glycolysis, the citric acid cycle, and electron transport chain, producing ATP for cellular activities.</li>
+<li>Plants employ sophisticated <strong>defense mechanisms</strong> including basal immunity, hypersensitive response, and RNA silencing to combat pathogens.</li>
+<li><strong>Plant growth regulators</strong> coordinate diverse physiological responses and developmental processes via complex signaling pathways.</li>
+<li>Environmental cues such as <strong>photoperiodism and vernalization</strong> regulate flowering and developmental timing.</li>
+</ul>
+</div>
+<div class="bottom-buttons">
+    <button id="mainMenuBtn">🏠 Main Menu</button>
+    <button id="quizBtn">🎯 Play Quiz</button>
+    <button id="nextLessonBtn">➡ Next Lesson</button>
+</div>
+<script>
+
+// MAIN MENU BUTTON
+document.getElementById("mainMenuBtn").addEventListener("click", function(){
+    window.location.href = "index.html";
+});
+
+// PLAY QUIZ BUTTON
+document.getElementById("quizBtn").addEventListener("click", function(){
+    window.location.href = "biotechnology_quiz/plant_physiology.html";
+});
+
+// NEXT LESSON BUTTON
+document.getElementById("nextLessonBtn").addEventListener("click", function(){
+    window.location.href = "Genetics.html";
+});
+
+</script>
+</body>
+</html>

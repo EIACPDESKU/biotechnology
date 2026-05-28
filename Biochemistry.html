@@ -1,0 +1,673 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+
+    <!-- RESPONSIVE FOR ALL SCREEN TYPES -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- PAGE TITLE -->
+    <title>Biochemistry</title>
+
+    <!-- OPTIONAL GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- MathJax for LaTeX Rendering -->
+    <script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: {
+            fontCache: 'global'
+        }
+    };
+    </script>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+
+    <!-- CUSTOM CSS -->
+    <style>
+
+        /* GENERAL PAGE STYLE */
+        body{
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background: #f4f7fb;
+            color: #222;
+            text-align: justify;
+        }
+
+        /* CONTENT CONTAINER */
+        .container{
+            max-width: 1100px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* H3 SECTION STYLE */
+        h3{
+            padding: 12px 18px;
+            border-radius: 8px;
+            color: white;
+            margin-top: 35px;
+            font-size: 1.3rem;
+        }
+
+        /* DIFFERENT COLORS FOR EACH H3 */
+        h3:nth-of-type(5n+1){
+            background: #0077b6;
+        }
+
+        h3:nth-of-type(5n+2){
+            background: #9b2226;
+        }
+
+        h3:nth-of-type(5n+3){
+            background: #2a9d8f;
+        }
+
+        h3:nth-of-type(5n+4){
+            background: #6a4c93;
+        }
+
+        h3:nth-of-type(5n+5){
+            background: #e76f51;
+        }
+
+        /* H4 STYLE */
+        h4{
+            color: #0b4f6c;
+            margin-top: 20px;
+        }
+
+        /* TABLE STYLE */
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table th,
+        table td{
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        table th{
+            background: #0b4f6c;
+            color: white;
+        }
+
+        /* BUTTON CONTAINER */
+        .bottom-buttons{
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* BUTTON STYLE */
+        .bottom-buttons button{
+            padding: 14px 22px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* BUTTON COLORS */
+        #mainMenuBtn{
+            background: #0077b6;
+        }
+
+        #quizBtn{
+            background: #2a9d8f;
+        }
+
+        #nextLessonBtn{
+            background: #9b2226;
+        }
+
+        /* HOVER EFFECT */
+        .bottom-buttons button:hover{
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        /* LIST STYLE */
+        ul li{
+            margin-bottom: 10px;
+        }
+
+        /* IMAGE RESPONSIVE */
+        img{
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media screen and (max-width: 768px){
+
+            body{
+                padding: 10px;
+            }
+
+            .container{
+                padding: 15px;
+            }
+
+            h3{
+                font-size: 1.1rem;
+            }
+
+            table{
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+
+            .bottom-buttons{
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .bottom-buttons button{
+                width: 100%;
+            }
+        }
+
+        @media screen and (max-width: 480px){
+
+            body{
+                font-size: 15px;
+            }
+
+            h3{
+                font-size: 1rem;
+                padding: 10px;
+            }
+
+            .bottom-buttons button{
+                font-size: 0.95rem;
+                padding: 12px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+<div class="container">
+<p>This chapter provides a comprehensive overview of <strong>biochemistry</strong>, focusing on the structure, function, and metabolism of vital biomolecules such as water, carbohydrates, proteins, lipids, nucleotides, and related metabolic pathways. It emphasizes the biochemical basis underlying physiological processes, disease states, and applications in medicine, nutrition, and biotechnology.</p>
+<hr>
+<h3 id="water-and-acid-base-balance">Water and Acid-Base Balance</h3>
+<ul>
+<li><strong>Water</strong> is the <strong>universal solvent</strong>, dissolving ionic and polar substances but poorly dissolving non-polar compounds like oils.</li>
+<li><strong>Buffers</strong> resist pH changes; the <strong>Henderson-Hasselbalch equation</strong> ($\text{pH} = \text{p}K_a + \log \frac{[\text{Base}]}{[\text{Acid}]}$) is used to calculate acid-base balance and buffer preparation.</li>
+<li><p><strong>Bicarbonate buffer system ($\text{HCO}_3^-/\text{CO}_2$)</strong> maintains blood pH (~7.4), moderating acidity and alkalinity via carbonic acid equilibrium:</p>
+<p>$$
+\mathrm{H_2O + CO_2 \leftrightarrow H_2CO_3 \leftrightarrow H^+ + HCO_3^-}
+$$</p>
+</li>
+<li><p><strong>Acidosis</strong> (pH ≤ 7.35) and <strong>alkalosis</strong> (pH ≥ 7.45) represent disturbances in blood pH due to respiratory or metabolic causes.</p>
+</li>
+</ul>
+<hr>
+<h3 id="carbohydrates">Carbohydrates</h3>
+<p><strong>Definition:</strong> Polyhydroxy aldehydes or ketones, empirical formula $ (CH_2O)_n $.</p>
+<p><strong>Classification:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Description</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Monosaccharides</td>
+<td>Single sugar units; aldoses (aldehyde) or ketoses (ketone)</td>
+<td>Glucose (aldohexose), fructose (ketohexose)</td>
+</tr>
+<tr>
+<td>Disaccharides</td>
+<td>Two monosaccharides joined by glycosidic bond</td>
+<td>Sucrose, lactose, maltose</td>
+</tr>
+<tr>
+<td>Oligosaccharides</td>
+<td>Short chains (3-10 monosaccharides)</td>
+<td>Maltotriose, raffinose</td>
+</tr>
+<tr>
+<td>Polysaccharides</td>
+<td>Long chains (&gt;10 units), homopolysaccharides or heteropolysaccharides</td>
+<td>Starch, glycogen, cellulose, agar</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Important Polysaccharides:</strong></p>
+<ul>
+<li><strong>Starch:</strong> Plant storage; amylose (linear, $\alpha$1-4 bonds), amylopectin (branched, branched at $\alpha$1-6).</li>
+<li><strong>Glycogen:</strong> Animal storage; highly branched glucose polymer.</li>
+<li><strong>Cellulose:</strong> Plant structural; $\beta$1-4 linked glucose, indigestible by humans.</li>
+<li><strong>Inulin:</strong> Fructose polymer, used in kidney function tests.</li>
+<li><strong>Chitin:</strong> N-acetyl glucosamine polymer, structural in fungi/insects.</li>
+<li><strong>Dextran:</strong> Bacterial glucose polymer with multiple glycosidic bonds.</li>
+</ul>
+<p><strong>Functions:</strong></p>
+<ul>
+<li>Primary <strong>energy source</strong> (e.g., glucose).</li>
+<li><strong>Energy storage</strong> (starch, glycogen).</li>
+<li><strong>Structural roles</strong> (cellulose, glycolipids).</li>
+<li>Other roles include nucleic acid components (ribose), anticoagulants (heparin), precursors for fat/amino acid synthesis, and detoxification (glucuronic acid).</li>
+</ul>
+<p><strong>Stereochemistry and Isomerism:</strong></p>
+<ul>
+<li>Monosaccharides exhibit <strong>stereoisomerism</strong> due to chiral carbons.</li>
+<li><strong>Enantiomers:</strong> Mirror images (D and L forms).</li>
+<li><strong>Epimers:</strong> Differ at one chiral carbon (e.g., glucose and galactose).</li>
+<li><strong>Diastereomers:</strong> Differ at multiple chiral carbons but not mirror images.</li>
+<li><strong>Anomers:</strong> Isomers differing at the anomeric carbon formed during cyclization; $\alpha$ or $\beta$ forms distinguished by position of OH group.</li>
+</ul>
+<p><strong>Mutarotation:</strong> Interconversion between $\alpha$ and $\beta$ anomers in solution.</p>
+<p><strong>Reducing sugars:</strong> Sugars with free aldehyde or ketone groups (e.g., glucose, fructose) can reduce metal ions.</p>
+<p><strong>Glycosidic bonds:</strong> Covalent bonds between sugars; determine reducing/non-reducing nature of disaccharides.</p>
+<hr>
+<h3 id="carbohydrate-metabolism">Carbohydrate Metabolism</h3>
+<p><strong>Glycolysis:</strong></p>
+<ul>
+<li>Pathway breaking glucose into two pyruvate molecules, generating 2 ATP (anaerobic) or 8 ATP (aerobic including NADH oxidation).</li>
+<li>Occurs in cytosol.</li>
+<li>Two phases: preparatory (energy investment) and payoff (energy generation).</li>
+<li>Key regulatory enzymes: hexokinase, phosphofructokinase, pyruvate kinase.</li>
+<li>Pyruvate fates:<ul>
+<li>Aerobic: oxidized to acetyl-CoA for TCA cycle.</li>
+<li>Anaerobic: reduced to lactate.</li>
+<li>Fermentation: converted to ethanol (in microorganisms).</li>
+<li>Converted to fatty acids under energy excess.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Gluconeogenesis:</strong></p>
+<ul>
+<li>Synthesis of glucose from non-carbohydrate precursors (lactate, alanine, glycerol).</li>
+<li>Occurs primarily in liver.</li>
+<li>Requires 6 ATP equivalents per glucose synthesized.</li>
+<li>Enzymes distinct from glycolysis catalyze irreversible steps.</li>
+<li>Regulated to prevent futile cycling with glycolysis.</li>
+</ul>
+<p><strong>Cori Cycle:</strong></p>
+<ul>
+<li>Lactate produced in muscles is transported to liver and converted back to glucose.</li>
+</ul>
+<p><strong>Pentose Phosphate Pathway (PPP):</strong></p>
+<ul>
+<li>Generates NADPH and ribose-5-phosphate.</li>
+<li>NADPH used in biosynthesis (fatty acids, steroids), antioxidant defense.</li>
+<li>Ribose-5-phosphate used for nucleotide synthesis.</li>
+<li>Two phases: oxidative (irreversible) and non-oxidative (reversible).</li>
+<li>PPP occurs in cytosol of tissues active in biosynthesis.</li>
+</ul>
+<p><strong>Glycogen Metabolism:</strong></p>
+<ul>
+<li><strong>Glycogenolysis:</strong> Breakdown of glycogen by glycogen phosphorylase and debranching enzyme to release glucose-1-phosphate.</li>
+<li><strong>Glycogenesis:</strong> Synthesis of glycogen from UDP-glucose, catalyzed by glycogen synthase and branching enzyme.</li>
+<li>Regulation by phosphorylation in response to hormonal signals (insulin inhibits glycogenolysis; glucagon and adrenaline activate it).</li>
+</ul>
+<hr>
+<h3 id="tricarboxylic-acid-tca-cycle">Tricarboxylic Acid (TCA) Cycle</h3>
+<ul>
+<li>Occurs in mitochondria (eukaryotes).</li>
+<li>Oxidizes acetyl-CoA to CO2, generating NADH, FADH2, and GTP.</li>
+<li>Produces ~30 ATP per glucose molecule via oxidative phosphorylation.</li>
+<li>Regulated by energy status (activated by ADP, inhibited by ATP, NADH, citrate).</li>
+</ul>
+<hr>
+<h3 id="electron-transport-chain-etc-and-oxidative-phosphorylation">Electron Transport Chain (ETC) and Oxidative Phosphorylation</h3>
+<ul>
+<li>ETC complexes embedded in inner mitochondrial membrane transfer electrons from NADH/FADH2 to oxygen forming water.</li>
+<li>Electron flow pumps protons creating a gradient used by ATP synthase to generate ATP (chemiosmotic hypothesis).</li>
+<li>NADH oxidation yields ~3 ATP; FADH2 yields ~2 ATP.</li>
+<li><strong>Uncouplers</strong> dissipate proton gradient, inhibiting ATP synthesis but increasing heat production (e.g., thermogenesis in brown adipose tissue).</li>
+</ul>
+<hr>
+<h3 id="glyoxylate-cycle">Glyoxylate Cycle</h3>
+<ul>
+<li>Variation of TCA cycle in plants, fungi, bacteria.</li>
+<li>Converts acetyl-CoA into succinate for gluconeogenesis.</li>
+<li>Enables use of simple carbon sources when glucose is unavailable.</li>
+<li>Key enzymes: isocitrate lyase and malate synthase.</li>
+<li>Generally absent in animals except some nematodes.</li>
+</ul>
+<hr>
+<h3 id="proteins-and-amino-acids">Proteins and Amino Acids</h3>
+<p><strong>Proteins:</strong></p>
+<ul>
+<li>Polymers of amino acids with diverse functions: structural (actin, keratin), hormonal (insulin), enzymatic (amylase), transport (hemoglobin), contraction (myosin), storage, defense (antibodies), and DNA repair.</li>
+</ul>
+<p><strong>Protein Structure Levels:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Description</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Primary</td>
+<td>Linear amino acid sequence</td>
+<td>Insulin chains</td>
+</tr>
+<tr>
+<td>Secondary</td>
+<td>Local folding by hydrogen bonds: $\alpha$-helix, $\beta$-sheet</td>
+<td>Common protein motifs</td>
+</tr>
+<tr>
+<td>Tertiary</td>
+<td>3D folding via R-group interactions (hydrophobic, disulfide bonds)</td>
+<td>Globular protein structures</td>
+</tr>
+<tr>
+<td>Quaternary</td>
+<td>Assembly of multiple polypeptides</td>
+<td>Hemoglobin (4 subunits)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Amino Acids:</strong></p>
+<ul>
+<li>Contain amino group (-NH2), carboxyl group (-COOH), hydrogen, and side chain (R group).</li>
+<li>Exist as <strong>zwitterions</strong> at neutral pH.</li>
+<li>Classified into essential (must be obtained from diet) and non-essential amino acids.</li>
+<li>Biosynthesized from metabolic intermediates (glycolysis, TCA cycle, PPP).</li>
+<li>Special amino acids include glycine (no chiral center), proline (imino group causing kinks), cysteine (forms disulfide bonds).</li>
+</ul>
+<p><strong>Amino Acid Biosynthesis:</strong></p>
+<ul>
+<li>Aromatic amino acids (phenylalanine, tyrosine, tryptophan) and branched-chain amino acids (valine, leucine, isoleucine) have distinct biosynthetic pathways.</li>
+<li>Phenylalanine hydroxylase converts phenylalanine to tyrosine.</li>
+</ul>
+<hr>
+<h3 id="urea-cycle">Urea Cycle</h3>
+<ul>
+<li>Converts toxic ammonia into urea for excretion.</li>
+<li>Occurs in mitochondria and cytosol of liver cells.</li>
+<li>Involves key intermediates: carbamoyl phosphate, citrulline, argininosuccinate, arginine.</li>
+<li>Defects cause hyperammonemia and metabolic disorders.</li>
+</ul>
+<hr>
+<h3 id="porphyrin-and-heme-metabolism">Porphyrin and Heme Metabolism</h3>
+<ul>
+<li>Heme, consisting of a porphyrin ring with central iron, is essential for oxygen transport and electron transfer.</li>
+<li>Synthesis occurs in liver and bone marrow; degradation in spleen macrophages.</li>
+<li>Deficiency leads to anemia and metabolic complications.</li>
+</ul>
+<hr>
+<h3 id="amino-acid-metabolic-disorders">Amino Acid Metabolic Disorders</h3>
+<table>
+<thead>
+<tr>
+<th>Disorder</th>
+<th>Cause</th>
+<th>Symptoms/Effects</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Phenylketonuria</td>
+<td>Defect in phenylalanine hydroxylase</td>
+<td>Intellectual disability, seizures</td>
+</tr>
+<tr>
+<td>Hawkinsinuria</td>
+<td>Deficiency of 4-hydroxyphenylpyruvate dioxygenase</td>
+<td>Metabolic acidosis</td>
+</tr>
+<tr>
+<td>Alkaptonuria</td>
+<td>Mutation in homogentisate dioxygenase</td>
+<td>Dark urine, arthritis, stones</td>
+</tr>
+<tr>
+<td>Tyrosinemia Type I</td>
+<td>Defect in fumarylacetoacetase</td>
+<td>Liver/kidney toxicity</td>
+</tr>
+<tr>
+<td>Tyrosinemia Type II</td>
+<td>Defect in tyrosine aminotransferase</td>
+<td>Skin and neurological problems</td>
+</tr>
+<tr>
+<td>Maple Syrup Urine</td>
+<td>Defect in branched-chain keto acid dehydrogenase</td>
+<td>Cerebral edema, coma</td>
+</tr>
+<tr>
+<td>Homocystinuria</td>
+<td>Defect in cystathionine beta-synthase</td>
+<td>Skeletal defects, intellectual disability</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="biological-nitrogen-fixation">Biological Nitrogen Fixation</h3>
+<ul>
+<li>Conversion of atmospheric nitrogen ($\mathrm{N}_2$) to ammonia ($\mathrm{NH}_3$) by nitrogenase enzyme complex.</li>
+<li>Requires ATP and reducing equivalents.</li>
+<li>Types:<ul>
+<li><strong>Non-symbiotic:</strong> Free-living microbes (e.g., Azotobacter).</li>
+<li><strong>Associative:</strong> Loose association with plant roots.</li>
+<li><strong>Symbiotic:</strong> Mutualistic relationship in root nodules (e.g., Rhizobium).</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="vitamins-and-cofactors">Vitamins and Cofactors</h3>
+<ul>
+<li><strong>Vitamins</strong> are organic molecules essential for metabolism, health, and growth, obtained from diet or synthesized by microbes.</li>
+<li>Classified as <strong>fat-soluble</strong> (A, D, E, K) and <strong>water-soluble</strong> (B-complex, C).</li>
+<li>Roles include enzymatic cofactors, antioxidants, hormone precursors.</li>
+<li><strong>Vitamin-derived coenzymes</strong> participate in oxidation-reduction, acyl transfer, carboxylation, transamination (see Table below).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Coenzyme</th>
+<th>Related Vitamin</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NAD+, NADP+</td>
+<td>Niacin (B3)</td>
+<td>Oxidation-reduction</td>
+</tr>
+<tr>
+<td>FAD</td>
+<td>Riboflavin (B2)</td>
+<td>Oxidation-reduction</td>
+</tr>
+<tr>
+<td>Thiamine pyrophosphate</td>
+<td>Thiamine (B1)</td>
+<td>Aldehyde group transfer</td>
+</tr>
+<tr>
+<td>Coenzyme A</td>
+<td>Pantothenic acid (B5)</td>
+<td>Acyl group transfer</td>
+</tr>
+<tr>
+<td>Tetrahydrofolate</td>
+<td>Folate (B9)</td>
+<td>One-carbon group transfer</td>
+</tr>
+<tr>
+<td>Biotin</td>
+<td>Biotin (B7)</td>
+<td>Carboxylation</td>
+</tr>
+<tr>
+<td>Pyridoxal phosphate</td>
+<td>Pyridoxine (B6)</td>
+<td>Transamination</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="lipids-and-metabolism">Lipids and Metabolism</h3>
+<p><strong>Types:</strong></p>
+<ul>
+<li><strong>Simple lipids:</strong> Fatty acid esters with alcohol (e.g., triacylglycerols).</li>
+<li><strong>Complex lipids:</strong> Contain phosphate or carbohydrate groups (phospholipids, glycolipids).</li>
+<li><strong>Derived lipids:</strong> Precursors like fatty acids, cholesterol.</li>
+</ul>
+<p><strong>Fatty Acids (FA):</strong></p>
+<ul>
+<li>Saturated (no double bonds) and unsaturated (mono- or polyunsaturated).</li>
+<li>Nomenclature based on chain length and position of double bonds.</li>
+<li><strong>Essential fatty acids:</strong> Cannot be synthesized by humans (e.g., linoleic acid).</li>
+</ul>
+<p><strong>Triacylglycerols (TAG):</strong></p>
+<ul>
+<li>Storage form of fats (glycerol + 3 FA).</li>
+<li>Functions: energy storage, insulation, shock absorption.</li>
+<li>Hydrolyzed by lipases to release FA and glycerol.</li>
+</ul>
+<p><strong>Cholesterol:</strong></p>
+<ul>
+<li>Sterol important for membrane integrity, precursor for bile acids, steroid hormones, vitamin D.</li>
+<li>Synthesized from acetyl-CoA via HMG-CoA reductase pathway.</li>
+<li>Regulated by feedback inhibition and statins.</li>
+</ul>
+<p><strong>Fatty Acid Oxidation (β-oxidation):</strong></p>
+<ul>
+<li>FA converted to acyl-CoA, transported into mitochondria via carnitine shuttle.</li>
+<li>Sequential removal of 2-carbon units as acetyl-CoA.</li>
+<li>Produces NADH and FADH2 for ETC.</li>
+<li>Example: Palmitate (16C) oxidation yields 129 ATP.</li>
+</ul>
+<p><strong>Fatty Acid Synthesis:</strong></p>
+<ul>
+<li>Occurs in cytosol.</li>
+<li>Acetyl-CoA transported as citrate.</li>
+<li>Malonyl-CoA formed by acetyl-CoA carboxylase (rate-limiting).</li>
+<li>FA synthase complex elongates chain using NADPH.</li>
+<li>Double bonds introduced by desaturases (not beyond C9 in humans).</li>
+</ul>
+<hr>
+<h3 id="nucleotide-metabolism">Nucleotide Metabolism</h3>
+<p><strong>Structure and Functions:</strong></p>
+<ul>
+<li>Nucleotides consist of nitrogenous base (purines: A, G; pyrimidines: C, T, U), pentose sugar, phosphate.</li>
+<li>DNA: double-stranded, contains thymine.</li>
+<li>RNA: single-stranded, contains uracil.</li>
+<li>Functions: genetic information storage, energy carriers (ATP), coenzymes, signal transduction.</li>
+</ul>
+<p><strong>Biosynthesis:</strong></p>
+<ul>
+<li><strong>De novo:</strong> From simple precursors, requires PRPP and energy.</li>
+<li><strong>Salvage:</strong> Recycling of bases from nucleic acid breakdown.</li>
+</ul>
+<p><strong>Purine Degradation:</strong></p>
+<ul>
+<li>Ends with uric acid production.</li>
+<li>Excess uric acid causes gout.</li>
+</ul>
+<p><strong>Pyrimidine Degradation:</strong></p>
+<ul>
+<li>Produces urea and metabolic intermediates.</li>
+</ul>
+<p><strong>Ribonucleotide Reduction:</strong></p>
+<ul>
+<li>Ribonucleotide reductase converts ribonucleotides to deoxyribonucleotides for DNA synthesis via radical mechanism.</li>
+</ul>
+<p><strong>Thymidylate Synthase:</strong></p>
+<ul>
+<li>Converts dUMP to dTMP, essential for DNA synthesis.</li>
+<li>Target for chemotherapy (e.g., 5-fluorouracil).</li>
+</ul>
+<hr>
+<h3 id="metabolic-disorders-of-nucleotide-metabolism">Metabolic Disorders of Nucleotide Metabolism</h3>
+<table>
+<thead>
+<tr>
+<th>Disorder</th>
+<th>Cause</th>
+<th>Symptoms/Effects</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gout</td>
+<td>Excess uric acid</td>
+<td>Joint inflammation, kidney stones</td>
+</tr>
+<tr>
+<td>Lesch-Nyhan Syndrome</td>
+<td>HGPRT deficiency</td>
+<td>Mental retardation, high uric acid</td>
+</tr>
+<tr>
+<td>Adenosine Deaminase Deficiency</td>
+<td>ADA deficiency</td>
+<td>Immunodeficiency</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="key-insights-and-conclusions">Key Insights and Conclusions</h3>
+<ul>
+<li><strong>Biochemical pathways are tightly regulated</strong> to maintain homeostasis and prevent futile cycles.</li>
+<li><strong>Metabolism of carbohydrates, lipids, proteins, and nucleotides</strong> are interlinked, with shared intermediates and cofactors.</li>
+<li><strong>Enzyme deficiencies or genetic mutations</strong> in metabolic pathways lead to significant diseases.</li>
+<li><strong>Vitamins and their coenzymes are essential for enzymatic catalysis</strong>, and their deficiency leads to metabolic dysfunction.</li>
+<li><strong>Understanding metabolic pathways is crucial for developing therapeutic interventions</strong>, such as chemotherapy targeting thymidylate synthase or statins inhibiting cholesterol synthesis.</li>
+<li><strong>Biological nitrogen fixation is a vital process</strong> for incorporating atmospheric nitrogen into biomolecules, essential for agriculture and ecosystem sustainability.</li>
+</ul>
+</div>
+<div class="bottom-buttons">
+    <button id="mainMenuBtn">🏠 Main Menu</button>
+    <button id="quizBtn">🎯 Play Quiz</button>
+    <button id="nextLessonBtn">➡ Next Lesson</button>
+</div>
+<script>
+
+// MAIN MENU BUTTON
+document.getElementById("mainMenuBtn").addEventListener("click", function(){
+    window.location.href = "index.html";
+});
+
+// PLAY QUIZ BUTTON
+document.getElementById("quizBtn").addEventListener("click", function(){
+    window.location.href = "biotechnology_quiz/biochemistry.html";
+});
+
+// NEXT LESSON BUTTON
+document.getElementById("nextLessonBtn").addEventListener("click", function(){
+    window.location.href = "Microbiology.html";
+});
+
+</script>
+</body>
+</html>

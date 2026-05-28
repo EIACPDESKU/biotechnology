@@ -1,0 +1,599 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+
+    <!-- RESPONSIVE FOR ALL SCREEN TYPES -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- PAGE TITLE -->
+    <title>Genomics</title>
+
+    <!-- OPTIONAL GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- MathJax for LaTeX Rendering -->
+    <script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: {
+            fontCache: 'global'
+        }
+    };
+    </script>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+
+    <!-- CUSTOM CSS -->
+    <style>
+
+        /* GENERAL PAGE STYLE */
+        body{
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background: #f4f7fb;
+            color: #222;
+            text-align: justify;
+        }
+
+        /* CONTENT CONTAINER */
+        .container{
+            max-width: 1100px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* H3 SECTION STYLE */
+        h3{
+            padding: 12px 18px;
+            border-radius: 8px;
+            color: white;
+            margin-top: 35px;
+            font-size: 1.3rem;
+        }
+
+        /* DIFFERENT COLORS FOR EACH H3 */
+        h3:nth-of-type(5n+1){
+            background: #0077b6;
+        }
+
+        h3:nth-of-type(5n+2){
+            background: #9b2226;
+        }
+
+        h3:nth-of-type(5n+3){
+            background: #2a9d8f;
+        }
+
+        h3:nth-of-type(5n+4){
+            background: #6a4c93;
+        }
+
+        h3:nth-of-type(5n+5){
+            background: #e76f51;
+        }
+
+        /* H4 STYLE */
+        h4{
+            color: #0b4f6c;
+            margin-top: 20px;
+        }
+
+        /* TABLE STYLE */
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table th,
+        table td{
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        table th{
+            background: #0b4f6c;
+            color: white;
+        }
+
+        /* BUTTON CONTAINER */
+        .bottom-buttons{
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* BUTTON STYLE */
+        .bottom-buttons button{
+            padding: 14px 22px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* BUTTON COLORS */
+        #mainMenuBtn{
+            background: #0077b6;
+        }
+
+        #quizBtn{
+            background: #2a9d8f;
+        }
+
+        #nextLessonBtn{
+            background: #9b2226;
+        }
+
+        /* HOVER EFFECT */
+        .bottom-buttons button:hover{
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        /* LIST STYLE */
+        ul li{
+            margin-bottom: 10px;
+        }
+
+        /* IMAGE RESPONSIVE */
+        img{
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media screen and (max-width: 768px){
+
+            body{
+                padding: 10px;
+            }
+
+            .container{
+                padding: 15px;
+            }
+
+            h3{
+                font-size: 1.1rem;
+            }
+
+            table{
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+
+            .bottom-buttons{
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .bottom-buttons button{
+                width: 100%;
+            }
+        }
+
+        @media screen and (max-width: 480px){
+
+            body{
+                font-size: 15px;
+            }
+
+            h3{
+                font-size: 1rem;
+                padding: 10px;
+            }
+
+            .bottom-buttons button{
+                font-size: 0.95rem;
+                padding: 12px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+<div class="container">
+<p>This chapter provides a comprehensive overview of <strong>genomics</strong> and <strong>proteomics</strong>, elucidating fundamental concepts, techniques, and applications in molecular biology. It covers the structure and function of genes and genomes, advanced sequencing technologies, gene expression analysis, and proteomic methodologies. The chapter also discusses computational tools and databases essential for analyzing genomic and proteomic data, along with experimental and in silico approaches for functional characterization.</p>
+<hr>
+<h3 id="1-introduction-to-genomics">1. Introduction to Genomics</h3>
+<ul>
+<li><strong>DNA</strong> is the genetic material encoding hereditary information in living cells.</li>
+<li>A <strong>gene</strong> is a linear nucleotide sequence on a chromosome coding for a functional RNA or protein product.</li>
+<li>The <strong>central dogma of molecular biology</strong> describes the flow of genetic information from DNA to RNA (transcription), then to protein (translation).</li>
+<li>The <strong>genome</strong> encompasses all DNA in an organism, including genes and non-coding regions.</li>
+</ul>
+<h4 id="genome-size-and-complexity">Genome Size and Complexity</h4>
+<ul>
+<li>Prokaryotes generally show a linear relationship between genome size and gene number.</li>
+<li>The <strong>C-value paradox</strong> states that in eukaryotes, genome size does not correlate with organismal complexity due to large amounts of repetitive, non-coding DNA.</li>
+<li>Examples:<ul>
+<li>Amoeba genome: ~686,000 Mb, vastly larger than human (~3,000 Mb).</li>
+<li>Humans have about 20,500 genes, fewer than earlier estimates.</li>
+</ul>
+</li>
+<li>Genome size variation is influenced by:<ul>
+<li><strong>Repetitive DNA</strong> (microsatellites, minisatellites, transposable elements).</li>
+<li><strong>Mutations</strong> including insertions, deletions, duplications.</li>
+<li><strong>Horizontal gene transfer</strong> in prokaryotes.</li>
+</ul>
+</li>
+</ul>
+<h4 id="prokaryotic-vs-eukaryotic-genomes">Prokaryotic vs. Eukaryotic Genomes</h4>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Prokaryotes</th>
+<th>Eukaryotes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Genome size</td>
+<td>0.58 Mb to 30 Mb (e.g., Mycoplasma genitalium to Bacillus megaterium)</td>
+<td>Wide range; large genomes with extensive repetitive DNA</td>
+</tr>
+<tr>
+<td>Gene structure</td>
+<td>Mostly uninterrupted coding regions</td>
+<td>Genes interrupted by introns; exons code for proteins</td>
+</tr>
+<tr>
+<td>Promoters</td>
+<td>TATAAT (Pribnow box) and TTGACA sequences at -10 and -35</td>
+<td>More complex regulatory regions, enhancers, silencers</td>
+</tr>
+<tr>
+<td>Operons</td>
+<td>Present (polycistronic mRNAs)</td>
+<td>Absent; genes independently regulated</td>
+</tr>
+<tr>
+<td>Chromatin structure</td>
+<td>Absent</td>
+<td>Euchromatin (active) and heterochromatin (inactive)</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="2-dna-markers-and-genome-mapping">2. DNA Markers and Genome Mapping</h3>
+<ul>
+<li>DNA markers are chromosomal DNA segments linked with traits or diseases.</li>
+<li>Types of DNA markers:</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Marker Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Restriction Fragment Length Polymorphisms (RFLPs)</td>
+<td>Variation in DNA fragment lengths due to restriction enzyme sites</td>
+</tr>
+<tr>
+<td>Amplified Fragment Length Polymorphism (AFLP)</td>
+<td>PCR amplification of restriction fragments with polymorphisms caused by SNPs or INDELs</td>
+</tr>
+<tr>
+<td>Random Amplified Polymorphic DNA (RAPDs)</td>
+<td>PCR-based markers using arbitrary primers</td>
+</tr>
+<tr>
+<td>Cleaved Amplified Polymorphic Sequences (CAPS)</td>
+<td>SNPs or INDELs causing gain/loss of restriction sites in PCR products</td>
+</tr>
+<tr>
+<td>Simple Sequence Repeats (SSRs) / Microsatellites</td>
+<td>Tandem repeats of short nucleotide motifs; highly polymorphic</td>
+</tr>
+<tr>
+<td>Single Nucleotide Polymorphisms (SNPs)</td>
+<td>Single base substitutions, most common DNA polymorphism, biallelic</td>
+</tr>
+<tr>
+<td>Expressed Sequence Tags (ESTs)</td>
+<td>Short cDNA sequences from expressed genes</td>
+</tr>
+<tr>
+<td>Sequence Tagged Sites (STS)</td>
+<td>Unique DNA sequences with known location, detected by PCR</td>
+</tr>
+<tr>
+<td>Single Strand Conformational Polymorphisms (SSCPs)</td>
+<td>Polymorphisms causing conformational changes in single-stranded DNA</td>
+</tr>
+<tr>
+<td>Heteroduplex Analysis (HA)</td>
+<td>Detection of mismatches in DNA duplexes by electrophoresis</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Genetic maps</strong> use recombination frequencies; <strong>physical maps</strong> use nucleotide distances.</li>
+<li><strong>Mapping populations</strong> are generated by controlled crosses for linkage mapping.</li>
+</ul>
+<hr>
+<h3 id="3-genome-sequencing-techniques">3. Genome Sequencing Techniques</h3>
+<ul>
+<li><strong>Chemical method (Maxam-Gilbert)</strong>: Chemical cleavage at specific bases.</li>
+<li><strong>Chain termination method (Sanger sequencing)</strong>: Incorporates labeled ddNTPs to terminate DNA synthesis at specific bases.</li>
+<li><p><strong>Next Generation Sequencing (NGS)</strong>: High-throughput, fast, and cost-effective sequencing platforms including:</p>
+<ul>
+<li><strong>Pyrosequencing</strong> (sequencing by synthesis with light detection),</li>
+<li><strong>Virtual Terminator sequencing</strong> (fluorescent nucleotide analogs with reversible terminators),</li>
+<li><strong>Ion Torrent sequencing</strong> (detects pH changes from nucleotide incorporation),</li>
+<li><strong>Nanopore sequencing</strong> (detects changes in electrical current as DNA passes through a nanopore).</li>
+</ul>
+</li>
+<li><p><strong>Genome finishing</strong> refines sequencing data by resolving ambiguities and linking contigs.</p>
+</li>
+<li><strong>Genome annotation</strong> includes identifying structural elements (genes, promoters) and assigning functions.</li>
+</ul>
+<hr>
+<h3 id="4-comparative-and-functional-genomics">4. Comparative and Functional Genomics</h3>
+<ul>
+<li><strong>Homologs</strong>: Genes sharing evolutionary ancestry.<ul>
+<li><strong>Orthologs</strong>: Diverged by speciation; often retain similar function.</li>
+<li><strong>Paralogs</strong>: Result from gene duplication; can evolve new functions.</li>
+</ul>
+</li>
+<li><strong>Synteny</strong>: Conservation of gene order on chromosomes between species.</li>
+<li><strong>Colinearity</strong>: Strict conservation of gene order.</li>
+<li><strong>Gene displacement</strong>: Evolutionary changes in gene presence/absence.</li>
+<li><strong>Forward genetics</strong>: From phenotype to gene (mutagenesis, screening).</li>
+<li><strong>Reverse genetics</strong>: From gene to phenotype (knockouts, RNAi, morpholinos).</li>
+<li><strong>Epigenomics</strong>: Study of heritable changes not involving DNA sequence changes, e.g., histone modification, DNA methylation.</li>
+</ul>
+<hr>
+<h3 id="5-transcriptomics-and-gene-expression-analysis">5. Transcriptomics and Gene Expression Analysis</h3>
+<ul>
+<li><strong>Transcriptome</strong>: Complete RNA content of a cell at a given time, including mRNA, tRNA, rRNA, etc.</li>
+<li><strong>Gene expression profiling</strong>: Measures expression levels of multiple genes simultaneously.</li>
+<li>Techniques:<ul>
+<li><strong>Northern blotting</strong>: RNA detection by hybridization.</li>
+<li><strong>Subtractive hybridization</strong>: Identifies differences between control and test RNA populations.</li>
+<li><strong>Serial Analysis of Gene Expression (SAGE)</strong>: Tags cDNA fragments for quantitative transcript profiling.</li>
+<li><strong>Microarrays</strong>: Hybridization of labeled cDNA to DNA probes to profile gene expression.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="6-proteomics-fundamentals-and-techniques">6. Proteomics: Fundamentals and Techniques</h3>
+<ul>
+<li><strong>Proteome</strong>: Entire protein set expressed in a cell/tissue at a specific time.</li>
+<li><strong>Proteomics</strong>: Identification, quantification, and functional analysis of proteins.</li>
+<li>Applications include biomarker discovery, protein expression profiling, post-translational modification (PTM) studies, and drug target identification.</li>
+</ul>
+<h4 id="protein-separation-techniques">Protein Separation Techniques</h4>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Principle</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gel Electrophoresis</td>
+<td>Separates proteins by size/charge</td>
+<td>2D-PAGE separates by isoelectric point and mass</td>
+</tr>
+<tr>
+<td>2D-DIGE</td>
+<td>Fluorescently labeled proteins in 2D gels</td>
+<td>Reduces gel-to-gel variation</td>
+</tr>
+<tr>
+<td>2D-BN-PAGE</td>
+<td>Native conditions for protein complexes</td>
+<td>Separation by size and composition</td>
+</tr>
+<tr>
+<td>High-Performance Liquid Chromatography (HPLC)</td>
+<td>Separation based on polarity and charge</td>
+<td>Reversed phase is most common</td>
+</tr>
+<tr>
+<td>Mass Spectrometry</td>
+<td>Measures mass-to-charge ratio (m/z)</td>
+<td>Used for protein identification and PTM analysis</td>
+</tr>
+</tbody>
+</table>
+<h4 id="mass-spectrometry-ionization-techniques">Mass Spectrometry Ionization Techniques</h4>
+<ul>
+<li><strong>Electron Ionization (EI)</strong>: High energy electrons generate positive ions.</li>
+<li><strong>Chemical Ionization (CI)</strong>: Ionized reagent gases transfer charge.</li>
+<li><strong>Matrix-Assisted Laser Desorption Ionization (MALDI)</strong>: Laser ionization using a matrix.</li>
+<li><strong>Electrospray Ionization (ESI)</strong>: Ionization of liquid samples via electric field.</li>
+</ul>
+<hr>
+<h3 id="7-protein-arrays-and-interaction-studies">7. Protein Arrays and Interaction Studies</h3>
+<ul>
+<li><strong>Protein microarrays</strong>:<ul>
+<li><strong>Analytical arrays</strong> (antibody arrays) detect proteins via antigen-antibody interactions.</li>
+<li><strong>Functional arrays</strong> analyze enzymatic activities and interactions.</li>
+</ul>
+</li>
+<li>Applications include diagnostics, biomarker identification, and functional proteomics.</li>
+</ul>
+<h4 id="protein-interaction-mapping">Protein Interaction Mapping</h4>
+<ul>
+<li><strong>Two-hybrid systems</strong>: Detect protein-protein or protein-DNA interactions in vivo using reporter gene activation.</li>
+<li><strong>Phage display</strong>: Peptide libraries displayed on bacteriophage coat proteins to screen ligand-binding properties.</li>
+<li><strong>Co-immunoprecipitation (Co-IP)</strong>: Uses antibodies to pull down protein complexes for interaction detection.</li>
+</ul>
+<h4 id="bioinformatics-tools-for-protein-protein-interactions-ppis-">Bioinformatics Tools for Protein-Protein Interactions (PPIs)</h4>
+<ul>
+<li>Tools like PrISE, InterPreTS, iLoops, PRISM 2.0, IntAct, and STRING predict or analyze PPIs from genomic data.</li>
+<li><strong>Protein interaction networks (Interactomes)</strong> provide a global view of cellular processes.</li>
+</ul>
+<hr>
+<h3 id="8-structural-genomics-and-protein-modeling">8. Structural Genomics and Protein Modeling</h3>
+<ul>
+<li><p><strong>3D structure determination</strong> methods:</p>
+<ul>
+<li><strong>X-ray crystallography</strong>: High-resolution structure from protein crystals.</li>
+<li><strong>Nuclear Magnetic Resonance (NMR)</strong>: Structure in solution; provides dynamic information.</li>
+<li><strong>Cryo-electron microscopy (Cryo-EM)</strong>: Structural data for large complexes (<em>Not specified in detail</em>).</li>
+</ul>
+</li>
+<li><p><strong>Protein Data Bank (PDB)</strong>: Repository of 3D protein/nucleic acid structures.</p>
+</li>
+<li><p>Databases and tools:</p>
+<ul>
+<li><strong>Pfam</strong>: Protein families and domain information.</li>
+<li><strong>SMART</strong>: Domain architecture and detection.</li>
+<li><strong>Modeller</strong>: Homology modeling of protein structure.</li>
+</ul>
+</li>
+<li><p><strong>Homology modeling</strong> predicts 3D structure using similar known proteins.</p>
+</li>
+<li><strong>Ab initio modeling</strong> builds structures without known templates (limited success).</li>
+<li><strong>Protein threading</strong> fits sequences onto known folds.</li>
+</ul>
+<hr>
+<h3 id="9-post-translational-modifications-ptms-">9. Post-Translational Modifications (PTMs)</h3>
+<ul>
+<li>PTMs alter proteins after synthesis, modulating function, localization, and interactions.</li>
+<li>Common PTMs: phosphorylation, glycosylation, methylation, acetylation, ubiquitination, lipidation.</li>
+<li>PTMs are critical in cell signaling and disease mechanisms.</li>
+</ul>
+<hr>
+<h3 id="10-protein-engineering-and-functional-analysis">10. Protein Engineering and Functional Analysis</h3>
+<ul>
+<li>Techniques like <strong>CRISPR/Cas9</strong> enable targeted genome editing for improved traits.</li>
+<li><strong>Directed protein evolution</strong> involves iterative mutation and selection for desired functions.</li>
+</ul>
+<hr>
+<h3 id="11-proteomics-workflow-overview">11. Proteomics Workflow Overview</h3>
+<ul>
+<li>Typical workflow:<ol>
+<li>Protein extraction and isolation.</li>
+<li>Enzymatic digestion (e.g., trypsin).</li>
+<li>Peptide separation (e.g., HPLC).</li>
+<li>Mass spectrometry analysis (LC-MS/MS).</li>
+<li>Protein identification and PTM characterization.</li>
+</ol>
+</li>
+</ul>
+<hr>
+<h3 id="key-insights-and-conclusions">Key Insights and Conclusions</h3>
+<ul>
+<li><strong>Genomics and proteomics are complementary disciplines</strong> essential for understanding biological function at molecular and systems levels.</li>
+<li>Advanced <strong>high-throughput sequencing</strong> and <strong>proteomics technologies</strong> have revolutionized molecular biology by providing rapid, large-scale data.</li>
+<li><strong>Bioinformatics tools and databases</strong> are crucial for managing and interpreting vast genomic and proteomic datasets.</li>
+<li>The <strong>C-value paradox</strong> highlights that genome size alone is not indicative of organismal complexity; gene regulation and non-coding DNA play large roles.</li>
+<li>Techniques like <strong>2D-DIGE</strong> and <strong>mass spectrometry</strong> enable detailed analysis of protein expression and modifications, important for disease biomarker discovery.</li>
+<li><strong>Protein-protein interaction mapping</strong> provides insights into cellular pathways and biological processes.</li>
+<li><strong>Post-translational modifications</strong> significantly expand proteomic complexity beyond the genome.</li>
+<li><strong>Genome editing and protein engineering</strong> are powerful tools with applications in medicine, agriculture, and biotechnology.</li>
+<li>Integration of <strong>genomics, transcriptomics, proteomics, and bioinformatics</strong> fosters a holistic understanding of cellular functions and disease mechanisms.</li>
+</ul>
+<hr>
+<h3 id="quantitative-data-summary-table">Quantitative Data Summary Table</h3>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Range / Value</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Smallest prokaryotic genome</td>
+<td>0.58 Mb (Mycoplasma genitalium)</td>
+<td>Intracellular pathogen</td>
+</tr>
+<tr>
+<td>Largest known genome</td>
+<td>686,000 Mb (Amoeba)</td>
+<td>200-fold larger than human genome</td>
+</tr>
+<tr>
+<td>Human genome size</td>
+<td>~3,000 Mb</td>
+<td>Contains ~20,500 genes</td>
+</tr>
+<tr>
+<td>Number of human genes</td>
+<td>~20,500</td>
+<td>Lower than earlier estimates (50,000-140,000)</td>
+</tr>
+<tr>
+<td>Codon combinations</td>
+<td>64 (4 nucleotides in triplets)</td>
+<td>Encodes 20 amino acids plus stop codons</td>
+</tr>
+<tr>
+<td>Microsatellite repeat size</td>
+<td>1-5 Kb repeats of 15-100 nucleotides</td>
+<td>Highly polymorphic, used in DNA fingerprinting</td>
+</tr>
+<tr>
+<td>HPLC pressure</td>
+<td>Up to 400 atmospheres</td>
+<td>Enhances separation speed and resolution</td>
+</tr>
+<tr>
+<td>Mass spectrometry ion charge</td>
+<td>Mostly +1 ions</td>
+<td>Generated by electron bombardment</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="references-mentioned">References Mentioned</h3>
+<ul>
+<li>The chapter references foundational works on genome organization, sequencing technologies, proteomics strategies, and databases such as NCBI, UCSC Genome Browser, Pfam, PDB, and STRING.</li>
+<li>It cites research articles and reviews on applications of genomics and proteomics in health, agriculture, and synthetic biology.</li>
+</ul>
+</div>
+<div class="bottom-buttons">
+    <button id="mainMenuBtn">🏠 Main Menu</button>
+    <button id="quizBtn">🎯 Play Quiz</button>
+    <button id="nextLessonBtn">➡ Next Lesson</button>
+</div>
+<script>
+
+// MAIN MENU BUTTON
+document.getElementById("mainMenuBtn").addEventListener("click", function(){
+    window.location.href = "index.html";
+});
+
+// PLAY QUIZ BUTTON
+document.getElementById("quizBtn").addEventListener("click", function(){
+    window.location.href = "biotechnology_quiz/genomics_proteomics.html";
+});
+
+// NEXT LESSON BUTTON
+document.getElementById("nextLessonBtn").addEventListener("click", function(){
+    window.location.href = "Biostatistics.html";
+});
+
+</script>
+</body>
+</html>

@@ -1,0 +1,609 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+
+    <!-- RESPONSIVE FOR ALL SCREEN TYPES -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- PAGE TITLE -->
+    <title>Nanobiotechnology</title>
+
+    <!-- OPTIONAL GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- MathJax for LaTeX Rendering -->
+    <script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: {
+            fontCache: 'global'
+        }
+    };
+    </script>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+
+    <!-- CUSTOM CSS -->
+    <style>
+
+        /* GENERAL PAGE STYLE */
+        body{
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background: #f4f7fb;
+            color: #222;
+            text-align: justify;
+        }
+
+        /* CONTENT CONTAINER */
+        .container{
+            max-width: 1100px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* H3 SECTION STYLE */
+        h3{
+            padding: 12px 18px;
+            border-radius: 8px;
+            color: white;
+            margin-top: 35px;
+            font-size: 1.3rem;
+        }
+
+        /* DIFFERENT COLORS FOR EACH H3 */
+        h3:nth-of-type(5n+1){
+            background: #0077b6;
+        }
+
+        h3:nth-of-type(5n+2){
+            background: #9b2226;
+        }
+
+        h3:nth-of-type(5n+3){
+            background: #2a9d8f;
+        }
+
+        h3:nth-of-type(5n+4){
+            background: #6a4c93;
+        }
+
+        h3:nth-of-type(5n+5){
+            background: #e76f51;
+        }
+
+        /* H4 STYLE */
+        h4{
+            color: #0b4f6c;
+            margin-top: 20px;
+        }
+
+        /* TABLE STYLE */
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table th,
+        table td{
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        table th{
+            background: #0b4f6c;
+            color: white;
+        }
+
+        /* BUTTON CONTAINER */
+        .bottom-buttons{
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* BUTTON STYLE */
+        .bottom-buttons button{
+            padding: 14px 22px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* BUTTON COLORS */
+        #mainMenuBtn{
+            background: #0077b6;
+        }
+
+        #quizBtn{
+            background: #2a9d8f;
+        }
+
+        #nextLessonBtn{
+            background: #9b2226;
+        }
+
+        /* HOVER EFFECT */
+        .bottom-buttons button:hover{
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        /* LIST STYLE */
+        ul li{
+            margin-bottom: 10px;
+        }
+
+        /* IMAGE RESPONSIVE */
+        img{
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media screen and (max-width: 768px){
+
+            body{
+                padding: 10px;
+            }
+
+            .container{
+                padding: 15px;
+            }
+
+            h3{
+                font-size: 1.1rem;
+            }
+
+            table{
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+
+            .bottom-buttons{
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .bottom-buttons button{
+                width: 100%;
+            }
+        }
+
+        @media screen and (max-width: 480px){
+
+            body{
+                font-size: 15px;
+            }
+
+            h3{
+                font-size: 1rem;
+                padding: 10px;
+            }
+
+            .bottom-buttons button{
+                font-size: 0.95rem;
+                padding: 12px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+<div class="container">
+<p>Nanobiotechnology represents a cutting-edge interdisciplinary field merging <strong>nanotechnology</strong> and <strong>biotechnology</strong>, focusing on the synthesis, characterization, and application of nanoparticles (NPs) sized between 1 and 100 nanometers ($nm$). These nanoparticles exhibit unique <strong>chemical, physical, optical, electrical, thermal, and biological properties</strong> that differ significantly from their bulk counterparts, opening up vast possibilities for research and industrial applications across medicine, agriculture, electronics, environmental science, and more.</p>
+<hr>
+<h3 id="1-introduction-to-nanobiotechnology">1. Introduction to Nanobiotechnology</h3>
+<ul>
+<li>The concept of nanotechnology was prophetically introduced by <strong>Richard P. Feynman</strong> in 1959, who emphasized manipulating matter at the atomic scale.</li>
+<li>The term <strong>&quot;nano&quot;</strong> derives from the Greek word <em>nanos</em>, meaning dwarf, and corresponds to $10^{-9}$ meters.</li>
+<li><strong>Norio Taniguchi</strong> first coined the term <em>nanotechnology</em> in 1974.</li>
+<li>Nanoscience explores phenomena at the nanoscale, while nanotechnology emphasizes the <strong>design and application</strong> of nanoscale structures.</li>
+<li>Nanoparticles have a <strong>high surface area to volume ratio</strong> and exhibit properties such as <strong>surface plasmon resonance (SPR)</strong> and <strong>surface-enhanced Raman spectroscopy (SERS)</strong>, which are exploited in various fields.</li>
+</ul>
+<hr>
+<h3 id="2-characteristics-of-nanoparticles">2. Characteristics of Nanoparticles</h3>
+<ul>
+<li><strong>High surface area to volume ratio:</strong> Leads to enhanced chemical reactivity; e.g., nanoscale gold becomes catalytically active, unlike bulk gold.</li>
+<li><strong>Size-dependent properties:</strong> Melting points, optical, electrical, and mechanical properties change drastically at the nanoscale.</li>
+<li><strong>Surface plasmon resonance (SPR):</strong> Collective oscillation of free electrons in metallic NPs when stimulated by light.</li>
+<li><strong>Interfacial layers:</strong> Organic/inorganic molecules coating NPs act as stabilizers or capping agents, influencing NP properties.</li>
+</ul>
+<hr>
+<h3 id="3-classification-of-nanoparticles">3. Classification of Nanoparticles</h3>
+<p>Nanoparticles are broadly classified into <strong>organic</strong>, <strong>inorganic</strong>, and <strong>carbon-based</strong> categories:</p>
+<table>
+<thead>
+<tr>
+<th>Classification</th>
+<th>Description</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Organic NPs</strong></td>
+<td>Biodegradable polymeric nanoparticles, often forming hollow nano-capsules useful in targeted drug delivery.</td>
+<td>Dendrimers, micelles, liposomes, ferritin</td>
+</tr>
+<tr>
+<td><strong>Inorganic NPs</strong></td>
+<td>Metal and metal oxide nanoparticles with diverse properties based on composition and environment sensitivity.</td>
+<td><strong>Metal-based:</strong> Au, Ag, Cu, Fe, Zn, Pb, Cd <br> <strong>Metal oxides:</strong> TiO$_2$, Fe$_2$O$_3$, ZnO, SiO$_2$, CeO$_2$</td>
+</tr>
+<tr>
+<td><strong>Carbon-based NPs</strong></td>
+<td>Nanoparticles composed purely of carbon, with different dimensionalities and structures.</td>
+<td>Graphene, fullerenes (C$_{60}$), carbon nanotubes (CNT), carbon nanofibers, carbon black</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="4-properties-of-nanoparticles">4. Properties of Nanoparticles</h3>
+<ul>
+<li><strong>Shape:</strong> Spherical, tubular, conical, flat, hollow core, irregular, etc.</li>
+<li><strong>Size:</strong> Ranges from 1 nm to 100 nm; size influences physical and chemical behavior.</li>
+<li><strong>Physical properties:</strong> Optical (light absorption, reflection), mechanical (tensile strength, elasticity), electrical (conductivity, magnetism).</li>
+<li><strong>Chemical properties:</strong> Stability under heat, moisture, light; catalytic activity; antibacterial, antifungal, and toxicity characteristics.</li>
+<li><strong>Surface chemistry:</strong> Critical for interaction with biological systems and environmental factors.</li>
+</ul>
+<hr>
+<h3 id="5-synthesis-of-nanoparticles">5. Synthesis of Nanoparticles</h3>
+<p>Two principal approaches exist:</p>
+<table>
+<thead>
+<tr>
+<th>Approach</th>
+<th>Description</th>
+<th>Remarks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Top-down</strong></td>
+<td>Size reduction of bulk materials via mechanical or lithographic means (e.g., grinding).</td>
+<td>Surface defects often reduce NP efficiency; less favored.</td>
+</tr>
+<tr>
+<td><strong>Bottom-up</strong></td>
+<td>Assembly of atoms or molecules to build nanoparticles through chemical or biological methods.</td>
+<td>Allows control over size, shape, and structure of NPs.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Bottom-up</strong> is preferred due to better control and less damage to NP surfaces.</li>
+<li>Conventional chemical and physical methods have drawbacks such as high energy consumption, use of toxic chemicals (e.g., sodium borohydride), and generation of hazardous byproducts.</li>
+</ul>
+<h4 id="green-synthesis-biological-synthesis-">Green Synthesis (Biological Synthesis)</h4>
+<ul>
+<li>Plants, bacteria, fungi, algae, yeast, and human cells act as <strong>biological factories</strong> for nanoparticle synthesis.</li>
+<li>Utilizes natural biomolecules (enzymes, proteins, phytochemicals) as <strong>reducing and capping agents</strong>, avoiding harmful chemicals.</li>
+<li>Advantages over conventional methods include eco-friendliness, cost-effectiveness, power efficiency, and scalability.</li>
+</ul>
+<hr>
+<h3 id="5-1-biological-synthesis-by-different-organisms">5.1 Biological Synthesis by Different Organisms</h3>
+<h4 id="5-1-1-bacteria">5.1.1 Bacteria</h4>
+<ul>
+<li>Examples: <em>Bacillus</em> spp. produce extracellular silver NPs (10–20 nm).</li>
+<li><em>Pseudomonas stutzeri</em> accumulates silver NPs intracellularly.</li>
+<li>Other bacteria: <em>Shewanella oneidensis</em> (AgNPs), <em>Marinobacter pelagius</em> (AuNPs), <em>Lactobacillus</em> spp. (TiNPs).</li>
+</ul>
+<h4 id="5-1-2-fungi">5.1.2 Fungi</h4>
+<ul>
+<li>Fungi such as <em>Aspergillus niger</em>, <em>Fusarium solani</em>, <em>Trichoderma viride</em> synthesize silver nanocrystals.</li>
+<li>Synthesis can be intracellular (within cells, smaller NPs) or extracellular (secreted enzymes reduce metal ions).</li>
+<li>Fungi offer ease of downstream processing and cost-effectiveness.</li>
+</ul>
+<h4 id="5-1-3-yeast">5.1.3 Yeast</h4>
+<ul>
+<li>Yeasts like <em>Candida glabrata</em>, <em>Schizosaccharomyces pombe</em>, and extremophilic strains synthesize Ag, Au, and Cd NPs.</li>
+<li>Yeast-mediated synthesis is intracellular and produces stable, well-functionalized NPs.</li>
+</ul>
+<h4 id="5-1-4-plant-mediated-synthesis">5.1.4 Plant-mediated Synthesis</h4>
+<ul>
+<li>Plants provide a sustainable, scalable, and rapid method for NP synthesis.</li>
+<li>Plant extracts contain <strong>secondary metabolites</strong> (flavonoids, terpenoids, saponins, amino acids, sugars) responsible for reducing metal ions.</li>
+<li>Green synthesis is a <strong>single-step, environmentally benign method</strong> that avoids the need for external reducing/stabilizing agents.</li>
+</ul>
+<hr>
+<h3 id="table-1-examples-of-plants-used-for-nanoparticle-synthesis">Table 1: Examples of Plants Used for Nanoparticle Synthesis</h3>
+<table>
+<thead>
+<tr>
+<th>Plant Name</th>
+<th>Plant Part Used</th>
+<th>Type of NP Synthesized</th>
+<th>Size (nm)</th>
+<th>Shape</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Azadirachta indica</em></td>
+<td>Leaf</td>
+<td>Ag, Au</td>
+<td>30</td>
+<td>Spherical</td>
+</tr>
+<tr>
+<td><em>Aloe vera</em></td>
+<td>Leaf</td>
+<td>Ag, Au</td>
+<td>15</td>
+<td>Spherical</td>
+</tr>
+<tr>
+<td><em>Emblica officinalis</em></td>
+<td>Leaves/Fruits</td>
+<td>Ag, Au</td>
+<td>10-40</td>
+<td>Spherical</td>
+</tr>
+<tr>
+<td><em>Syzygium cumini</em></td>
+<td>Seed</td>
+<td>Ag</td>
+<td>93</td>
+<td>Spherical</td>
+</tr>
+<tr>
+<td><em>Cycas</em> sp.</td>
+<td>Leaves</td>
+<td>Ag</td>
+<td>2-6</td>
+<td>Spherical</td>
+</tr>
+<tr>
+<td><em>Rhazya stricta</em></td>
+<td>Root</td>
+<td>Ag</td>
+<td>20</td>
+<td>Spherical</td>
+</tr>
+<tr>
+<td><em>Camellia sinensis</em></td>
+<td>Leaf</td>
+<td>Ag, NiO</td>
+<td>30-40</td>
+<td>Spherical</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Increasing plant extract concentration generally <strong>decreases NP size</strong>.</li>
+<li>pH adjustment modulates NP size and shape (e.g., hexagonal, rod-shaped, spherical).</li>
+</ul>
+<hr>
+<h3 id="5-1-4-1-mechanism-of-plant-mediated-synthesis-conceptual-overview-">5.1.4.1 Mechanism of Plant-Mediated Synthesis (Conceptual Overview)</h3>
+<ul>
+<li><strong>Secondary metabolites</strong> like flavonoids, terpenoids, polyphenols, saponins, amino acids, and sugars reduce metal salts to metal nanoparticles.</li>
+<li>Flavonoids chelate and reduce metal ions via tautomeric conversion releasing reactive hydrogens.</li>
+<li>Terpenoids stabilize NPs via hydrophobic interactions.</li>
+<li>Sugars and glycosides reduce metal ions through carbonyl groups.</li>
+<li>Exact mechanistic pathways remain under scientific investigation but redox-active phytochemicals are central.</li>
+</ul>
+<hr>
+<h3 id="5-2-microbial-vs-plant-mediated-synthesis">5.2 Microbial vs. Plant-Mediated Synthesis</h3>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Microbes</th>
+<th>Plants</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Synthesis speed</td>
+<td>Slower</td>
+<td>Faster (minutes to hours)</td>
+</tr>
+<tr>
+<td>Cultivation</td>
+<td>Requires sterile, controlled lab</td>
+<td>Easily accessible, no sterile needed</td>
+</tr>
+<tr>
+<td>Cost</td>
+<td>Higher due to maintenance</td>
+<td>Lower due to natural abundance</td>
+</tr>
+<tr>
+<td>Stability</td>
+<td>Variable</td>
+<td>Generally more stable NPs</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="6-limitations-of-green-synthesis">6. Limitations of Green Synthesis</h3>
+<ul>
+<li>Potential contamination by pathogenic bacteria during purification, restricting medical applications.</li>
+<li>Toxicity of metallic NPs (including biogenic) reported, e.g., nephrotoxicity, neurotoxicity.</li>
+<li>Silver NPs show similar toxicity whether chemically or biologically synthesized.</li>
+</ul>
+<hr>
+<h3 id="7-characterization-techniques-for-nanoparticles">7. Characterization Techniques for Nanoparticles</h3>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>Purpose</th>
+<th>Principle/Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>UV-Visible Spectroscopy</strong></td>
+<td>Optical property analysis; confirms NP synthesis</td>
+<td>Measures absorbance; Beer-Lambert’s Law relates absorbance to concentration $$A = \log\left(\frac{I_0}{I}\right) = \varepsilon cl$$</td>
+</tr>
+<tr>
+<td><strong>Scanning Electron Microscopy (SEM)</strong></td>
+<td>Surface morphology, size, shape</td>
+<td>Electron beam scans surface; resolution higher than optical microscopy</td>
+</tr>
+<tr>
+<td><strong>Transmission Electron Microscopy (TEM)</strong></td>
+<td>Internal structure, size, morphology</td>
+<td>Electron beam transmitted through sample; higher resolution than SEM</td>
+</tr>
+<tr>
+<td><strong>Atomic Force Microscopy (AFM)</strong></td>
+<td>Surface topology</td>
+<td>Measures forces between probe and surface</td>
+</tr>
+<tr>
+<td><strong>Fourier Transform Infrared (FTIR) Spectroscopy</strong></td>
+<td>Identifies functional groups on NP surface</td>
+<td>Measures IR absorption to detect chemical bonds</td>
+</tr>
+<tr>
+<td><strong>Zeta Potential Analysis</strong></td>
+<td>Surface charge and stability</td>
+<td>Measures electrophoretic mobility, indicates colloidal stability</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="8-applications-of-nanoparticles-in-nanobiotechnology">8. Applications of Nanoparticles in Nanobiotechnology</h3>
+<ul>
+<li><strong>Medicine:</strong> Drug delivery systems, gene therapy, tumor treatment using Au and Ag NPs.</li>
+<li><strong>Electronics &amp; Optics:</strong> Quantum dots (e.g., germanium), semiconductors, sensors.</li>
+<li><strong>Environmental Remediation:</strong> Nanoscale zero-valent iron (nZVI) for pollutant degradation.</li>
+<li><strong>Agriculture:</strong> Controlled agrochemical delivery, growth enhancement.</li>
+<li><strong>Consumer Products:</strong> Cosmetics, textiles with antibacterial silver nanoparticles.</li>
+<li><strong>Other Industries:</strong> Construction, food, home appliances, automotive, sports, renewable energy.</li>
+</ul>
+<hr>
+<h3 id="table-2-nanoparticles-used-in-various-industries">Table 2: Nanoparticles Used in Various Industries</h3>
+<table>
+<thead>
+<tr>
+<th>Industry</th>
+<th>Nanoparticles Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Medicine</td>
+<td>Carbon, silver, gold, titanium dioxide, silicon dioxide, etc.</td>
+</tr>
+<tr>
+<td>Agriculture</td>
+<td>Calcium, silver, iron, zinc oxide, boron, molybdenum</td>
+</tr>
+<tr>
+<td>Construction</td>
+<td>Clay, carbon, titanium dioxide, calcium carbonate, cerium oxide</td>
+</tr>
+<tr>
+<td>Food</td>
+<td>Diamond, silver, silicon dioxide, zinc oxide, titanium dioxide</td>
+</tr>
+<tr>
+<td>Home Appliances</td>
+<td>Zinc, platinum, gold, copper, manganese, silver, titanium dioxide</td>
+</tr>
+<tr>
+<td>Environment</td>
+<td>Gold, silver, titanium dioxide, manganese oxide</td>
+</tr>
+<tr>
+<td>Automotive</td>
+<td>Tungsten, diamond, zinc oxide, titanium dioxide, silver, palladium</td>
+</tr>
+<tr>
+<td>Textile</td>
+<td>Gold, silver, silicon dioxide, titanium dioxide, copper sulfide</td>
+</tr>
+<tr>
+<td>Cosmetics</td>
+<td>Silver, gold, titanium dioxide, zinc oxide, kojic acid</td>
+</tr>
+<tr>
+<td>Electronics</td>
+<td>Silver, silicon dioxide, aluminum, palladium</td>
+</tr>
+<tr>
+<td>Sports &amp; Fitness</td>
+<td>Gold, silver, carbon, titanium dioxide</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="8-1-nanobiotechnology-in-plant-sciences">8.1 Nanobiotechnology in Plant Sciences</h3>
+<ul>
+<li>Nanoparticles can improve <strong>seed germination</strong>, <strong>plant growth</strong>, and enhance resistance to <strong>biotic and abiotic stresses</strong>.</li>
+<li>Serve as carriers for agrochemicals and biomolecules, improving efficiency and reducing environmental impact.</li>
+<li>Emerging tools in <strong>genetic engineering</strong> and <strong>biosensing</strong> in plants.</li>
+</ul>
+<hr>
+<h3 id="9-summary-and-conclusion">9. Summary and Conclusion</h3>
+<ul>
+<li>Nanobiotechnology integrates knowledge from material science, biology, chemistry, and engineering for <strong>designing nanoscale materials</strong> with enhanced properties.</li>
+<li>Biological synthesis, especially <strong>plant-mediated green synthesis</strong>, offers a promising, cost-effective, and eco-friendly alternative to conventional chemical and physical methods.</li>
+<li>Plant extracts provide natural reducing and capping agents, enabling rapid and stable nanoparticle production.</li>
+<li>Although biological methods have limitations like polydispersity and possible contamination, their advantages in safety, sustainability, and scalability make them highly attractive.</li>
+<li>Continued interdisciplinary research is essential to <strong>understand mechanisms</strong>, improve synthesis methods, and expand applications in medicine, agriculture, environment, and industry.</li>
+</ul>
+<hr>
+<h3 id="key-terms-and-concepts">Key Terms and Concepts</h3>
+<ul>
+<li><strong>Nanoparticles (NPs):</strong> Particles sized 1–100 $nm$ with unique properties.</li>
+<li><strong>Surface Plasmon Resonance (SPR):</strong> Resonant oscillation of electrons in metal NPs.</li>
+<li><strong>Bottom-up approach:</strong> Synthesis by assembling atoms/molecules.</li>
+<li><strong>Top-down approach:</strong> Synthesis by breaking down bulk materials.</li>
+<li><strong>Green synthesis:</strong> Eco-friendly NP production using biological entities.</li>
+<li><strong>Capping agents:</strong> Molecules that stabilize and control NP growth.</li>
+<li><strong>Flavonoids, terpenoids, polyphenols:</strong> Plant metabolites crucial for NP synthesis.</li>
+<li><strong>UV-Vis spectroscopy, SEM, TEM:</strong> Characterization techniques for NPs.</li>
+</ul>
+
+</div>
+<div class="bottom-buttons">
+    <button id="mainMenuBtn">🏠 Main Menu</button>
+    <button id="quizBtn">🎯 Play Quiz</button>
+    <button id="nextLessonBtn">➡ Next Lesson</button>
+</div>
+<script>
+
+// MAIN MENU BUTTON
+document.getElementById("mainMenuBtn").addEventListener("click", function(){
+    window.location.href = "index.html";
+});
+
+// PLAY QUIZ BUTTON
+document.getElementById("quizBtn").addEventListener("click", function(){
+    window.location.href = "biotechnology_quiz/nanobiotechnology.html";
+});
+
+// NEXT LESSON BUTTON
+document.getElementById("nextLessonBtn").addEventListener("click", function(){
+    window.location.href = "Pharmaceutical_biotechnology.html";
+});
+
+</script>
+</body>
+</html>

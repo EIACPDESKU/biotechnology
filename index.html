@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Responsive Sections Page</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#0f172a,#111827,#1e293b);
+    color:white;
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+/* ===== HERO SECTION ===== */
+
+.hero{
+    width:100%;
+    padding:70px 20px 50px;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:clamp(2.2rem,5vw,4rem);
+    margin-bottom:15px;
+    font-weight:700;
+    background:linear-gradient(to right,#38bdf8,#a78bfa,#f472b6);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.hero h2{
+    font-size:clamp(1.1rem,2vw,1.8rem);
+    color:#cbd5e1;
+    margin-bottom:25px;
+    font-weight:500;
+}
+
+.hero p{
+    max-width:900px;
+    margin:0 auto 18px;
+    line-height:1.8;
+    color:#d1d5db;
+    font-size:1rem;
+}
+
+/* ===== SECTION GRID ===== */
+
+.container{
+    width:100%;
+    max-width:1500px;
+    margin:auto;
+    padding:20px;
+}
+
+.section-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+/* ===== CARD ===== */
+
+.card{
+    position:relative;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,0.12);
+    border-radius:24px;
+    overflow:hidden;
+    transition:0.4s ease;
+    box-shadow:0 10px 30px rgba(0,0,0,0.35);
+}
+
+.card:hover{
+    transform:translateY(-8px) scale(1.02);
+    box-shadow:0 15px 35px rgba(0,0,0,0.45);
+}
+
+/* ===== IMAGE ===== */
+
+.card-image{
+    width:100%;
+    height:220px;
+    overflow:hidden;
+    position:relative;
+}
+
+.card-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:0.5s ease;
+}
+
+.card:hover .card-image img{
+    transform:scale(1.08);
+}
+
+/* ===== CONTENT ===== */
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    margin-bottom:10px;
+    font-size:1.2rem;
+}
+
+.card-content p{
+    color:#d1d5db;
+    font-size:0.95rem;
+    margin-bottom:18px;
+    line-height:1.6;
+}
+
+/* ===== BUTTON ===== */
+
+.card-btn{
+    display:inline-block;
+    text-decoration:none;
+    background:linear-gradient(135deg,#06b6d4,#3b82f6);
+    color:white;
+    padding:12px 18px;
+    border-radius:12px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.card-btn:hover{
+    transform:scale(1.05);
+    background:linear-gradient(135deg,#3b82f6,#8b5cf6);
+}
+
+/* ===== PIN BUTTON ===== */
+
+.pin-btn{
+    position:absolute;
+    top:15px;
+    right:15px;
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:50%;
+    cursor:pointer;
+    font-size:1.2rem;
+    background:rgba(255,255,255,0.15);
+    color:white;
+    backdrop-filter:blur(10px);
+    transition:0.3s;
+    z-index:10;
+}
+
+.pin-btn:hover{
+    background:#facc15;
+    color:black;
+}
+
+.card.pinned{
+    border:2px solid #facc15;
+    box-shadow:0 0 25px rgba(250,204,21,0.4);
+}
+
+/* ===== FOOTER ===== */
+
+footer{
+    margin-top:70px;
+    padding:30px 20px;
+    text-align:center;
+    background:rgba(255,255,255,0.05);
+    border-top:1px solid rgba(255,255,255,0.1);
+}
+
+footer p{
+    color:#cbd5e1;
+    font-size:0.95rem;
+}
+
+/* ===== MOBILE ===== */
+
+@media(max-width:600px){
+
+    .hero{
+        padding-top:50px;
+    }
+
+    .card-image{
+        height:200px;
+    }
+
+    .card-content{
+        padding:16px;
+    }
+
+    .card-btn{
+        width:100%;
+        text-align:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+    <h1>Biotechnology</h1>
+
+    <h2>A quick learning app</h2>
+
+    <p>
+
+    </p>
+
+    <p>
+
+    </p>
+</section>
+
+<!-- MAIN CONTAINER -->
+
+<div class="container">
+
+    <div class="section-grid">
+
+        <!-- ===== SECTION 1 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Lesson 1</h3>
+                <p>Cell Biology</p>
+
+                <a href="Cell.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 2 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Quiz 1</h3>
+                <p>Cell Biology Quiz</p>
+
+                <a href="biotechnology_quiz/cell_biology.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 3 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Lesson 2</h3>
+                <p>Biochemistry</p>
+
+                <a href="Biochemistry.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 4 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Quiz 2</h3>
+                <p>Biochemistry Quiz</p>
+
+                <a href="biotechnology_quiz/biochemistry.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 5 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Lesson 3</h3>
+                <p>Microbiology</p>
+
+                <a href="Microbiology.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 6 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Quiz 3</h3>
+                <p>Microbiology Quiz</p>
+
+                <a href="biotechnology_quiz/microbiology.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 7 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Lesson 4</h3>
+                <p>Immunology</p>
+
+                <a href="Immunology.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 8 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Quiz 4</h3>
+                <p>Immunology Quiz</p>
+
+                <a href="biotechnology_quiz/immunology.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 9 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Lesson 5</h3>
+                <p>Molecular Biology</p>
+
+                <a href="Molecular_biology.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 10 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Quiz 5</h3>
+                <p>Molecular Biology Quiz</p>
+
+                <a href="biotechnology_quiz/molecular_biology.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 11 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Lesson 6</h3>
+                <p>Plant Physiology</p>
+
+                <a href="Plant_physiology.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 12 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Quiz 6</h3>
+                <p>Plant Physiology Quiz</p>
+
+                <a href="biotechnology_quiz/plant_physiology.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 13 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Lesson 7</h3>
+                <p>Genetics</p>
+
+                <a href="Genetics.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 14 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Quiz 7</h3>
+                <p>Genetics Quiz</p>
+
+                <a href="biotechnology_quiz/genetics.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 15 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Lesson 8</h3>
+                <p>Recombinant DNA Technology</p>
+
+                <a href="Recombinant_DNA.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 16 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Quiz 8</h3>
+                <p>Recombinant DNA Technology Quiz</p>
+
+                <a href="biotechnology_quiz/recombinant_dna.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 17 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Lesson 9</h3>
+                <p>Plant Biotechnology</p>
+
+                <a href="Plant_biotechnology.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 18 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Quiz 9</h3>
+                <p>Plant Biotechnology Quiz</p>
+
+                <a href="biotechnology_quiz/plant_biotechnology.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 19 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Lesson 10</h3>
+                <p>Animal Biotechnology</p>
+
+                <a href="Animal_biotechnology.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 20 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Quiz 10</h3>
+                <p>Animal Biotechnology Quiz</p>
+
+                <a href="biotechnology_quiz/animal_biotechnology.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 21 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Lesson 11</h3>
+                <p>Environmental Biotechnology</p>
+
+                <a href="Environmental_biotechnology.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 22 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Quiz 11</h3>
+                <p>Environmental Biotechnology Quiz</p>
+
+                <a href="biotechnology_quiz/environmental_biotechnology.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 23 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Lesson 12</h3>
+                <p>Genomics and Proteomics</p>
+
+                <a href="Genomics_proteomics.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 24 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Quiz 12</h3>
+                <p>Genomics and Proteomics Quiz</p>
+
+                <a href="biotechnology_quiz/genomics_proteomics.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 25 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Lesson 13</h3>
+                <p>Biostatistics</p>
+
+                <a href="Biostatistics.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 26 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Quiz 13</h3>
+                <p>Biostatistics Quiz</p>
+
+                <a href="biotechnology_quiz/biostatistics.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 27 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Lesson 14</h3>
+                <p>Bioinformatics</p>
+
+                <a href="Bioinformatics.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 28 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Quiz 14</h3>
+                <p>Bioinformatics Quiz</p>
+
+                <a href="biotechnology_quiz/bioinformatics.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 29 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Lesson 15</h3>
+                <p>Biophysics</p>
+
+                <a href="Biophysics.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 30 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Quiz 15</h3>
+                <p>Biophysics Quiz</p>
+
+                <a href="biotechnology_quiz/biophysics.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 31 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Lesson 16</h3>
+                <p>Fermentation Technology</p>
+
+                <a href="Fermentation_Technology.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 32 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Quiz 16</h3>
+                <p>Fermentation Technology Quiz</p>
+
+                <a href="biotechnology_quiz/fermentation_technology.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 33 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Lesson 17</h3>
+                <p>Nanobiotechnology</p>
+
+                <a href="Nanobiotechnology.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 34 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Quiz 17</h3>
+                <p>Nanobiotechnology Quiz</p>
+
+                <a href="biotechnology_quiz/nanobiotechnology.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 35 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Lesson 18</h3>
+                <p>Pharmaceutical Biotechnology</p>
+
+                <a href="Pharmaceutical_biotechnology.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 36 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Quiz 18</h3>
+                <p>Pharmaceutical Biotechnology Quiz</p>
+
+                <a href="biotechnology_quiz/pharmaceutical_biotechnology.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 37 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Lesson 19</h3>
+                <p>Stem Cell Technology</p>
+
+                <a href="Stem_cell.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 38 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Quiz 19</h3>
+                <p>Stem Cell Technology Quiz</p>
+
+                <a href="biotechnology_quiz/stem_cell.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 39 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Lesson 20</h3>
+                <p>Bioethics</p>
+
+                <a href="Bioethics.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 40 ===== -->
+
+        <div class="card">
+            <button class="pin-btn">📌</button>
+
+            <div class="card-image">
+                <img src="https://res.cloudinary.com/dpl9qyoui/image/upload/v1773335250/image12_erhzrw.jpg" alt="">
+            </div>
+
+            <div class="card-content">
+                <h3>Quiz 20</h3>
+                <p>Bioethics Quiz</p>
+
+                <a href="biotechnology_quiz/bioethics.html" class="card-btn">
+                    Open Page
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+    <p>
+        © 2026 DESKU EIACP | MoEF&CC
+    </p>
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+const pinButtons = document.querySelectorAll(".pin-btn");
+
+pinButtons.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        const card = button.closest(".card");
+
+        card.classList.toggle("pinned");
+
+        if(card.classList.contains("pinned")){
+            button.innerHTML = "⭐";
+        } else {
+            button.innerHTML = "📌";
+        }
+    });
+
+});
+
+</script>
+
+</body>
+</html>

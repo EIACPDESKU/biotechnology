@@ -1,0 +1,611 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+
+    <!-- RESPONSIVE FOR ALL SCREEN TYPES -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- PAGE TITLE -->
+    <title>Genetics</title>
+
+    <!-- OPTIONAL GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- MathJax for LaTeX Rendering -->
+    <script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: {
+            fontCache: 'global'
+        }
+    };
+    </script>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+
+    <!-- CUSTOM CSS -->
+    <style>
+
+        /* GENERAL PAGE STYLE */
+        body{
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background: #f4f7fb;
+            color: #222;
+            text-align: justify;
+        }
+
+        /* CONTENT CONTAINER */
+        .container{
+            max-width: 1100px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* H3 SECTION STYLE */
+        h3{
+            padding: 12px 18px;
+            border-radius: 8px;
+            color: white;
+            margin-top: 35px;
+            font-size: 1.3rem;
+        }
+
+        /* DIFFERENT COLORS FOR EACH H3 */
+        h3:nth-of-type(5n+1){
+            background: #0077b6;
+        }
+
+        h3:nth-of-type(5n+2){
+            background: #9b2226;
+        }
+
+        h3:nth-of-type(5n+3){
+            background: #2a9d8f;
+        }
+
+        h3:nth-of-type(5n+4){
+            background: #6a4c93;
+        }
+
+        h3:nth-of-type(5n+5){
+            background: #e76f51;
+        }
+
+        /* H4 STYLE */
+        h4{
+            color: #0b4f6c;
+            margin-top: 20px;
+        }
+
+        /* TABLE STYLE */
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table th,
+        table td{
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        table th{
+            background: #0b4f6c;
+            color: white;
+        }
+
+        /* BUTTON CONTAINER */
+        .bottom-buttons{
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* BUTTON STYLE */
+        .bottom-buttons button{
+            padding: 14px 22px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* BUTTON COLORS */
+        #mainMenuBtn{
+            background: #0077b6;
+        }
+
+        #quizBtn{
+            background: #2a9d8f;
+        }
+
+        #nextLessonBtn{
+            background: #9b2226;
+        }
+
+        /* HOVER EFFECT */
+        .bottom-buttons button:hover{
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        /* LIST STYLE */
+        ul li{
+            margin-bottom: 10px;
+        }
+
+        /* IMAGE RESPONSIVE */
+        img{
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media screen and (max-width: 768px){
+
+            body{
+                padding: 10px;
+            }
+
+            .container{
+                padding: 15px;
+            }
+
+            h3{
+                font-size: 1.1rem;
+            }
+
+            table{
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+
+            .bottom-buttons{
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .bottom-buttons button{
+                width: 100%;
+            }
+        }
+
+        @media screen and (max-width: 480px){
+
+            body{
+                font-size: 15px;
+            }
+
+            h3{
+                font-size: 1rem;
+                padding: 10px;
+            }
+
+            .bottom-buttons button{
+                font-size: 0.95rem;
+                padding: 12px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+<div class="container">
+<p>This chapter provides a comprehensive overview of <strong>genetics</strong>, the branch of biology that studies the mechanisms of heredity and variation in organisms. It covers fundamental concepts, classical theories, Mendelian genetics, gene interactions, chromosomal basis of inheritance, and sex determination, among others. The chapter is grounded in classical and modern genetic principles, highlighting the complexity and regulation of gene transmission.</p>
+<hr>
+<h3 id="introduction-to-genetics">Introduction to Genetics</h3>
+<ul>
+<li>The term <strong>genetics</strong> was coined by William Bateson in 1905, derived from the Greek word <em>genesis</em> meaning &quot;origin.&quot;</li>
+<li>Genetics focuses on the transmission of characters (traits) from one generation to the next, involving two contrasting processes:<ul>
+<li><strong>Heredity:</strong> transmission of characters ensuring similarities.</li>
+<li><strong>Variation:</strong> causes differences among individuals.</li>
+</ul>
+</li>
+</ul>
+<h3 id="historical-theories-of-inheritance">Historical Theories of Inheritance</h3>
+<p>Before Mendelian genetics, several theories on heredity were proposed:</p>
+<table>
+<thead>
+<tr>
+<th>Theory</th>
+<th>Proponent</th>
+<th>Key Idea</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Preformation</strong></td>
+<td>Swammerdam &amp; Bunnet</td>
+<td>Miniature human (homunculus) exists in sperm/egg; development is growth of this entity.</td>
+<td>Disproved</td>
+</tr>
+<tr>
+<td><strong>Epigenesis</strong></td>
+<td>Wolff</td>
+<td>Egg and sperm are undifferentiated; organs develop post-fertilization.</td>
+<td>Accepted</td>
+</tr>
+<tr>
+<td><strong>Acquired Characters</strong></td>
+<td>Lamarck</td>
+<td>Traits acquired during life are inherited.</td>
+<td>Disproved</td>
+</tr>
+<tr>
+<td><strong>Pangenesis</strong></td>
+<td>Darwin</td>
+<td>Gemmules from body parts migrate to gametes, influencing offspring.</td>
+<td>Disproved</td>
+</tr>
+<tr>
+<td><strong>Germplasm</strong></td>
+<td>Weismann</td>
+<td>Only germplasm (reproductive cells) transmits hereditary material, not somatic cells.</td>
+<td>Accepted</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="mendelian-genetics">Mendelian Genetics</h3>
+<ul>
+<li><strong>Gregor Johann Mendel (1822-1884)</strong> established the scientific foundation of genetics through pea plant experiments published in 1865.</li>
+<li>His work was rediscovered in 1900 by Hugo de Vries, Carl Correns, and Eric von Tschermark.</li>
+<li>Mendel’s choice of <strong>Pisum sativum</strong> (pea plant) was ideal due to distinct traits, controlled mating, and short life cycle.</li>
+</ul>
+<h4 id="mendel-s-seven-contrasting-traits-in-pea-plants">Mendel’s Seven Contrasting Traits in Pea Plants</h4>
+<table>
+<thead>
+<tr>
+<th>Character</th>
+<th>Dominant Trait (Symbol)</th>
+<th>Recessive Trait (Symbol)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plant height</td>
+<td>Tall (T)</td>
+<td>Dwarf (t)</td>
+</tr>
+<tr>
+<td>Pod color</td>
+<td>Green (G)</td>
+<td>Yellow (g)</td>
+</tr>
+<tr>
+<td>Flower/Pod position</td>
+<td>Axial (A)</td>
+<td>Terminal (a)</td>
+</tr>
+<tr>
+<td>Flower color</td>
+<td>Violet (V)</td>
+<td>White (v)</td>
+</tr>
+<tr>
+<td>Seed color</td>
+<td>Yellow (Y)</td>
+<td>Green (y)</td>
+</tr>
+<tr>
+<td>Seed shape</td>
+<td>Round (R)</td>
+<td>Wrinkled (r)</td>
+</tr>
+<tr>
+<td>Pod shape</td>
+<td>Inflated (I)</td>
+<td>Constricted (i)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>F1 generation:</strong> offspring from parental cross.</li>
+<li><strong>F2 generation:</strong> offspring from F1 self-cross.</li>
+<li><strong>Gene:</strong> factor that controls a character.</li>
+<li><strong>Alleles:</strong> alternative forms of a gene.</li>
+<li><strong>Genotype:</strong> allelic constitution of an organism.</li>
+<li><strong>Phenotype:</strong> observable trait.</li>
+</ul>
+<hr>
+<h3 id="mendel-s-laws-of-inheritance">Mendel’s Laws of Inheritance</h3>
+<ol>
+<li><p><strong>Law of Segregation:</strong></p>
+<ul>
+<li>Alleles segregate during gamete formation, so each gamete contains only one allele.</li>
+<li>Explains 3:1 phenotypic ratio in monohybrid crosses.</li>
+</ul>
+</li>
+<li><p><strong>Law of Independent Assortment:</strong></p>
+<ul>
+<li>Alleles of different genes assort independently.</li>
+<li>Phenotypic ratio in dihybrid cross is 9:3:3:1.</li>
+<li>For multiple traits, ratio generalizes to $(3:1)^n$ where $n$ is the number of traits.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h3 id="genetic-crosses">Genetic Crosses</h3>
+<ul>
+<li><strong>Back Cross:</strong> crossing F1 with either parent.</li>
+<li><strong>Test Cross:</strong> crossing F1 with recessive homozygote to determine genotype.</li>
+<li>Mendel used pure homozygous parents to ensure clear results.</li>
+</ul>
+<hr>
+<h3 id="extensions-to-mendelian-genetics">Extensions to Mendelian Genetics</h3>
+<h4 id="incomplete-dominance-and-codominance">Incomplete Dominance and Codominance</h4>
+<ul>
+<li><strong>Incomplete dominance:</strong> heterozygote has intermediate phenotype (e.g., pink flowers in snapdragon).</li>
+<li><strong>Codominance:</strong> both alleles express independently (e.g., human ABO blood group antigens).</li>
+<li>Phenotypic ratio in F2 for both conditions is 1:2:1.</li>
+</ul>
+<h4 id="multiple-alleles">Multiple Alleles</h4>
+<ul>
+<li>Genes can have more than two alleles.</li>
+<li>Examples:<ul>
+<li>Human blood groups: $I^A$, $I^B$, $I^O$.</li>
+<li>Rabbit coat color alleles with dominance hierarchy: $c^+ &gt; c^{ch} &gt; c^h &gt; c$.</li>
+</ul>
+</li>
+<li>Alleles classified as:<ul>
+<li><strong>Null (amorphic):</strong> no function.</li>
+<li><strong>Hypomorphic:</strong> partial function.</li>
+</ul>
+</li>
+<li><strong>Mutation types:</strong><ul>
+<li><strong>Visible:</strong> alters morphology.</li>
+<li><strong>Sterile:</strong> affects reproduction.</li>
+<li><strong>Lethal:</strong> causes death in homozygous form (dominant or recessive).</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="gene-expression-variability">Gene Expression Variability</h3>
+<ul>
+<li><strong>Penetrance:</strong> probability a genotype expresses the phenotype.</li>
+<li><strong>Expressivity:</strong> degree to which phenotype is expressed.</li>
+<li>Penetrance depends on genotype; expressivity depends on environment.</li>
+</ul>
+<hr>
+<h3 id="gene-interactions-epistasis">Gene Interactions: Epistasis</h3>
+<ul>
+<li><strong>Epistatic gene:</strong> suppresses expression of another gene (hypostatic).</li>
+<li>Types of epistasis with phenotypic ratios in dihybrid crosses:</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Description</th>
+<th>Phenotypic Ratio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dominant Epistasis</td>
+<td>Dominant allele of one gene masks another gene.</td>
+<td>12:3:1</td>
+</tr>
+<tr>
+<td>Recessive Epistasis</td>
+<td>Recessive homozygous allele masks another gene.</td>
+<td>9:3:4</td>
+</tr>
+<tr>
+<td>Duplicate Recessive (Complementary) Genes</td>
+<td>Both loci recessive alleles produce same phenotype; dominant alleles complement.</td>
+<td>9:7</td>
+</tr>
+<tr>
+<td>Duplicate Genes (Cumulative Effect)</td>
+<td>Dominant allele at either locus produces phenotype.</td>
+<td>9:6:1</td>
+</tr>
+<tr>
+<td>Duplicate Dominant Genes</td>
+<td>Dominant allele of either gene produces same phenotype.</td>
+<td>15:1</td>
+</tr>
+<tr>
+<td>Dominant and Recessive Interaction</td>
+<td>Dominant allele of one gene and recessive homozygous of another produce same phenotype.</td>
+<td>13:3</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="linkage-and-crossing-over">Linkage and Crossing Over</h3>
+<ul>
+<li><strong>Linkage:</strong> tendency of genes on the same chromosome to be inherited together.</li>
+<li>Linkage violates independent assortment.</li>
+<li><strong>Complete linkage:</strong> genes very close, no recombination.</li>
+<li><strong>Incomplete linkage:</strong> crossing over occurs, genes far apart.</li>
+<li><strong>Linkage group:</strong> all genes on one chromosome.</li>
+<li>Humans have 22 autosomal linkage groups + sex chromosome linkage groups (23 in females, 24 in males).</li>
+<li><strong>Crossing over:</strong> exchange of chromosome segments between homologous non-sister chromatids; increases genetic variation.<ul>
+<li>Occurs during meiosis (germinal cells).</li>
+<li>Rarely occurs in mitosis (somatic cells).</li>
+<li>Male <em>Drosophila</em> and female <em>Bombyx mori</em> show no crossing over.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="dna-as-genetic-material">DNA as Genetic Material</h3>
+<ul>
+<li>Initially, proteins were thought to carry genetic information.</li>
+<li><strong>Griffith’s experiment (1928):</strong> transformation in pneumococcus suggested a transforming principle.</li>
+<li><strong>Avery, MacLeod, McCarty (1944):</strong> DNA identified as transforming material.</li>
+<li><strong>Hershey-Chase experiment (1952):</strong> only DNA enters bacterial cells in phage infection, confirming DNA as genetic material.</li>
+<li><strong>Gene:</strong> coined by Wilhelm Johannsen (1911), represents hereditary unit.</li>
+<li>Genes occupy specific loci on chromosomes.</li>
+<li>Gene mutations classified as hypomorphs or amorphs based on phenotype.</li>
+</ul>
+<hr>
+<h3 id="sex-chromosomes-and-sex-determination">Sex Chromosomes and Sex Determination</h3>
+<ul>
+<li><strong>Sex-linked inheritance:</strong> genes on sex chromosomes behave differently than autosomal genes.</li>
+<li><strong>X-linked genes:</strong> recessive alleles express phenotypes in males due to hemizygosity.</li>
+<li><strong>Y-linked genes:</strong> passed strictly from father to son.</li>
+<li>Examples of X-linked disorders: red-green color blindness, hemophilia.</li>
+<li>Birds and butterflies have ZW (female heterogametic) system; males ZZ.</li>
+</ul>
+<h4 id="sex-limited-and-sex-influenced-genes">Sex-Limited and Sex-Influenced Genes</h4>
+<ul>
+<li><strong>Sex-limited genes:</strong> autosomal; phenotype expressed only in one sex (e.g., beard growth in males).</li>
+<li><strong>Sex-influenced genes:</strong> autosomal; phenotype expression influenced by sex (e.g., male-pattern baldness).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Genotype</th>
+<th>Male Phenotype</th>
+<th>Female Phenotype</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BB</td>
+<td>Bald</td>
+<td>Bald</td>
+</tr>
+<tr>
+<td>Bb</td>
+<td>Bald</td>
+<td>Normal</td>
+</tr>
+<tr>
+<td>bb</td>
+<td>Normal</td>
+<td>Normal</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="chromosome-mapping">Chromosome Mapping</h3>
+<ul>
+<li><strong>Linkage mapping:</strong> graphical representation of gene positions on chromosomes.</li>
+<li><strong>Map unit:</strong> distance between genes; 1% recombination = 1 map unit or centimorgan (cM).</li>
+<li>Sturtevant and Bridges constructed first linkage maps in <em>Drosophila</em>.</li>
+<li><strong>Cytological mapping:</strong> using polytene chromosomes to locate genes precisely.</li>
+</ul>
+<hr>
+<h3 id="sex-determination-mechanisms">Sex Determination Mechanisms</h3>
+<ul>
+<li><strong>Chromosomal basis:</strong><ul>
+<li>XX-XY system (humans, <em>Drosophila</em>): females XX (homogametic), males XY (heterogametic).</li>
+<li>XX-XO system (some insects): males lack second sex chromosome.</li>
+<li>ZW-ZZ system (birds): females ZW (heterogametic), males ZZ (homogametic).</li>
+</ul>
+</li>
+<li><strong>Gene ratio hypothesis (Bridges):</strong> sex depends on ratio of X chromosomes to autosomes.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Genotype</th>
+<th>X:Autosom Ratio</th>
+<th>Phenotype</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>XXXAA</td>
+<td>1.5</td>
+<td>Super female</td>
+</tr>
+<tr>
+<td>XXAA</td>
+<td>1</td>
+<td>Normal female</td>
+</tr>
+<tr>
+<td>XXAAA</td>
+<td>0.67</td>
+<td>Intersex</td>
+</tr>
+<tr>
+<td>XAA</td>
+<td>0.5</td>
+<td>Normal male</td>
+</tr>
+<tr>
+<td>XAAA</td>
+<td>0.33</td>
+<td>Super male</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Gynandromorphs:</strong> individuals showing both male and female tissues due to X chromosome loss during development.</li>
+<li>In humans, the Y chromosome determines maleness and fertility; abnormalities cause syndromes like Turner’s (XO) and Klinefelter’s (XXY).</li>
+</ul>
+<hr>
+<h3 id="dosage-compensation">Dosage Compensation</h3>
+<ul>
+<li>Process to equalize gene expression from sex chromosomes between sexes.</li>
+<li><strong>Mammals:</strong> random inactivation of one X chromosome in females (Barr body).</li>
+<li><strong>Drosophila:</strong> hyperactivation of male X chromosome.</li>
+<li><strong>Lyon’s hypothesis:</strong> number of Barr bodies = number of X chromosomes - 1.</li>
+</ul>
+<hr>
+<h3 id="key-insights">Key Insights</h3>
+<ul>
+<li><strong>Genetics is a complex, highly regulated process</strong> involving multiple layers of gene interaction beyond simple Mendelian inheritance.</li>
+<li><strong>Mendelian laws remain foundational but are expanded by phenomena</strong> like linkage, epistasis, and dosage compensation.</li>
+<li><strong>Sex chromosome genes exhibit unique inheritance patterns</strong> distinct from autosomal genes.</li>
+<li><strong>DNA is confirmed as the genetic material</strong>, overturning earlier protein-centric views.</li>
+<li><strong>Genetic mapping and chromosomal studies</strong> link physical chromosome structure to gene behavior.</li>
+</ul>
+<hr>
+<h3 id="keywords">Keywords</h3>
+<ul>
+<li>Genetics, Heredity, Variation, Mendelian Genetics, Allele, Gene, Chromosome, Linkage, Crossing Over, Epistasis, Mutation, Penetrance, Expressivity, Sex-linked Inheritance, Sex Determination, Dosage Compensation, Genetic Mapping, Polytene Chromosomes.</li>
+</ul>
+
+</div>
+<div class="bottom-buttons">
+    <button id="mainMenuBtn">🏠 Main Menu</button>
+    <button id="quizBtn">🎯 Play Quiz</button>
+    <button id="nextLessonBtn">➡ Next Lesson</button>
+</div>
+<script>
+
+// MAIN MENU BUTTON
+document.getElementById("mainMenuBtn").addEventListener("click", function(){
+    window.location.href = "index.html";
+});
+
+// PLAY QUIZ BUTTON
+document.getElementById("quizBtn").addEventListener("click", function(){
+    window.location.href = "biotechnology_quiz/genetics.html";
+});
+
+// NEXT LESSON BUTTON
+document.getElementById("nextLessonBtn").addEventListener("click", function(){
+    window.location.href = "Recombinant_DNA.html";
+});
+
+</script>
+</body>
+</html>

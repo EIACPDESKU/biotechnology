@@ -1,0 +1,511 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+
+    <!-- RESPONSIVE FOR ALL SCREEN TYPES -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- PAGE TITLE -->
+    <title>Bioethics</title>
+
+    <!-- OPTIONAL GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- MathJax for LaTeX Rendering -->
+    <script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: {
+            fontCache: 'global'
+        }
+    };
+    </script>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+
+    <!-- CUSTOM CSS -->
+    <style>
+
+        /* GENERAL PAGE STYLE */
+        body{
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background: #f4f7fb;
+            color: #222;
+            text-align: justify;
+        }
+
+        /* CONTENT CONTAINER */
+        .container{
+            max-width: 1100px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* H3 SECTION STYLE */
+        h3{
+            padding: 12px 18px;
+            border-radius: 8px;
+            color: white;
+            margin-top: 35px;
+            font-size: 1.3rem;
+        }
+
+        /* DIFFERENT COLORS FOR EACH H3 */
+        h3:nth-of-type(5n+1){
+            background: #0077b6;
+        }
+
+        h3:nth-of-type(5n+2){
+            background: #9b2226;
+        }
+
+        h3:nth-of-type(5n+3){
+            background: #2a9d8f;
+        }
+
+        h3:nth-of-type(5n+4){
+            background: #6a4c93;
+        }
+
+        h3:nth-of-type(5n+5){
+            background: #e76f51;
+        }
+
+        /* H4 STYLE */
+        h4{
+            color: #0b4f6c;
+            margin-top: 20px;
+        }
+
+        /* TABLE STYLE */
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table th,
+        table td{
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        table th{
+            background: #0b4f6c;
+            color: white;
+        }
+
+        /* BUTTON CONTAINER */
+        .bottom-buttons{
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* BUTTON STYLE */
+        .bottom-buttons button{
+            padding: 14px 22px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* BUTTON COLORS */
+        #mainMenuBtn{
+            background: #0077b6;
+        }
+
+        #quizBtn{
+            background: #2a9d8f;
+        }
+
+        #nextLessonBtn{
+            background: #9b2226;
+        }
+
+        /* HOVER EFFECT */
+        .bottom-buttons button:hover{
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        /* LIST STYLE */
+        ul li{
+            margin-bottom: 10px;
+        }
+
+        /* IMAGE RESPONSIVE */
+        img{
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media screen and (max-width: 768px){
+
+            body{
+                padding: 10px;
+            }
+
+            .container{
+                padding: 15px;
+            }
+
+            h3{
+                font-size: 1.1rem;
+            }
+
+            table{
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+
+            .bottom-buttons{
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .bottom-buttons button{
+                width: 100%;
+            }
+        }
+
+        @media screen and (max-width: 480px){
+
+            body{
+                font-size: 15px;
+            }
+
+            h3{
+                font-size: 1rem;
+                padding: 10px;
+            }
+
+            .bottom-buttons button{
+                font-size: 0.95rem;
+                padding: 12px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+<div class="container">
+<p>This chapter provides a comprehensive overview of <strong>Intellectual Property Rights (IPR)</strong> in India, their historical development, key types, and legal frameworks, along with detailed discussions on <strong>biosafety</strong> and <strong>bioethics</strong> in the context of biotechnology. It emphasizes the importance of protecting innovations while ensuring ethical and safe application of biotechnology for societal benefit.</p>
+<hr>
+<h3 id="1-intellectual-property-rights-ipr-">1. Intellectual Property Rights (IPR)</h3>
+<p><strong>Definition and Importance:</strong></p>
+<ul>
+<li>Intellectual Property (IP) refers to legal rights that arise from intellectual activity in industrial, scientific, literary, and artistic fields.</li>
+<li>IPR protects creators&#39; rights over their inventions, creations, and ideas, granting exclusive rights for a limited time.</li>
+<li>IP is a crucial asset that promotes innovation, economic growth, and fair competition.</li>
+</ul>
+<p><strong>Core Components of Intellectual Property:</strong></p>
+<ul>
+<li><strong>Patent:</strong> Exclusive rights granted for inventions.</li>
+<li><strong>Copyright:</strong> Protection for literary, artistic, musical, and computer programs.</li>
+<li><strong>Trademark:</strong> Signs distinguishing goods/services of one enterprise from another.</li>
+<li><strong>Geographical Indications (GI):</strong> Indications linking products to specific locations.</li>
+<li><strong>Industrial Design:</strong> Protection of aesthetic features of products.</li>
+<li><strong>Protection of Plant Varieties and Farmers&#39; Rights (PPVFR):</strong> Protection of plant genetic resources and breeders’ rights.</li>
+</ul>
+<hr>
+<h3 id="2-historical-development-and-legal-framework-in-india">2. Historical Development and Legal Framework in India</h3>
+<table>
+<thead>
+<tr>
+<th>Year</th>
+<th>Legislation/Development</th>
+<th>Key Features</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1858</td>
+<td>First Indian Patent Law</td>
+<td>Initial patent regulation</td>
+</tr>
+<tr>
+<td>1884</td>
+<td>Indian Trade and Merchandise Marks Act</td>
+<td>Early trademark protection</td>
+</tr>
+<tr>
+<td>1911</td>
+<td>Indian Patents and Design Act</td>
+<td>Patent and design regulation</td>
+</tr>
+<tr>
+<td>1957</td>
+<td>Copyright Act</td>
+<td>Protection of literary and artistic works</td>
+</tr>
+<tr>
+<td>1958</td>
+<td>Trademarks Act</td>
+<td>Trademark protection</td>
+</tr>
+<tr>
+<td>1970</td>
+<td>Indian Patent Act</td>
+<td>Revised patent law post-independence</td>
+</tr>
+<tr>
+<td>1999</td>
+<td>Geographical Indications Act</td>
+<td>GI protection</td>
+</tr>
+<tr>
+<td>2001</td>
+<td>Protection of Plant Varieties and Farmers Act</td>
+<td>Protection of plant varieties and farmers&#39; rights</td>
+</tr>
+<tr>
+<td>2005</td>
+<td>Patent (Amendment) Act</td>
+<td>TRIPS compliance and modern patentability criteria</td>
+</tr>
+</tbody>
+</table>
+<p>India’s patent laws evolved gradually, adapting to international treaties such as <strong>TRIPS</strong>, <strong>Paris Convention</strong>, <strong>Budapest Treaty</strong>, and membership in <strong>WIPO</strong>. The <strong>Patent Act 1970</strong> and its amendments (2000, 2003, 2005) align Indian law with global standards.</p>
+<hr>
+<h3 id="3-key-intellectual-property-rights-explained">3. Key Intellectual Property Rights Explained</h3>
+<h4 id="3-1-patents">3.1 Patents</h4>
+<ul>
+<li><strong>Definition:</strong> Exclusive rights to make, use, and market an invention for 20 years from filing date.</li>
+<li><strong>Criteria for Patentability:</strong><ul>
+<li><strong>Novelty:</strong> Invention must not be part of global prior art.</li>
+<li><strong>Inventiveness (Non-obviousness):</strong> Must involve an inventive step not obvious to a skilled person.</li>
+<li><strong>Industrial Applicability:</strong> Must be useful and capable of industrial use.</li>
+</ul>
+</li>
+<li><strong>Non-patentable items include:</strong><ul>
+<li>Frivolous inventions or those contrary to natural laws.</li>
+<li>Discoveries of scientific principles or abstract theories.</li>
+<li>Methods of agriculture, medical treatments, mathematical methods, business methods, computer programs per se.</li>
+<li>Plants and animals except microorganisms.</li>
+</ul>
+</li>
+<li><strong>Provisional and Complete Specifications:</strong><ul>
+<li>Provisional specification establishes priority but does not grant rights.</li>
+<li>Complete specification must be filed within 12 months for patent grant.</li>
+</ul>
+</li>
+<li><strong>Compulsory License:</strong> Can be granted after 3 years if public needs are unmet or patents not worked in India.</li>
+<li><strong>Microbiological Inventions:</strong> Requires depositing strains in recognized depositories per <strong>Budapest Treaty</strong>; India’s first depository is <strong>MTCC, IMTECH Chandigarh</strong>.</li>
+</ul>
+<h4 id="3-2-copyright">3.2 Copyright</h4>
+<ul>
+<li>Protects the expression of ideas in literary, artistic, musical works including software, films, sound recordings.</li>
+<li>Duration: Life of the author + 60 years for literary works; 60 years from publication for films and photographs.</li>
+<li>Computer programs are considered literary works; screen displays are artistic works and require separate registration.</li>
+<li>Copyright protects the creator’s rights to reproduce, adapt, sell, or publicly communicate the work.</li>
+<li>Infringement includes unauthorized copying beyond fair use (e.g., for teaching/research).</li>
+<li>Registration is not mandatory but recommended for legal proof of ownership.</li>
+</ul>
+<h4 id="3-3-trademarks">3.3 Trademarks</h4>
+<ul>
+<li>Signs that distinguish goods or services of one enterprise.</li>
+<li>Includes words, symbols, shapes, colors, collective marks, and certification marks.</li>
+<li>Well-known trademarks enjoy protection against use on unrelated goods.</li>
+<li>Term: 10 years, renewable indefinitely.</li>
+<li>Service marks cover services in commercial sectors such as banking, education, communication.</li>
+<li>Certification marks ensure compliance with standards (e.g., AGMARK).</li>
+</ul>
+<h4 id="3-4-geographical-indications-gi-">3.4 Geographical Indications (GI)</h4>
+<ul>
+<li>Indicate goods originating from a specific territory where quality or reputation is linked to geographical origin.</li>
+<li>Protected under the <strong>Geographical Indications of Goods (Registration and Protection) Act, 1999</strong>.</li>
+<li>Registration term: 10 years, renewable indefinitely.</li>
+<li>Punishment for false GI use includes imprisonment and fines.</li>
+</ul>
+<h4 id="3-5-industrial-design">3.5 Industrial Design</h4>
+<ul>
+<li>Protects visual features of shape, configuration, pattern, or ornamentation of an article.</li>
+<li>Must be new, original, and applied industrially.</li>
+<li>Not applicable to modes of construction or mechanical principles.</li>
+<li>Registration term: 15 years (initial 10 + renewal 5).</li>
+<li>Governed by <strong>Design Act 2000</strong>.</li>
+</ul>
+<h4 id="3-6-protection-of-plant-varieties-and-farmers-rights-ppvfr-">3.6 Protection of Plant Varieties and Farmers’ Rights (PPVFR)</h4>
+<ul>
+<li>Recognizes rights of farmers and breeders in conserving and developing plant genetic resources.</li>
+<li>Enacted in 2001; authority established in 2005.</li>
+<li>Protection terms: 15 years for crops, 18 years for trees and vines.</li>
+<li>Aims to promote agricultural development and seed industry growth.</li>
+</ul>
+<hr>
+<h3 id="4-management-of-ipr-in-public-institutions">4. Management of IPR in Public Institutions</h3>
+<ul>
+<li>Publicly funded institutions must embrace innovation and protect their IP.</li>
+<li>Shift from grant dependency to self-sustaining research funding.</li>
+<li>Government encourages public-private partnerships in R&amp;D.</li>
+<li>Efficient IP management critical for competitiveness in global markets.</li>
+</ul>
+<hr>
+<h3 id="5-bioethics-and-biosafety">5. Bioethics and Biosafety</h3>
+<h4 id="5-1-bioethics">5.1 Bioethics</h4>
+<ul>
+<li>Study of moral choices in human life involving living systems, balancing individual autonomy with justice.</li>
+<li>Three modes:<ul>
+<li><strong>Descriptive:</strong> Personal and societal views on life and ethical responsibilities.</li>
+<li><strong>Prescriptive:</strong> Norms about what is ethically right or wrong.</li>
+<li><strong>Interactive:</strong> Dialogue and debate among communities to refine bioethical principles.</li>
+</ul>
+</li>
+<li>Core principles: autonomy, justice, avoiding harm, and promoting good.</li>
+</ul>
+<h4 id="5-2-biosafety">5.2 Biosafety</h4>
+<ul>
+<li>Refers to policies and practices ensuring safe use of biotechnology, especially genetic engineering.</li>
+<li>Concerned with protecting humans, animals, and environment from hazards posed by biotechnology.</li>
+<li>Includes assessment, risk management, and containment of genetically modified organisms (GMOs).</li>
+</ul>
+<h4 id="5-3-biosafety-guidelines-and-classification">5.3 Biosafety Guidelines and Classification</h4>
+<ul>
+<li>WHO provides international biosafety manuals and guidelines.</li>
+<li>Organisms classified into <strong>Risk Groups 1 to 4</strong> based on pathogenicity, transmission, treatment availability:</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Risk Group</th>
+<th>Individual Risk</th>
+<th>Community Risk</th>
+<th>Characteristics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>None or very low</td>
+<td>None or very low</td>
+<td>Unlikely to cause disease</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Moderate</td>
+<td>Low</td>
+<td>Can cause disease, effective treatment available</td>
+</tr>
+<tr>
+<td>3</td>
+<td>High</td>
+<td>Low</td>
+<td>Serious disease, limited spread, treatment available</td>
+</tr>
+<tr>
+<td>4</td>
+<td>High</td>
+<td>High</td>
+<td>Serious disease, readily transmissible, no effective treatment</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Biosafety Levels (BSL 1 to 4) correspond to Risk Groups, dictating laboratory practices, equipment, and facility design.</li>
+</ul>
+<h4 id="5-4-containment-and-safety-measures">5.4 Containment and Safety Measures</h4>
+<ul>
+<li><strong>Biological Containment:</strong> Use of vectors and hosts designed to limit survival and infectivity.</li>
+<li><strong>Physical Containment:</strong> Laboratory practices, safety equipment (e.g., Biological Safety Cabinets (BSCs)), and facility design.</li>
+<li><strong>Elements of Containment:</strong> Laboratory practice, safety equipment (primary barrier), and facility design (secondary barrier).</li>
+<li><strong>Biological Safety Cabinets:</strong> Classified as Class I, II, and III based on protection level and airflow systems.</li>
+</ul>
+<h4 id="5-5-institutional-biosafety-mechanisms-in-india">5.5 Institutional Biosafety Mechanisms in India</h4>
+<ul>
+<li>Multi-tiered system including:<ul>
+<li>Institutional Biosafety Committee (IBSC)</li>
+<li>Review Committee on Genetic Manipulation (RCGM)</li>
+<li>Genetic Engineering Approval Committee (GEAC)</li>
+</ul>
+</li>
+<li>Committees oversee recombinant DNA research, environmental release, and monitor biosafety compliance.</li>
+<li>Biosafety research supports regulatory framework under Environment (Protection) Act.</li>
+</ul>
+<h4 id="5-6-cartagena-protocol-on-biosafety">5.6 Cartagena Protocol on Biosafety</h4>
+<ul>
+<li>International treaty supplementing the Convention on Biological Diversity.</li>
+<li>Addresses safe transboundary movement, handling, and use of living modified organisms (LMOs).</li>
+<li>Focus on protecting biodiversity and human health from risks of biotechnology.</li>
+<li>Came into force in 2003; harmonizes with other international bodies like OIE, IPPC, OECD.</li>
+</ul>
+<hr>
+<h3 id="6-good-laboratory-practice-glp-">6. Good Laboratory Practice (GLP)</h3>
+<ul>
+<li>System of management controls ensuring quality and reliability of non-clinical safety studies.</li>
+<li>Applies to chemicals, pharmaceuticals, agrochemicals, food additives, and biocides.</li>
+<li>Ensures data integrity and regulatory compliance.</li>
+<li>Related standards include Good Clinical Practice (GCP) and Good Clinical Laboratory Practice (GCLP).</li>
+</ul>
+<hr>
+<h3 id="7-biosafety-management-and-responsibilities">7. Biosafety Management and Responsibilities</h3>
+<ul>
+<li>Designation of Biological Safety Officer or equivalent role recommended.</li>
+<li>Formation of Institutional Biosafety Committees involving multidisciplinary experts.</li>
+<li>Responsibilities include:<ul>
+<li>Biosafety training and awareness.</li>
+<li>Risk assessment and procedural recommendations.</li>
+<li>Auditing biosafety practices.</li>
+<li>Incident investigation and emergency response.</li>
+<li>Compliance with regulations for infectious material handling.</li>
+</ul>
+</li>
+<li>Higher containment labs (BSL-3/4) require stricter controls, certification, and regulatory liaison.</li>
+</ul>
+<hr>
+<h3 id="key-insights-and-conclusions">Key Insights and Conclusions</h3>
+<ul>
+<li><strong>Intellectual property protection</strong> is fundamental for fostering innovation in biotechnology and related fields.</li>
+<li>India’s IPR legal framework is harmonized with international treaties, ensuring global recognition and enforcement.</li>
+<li><strong>Biosafety and bioethics</strong> are indispensable for the responsible development and application of biotechnology, balancing innovation with societal and environmental safety.</li>
+<li>Institutional mechanisms and international protocols (e.g., Cartagena Protocol) provide frameworks for managing biosafety risks.</li>
+<li>Continuous training, risk assessment, and adherence to containment practices are critical for safe laboratory and environmental practices.</li>
+<li>Recognition of farmers’ and breeders’ rights under PPVFR Act promotes sustainable use and conservation of plant genetic resources.</li>
+<li>The evolving landscape demands integration of <strong>IPR management, biosafety, and bioethics</strong> to ensure sustainable biotechnology advancement.</li>
+</ul>
+</div>
+<div class="bottom-buttons">
+    <button id="mainMenuBtn">🏠 Main Menu</button>
+    <button id="quizBtn">🎯 Play Quiz</button>
+    <button id="nextLessonBtn">➡ Next Lesson</button>
+</div>
+<script>
+
+// MAIN MENU BUTTON
+document.getElementById("mainMenuBtn").addEventListener("click", function(){
+    window.location.href = "index.html";
+});
+
+// PLAY QUIZ BUTTON
+document.getElementById("quizBtn").addEventListener("click", function(){
+    window.location.href = "biotechnology_quiz/bioethics.html";
+});
+
+// NEXT LESSON BUTTON
+document.getElementById("nextLessonBtn").addEventListener("click", function(){
+    window.location.href = "end.html";
+});
+
+</script>
+</body>
+</html>

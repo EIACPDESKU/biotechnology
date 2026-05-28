@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Thank You Page</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    min-height:100vh;
+    background:linear-gradient(135deg,#0f172a,#111827,#1e293b);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    color:white;
+}
+
+/* MAIN CARD */
+
+.container{
+    width:100%;
+    max-width:850px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(14px);
+    border:1px solid rgba(255,255,255,0.12);
+    border-radius:30px;
+    padding:50px 35px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,0.4);
+    animation:fadeIn 1s ease;
+}
+
+/* HEADING */
+
+.container h1{
+    font-size:clamp(2.5rem,6vw,5rem);
+    margin-bottom:25px;
+    background:linear-gradient(to right,#38bdf8,#a78bfa,#f472b6);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    font-weight:700;
+}
+
+/* PARAGRAPHS */
+
+.container p{
+    color:#d1d5db;
+    line-height:1.9;
+    font-size:1rem;
+    margin-bottom:20px;
+}
+
+/* BUTTON AREA */
+
+.button-group{
+    margin-top:35px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+}
+
+/* BUTTONS */
+
+.btn{
+    text-decoration:none;
+    padding:15px 28px;
+    border-radius:14px;
+    color:white;
+    font-weight:600;
+    background:linear-gradient(135deg,#06b6d4,#3b82f6);
+    transition:0.35s ease;
+    min-width:180px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.25);
+}
+
+.btn:hover{
+    transform:translateY(-5px) scale(1.04);
+    background:linear-gradient(135deg,#3b82f6,#8b5cf6);
+}
+
+/* FOOTER */
+
+footer{
+    margin-top:45px;
+    color:#94a3b8;
+    font-size:0.95rem;
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+    .container{
+        padding:40px 22px;
+    }
+
+    .btn{
+        width:100%;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Thank You</h1>
+
+    <p>
+        Thank you for visiting our page. We truly appreciate your support and interest.
+        Your time and engagement mean a lot to us, and we hope you had a smooth and
+        enjoyable experience exploring the content.
+    </p>
+
+    <p>
+        Feel free to continue browsing through other pages using the buttons below.
+        You can manually link these buttons to any HTML page you want and customize
+        the text according to your project requirements.
+    </p>
+
+    <!-- BUTTONS -->
+
+    <div class="button-group">
+
+        <a href="index.html" class="btn">
+            Restart lesson
+        </a>
+
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSejR833KndZKmZ46TCxDXsFKf9PqiGuMM4Q-HH0-tERcRfZgA/viewform?usp=sharing&ouid=113291851483610196437" class="btn">
+            Play final quiz
+        </a>
+
+        <a href="https://sites.google.com/view/eiacp/about-eiacp" class="btn">
+            About EIACP
+        </a>
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer>
+        © 2026 DESKU EIACP | All Rights Reserved
+    </footer>
+
+</div>
+
+</body>
+</html>

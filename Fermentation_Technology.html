@@ -1,0 +1,425 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+
+    <!-- RESPONSIVE FOR ALL SCREEN TYPES -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- PAGE TITLE -->
+    <title>Fermentation_Technology</title>
+
+    <!-- OPTIONAL GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- MathJax for LaTeX Rendering -->
+    <script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: {
+            fontCache: 'global'
+        }
+    };
+    </script>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+
+    <!-- CUSTOM CSS -->
+    <style>
+
+        /* GENERAL PAGE STYLE */
+        body{
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background: #f4f7fb;
+            color: #222;
+            text-align: justify;
+        }
+
+        /* CONTENT CONTAINER */
+        .container{
+            max-width: 1100px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* H3 SECTION STYLE */
+        h3{
+            padding: 12px 18px;
+            border-radius: 8px;
+            color: white;
+            margin-top: 35px;
+            font-size: 1.3rem;
+        }
+
+        /* DIFFERENT COLORS FOR EACH H3 */
+        h3:nth-of-type(5n+1){
+            background: #0077b6;
+        }
+
+        h3:nth-of-type(5n+2){
+            background: #9b2226;
+        }
+
+        h3:nth-of-type(5n+3){
+            background: #2a9d8f;
+        }
+
+        h3:nth-of-type(5n+4){
+            background: #6a4c93;
+        }
+
+        h3:nth-of-type(5n+5){
+            background: #e76f51;
+        }
+
+        /* H4 STYLE */
+        h4{
+            color: #0b4f6c;
+            margin-top: 20px;
+        }
+
+        /* TABLE STYLE */
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table th,
+        table td{
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        table th{
+            background: #0b4f6c;
+            color: white;
+        }
+
+        /* BUTTON CONTAINER */
+        .bottom-buttons{
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* BUTTON STYLE */
+        .bottom-buttons button{
+            padding: 14px 22px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* BUTTON COLORS */
+        #mainMenuBtn{
+            background: #0077b6;
+        }
+
+        #quizBtn{
+            background: #2a9d8f;
+        }
+
+        #nextLessonBtn{
+            background: #9b2226;
+        }
+
+        /* HOVER EFFECT */
+        .bottom-buttons button:hover{
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        /* LIST STYLE */
+        ul li{
+            margin-bottom: 10px;
+        }
+
+        /* IMAGE RESPONSIVE */
+        img{
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media screen and (max-width: 768px){
+
+            body{
+                padding: 10px;
+            }
+
+            .container{
+                padding: 15px;
+            }
+
+            h3{
+                font-size: 1.1rem;
+            }
+
+            table{
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+
+            .bottom-buttons{
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .bottom-buttons button{
+                width: 100%;
+            }
+        }
+
+        @media screen and (max-width: 480px){
+
+            body{
+                font-size: 15px;
+            }
+
+            h3{
+                font-size: 1rem;
+                padding: 10px;
+            }
+
+            .bottom-buttons button{
+                font-size: 0.95rem;
+                padding: 12px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+<div class="container">
+<p>This chapter provides a comprehensive overview of <strong>downstream processing</strong> in biochemical engineering, focusing on the purification and recovery of biologically important products derived from microorganisms. Downstream processing, which is critical in biopharmaceutical manufacturing, can account for <strong>40-50% of production costs</strong> and involves several sequential stages from cell disruption to final product purification.</p>
+<hr>
+<h3 id="key-concepts-and-process-overview">Key Concepts and Process Overview</h3>
+<ul>
+<li><strong>Downstream Processing:</strong> The isolation and purification of biological products from fermentation broth, transforming them into useful products such as antibiotics.</li>
+<li><strong>Major Steps:</strong><ul>
+<li><strong>Cell disruption</strong> to release intracellular products.</li>
+<li><strong>Separation of insoluble particles</strong> from culture broth.</li>
+<li><strong>Recovery and purification</strong> of the target product.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="1-cell-disruption">1. Cell Disruption</h3>
+<p>Cell disruption is vital to release intracellular products without damaging their bioactivity. It is categorized into:</p>
+<ul>
+<li><p><strong>Mechanical Methods:</strong></p>
+<ul>
+<li><strong>Cavitation:</strong> Formation and bursting of cavities in liquid, causing cell wall rupture with low energy consumption.</li>
+<li><strong>Shearing:</strong> High-speed agitation or high-pressure homogenization forcing liquid through small orifices.</li>
+<li><strong>Impingement:</strong> High-velocity collision of cells against a stationary surface.</li>
+<li><strong>Freeze-thaw:</strong> Ice crystal formation disrupts cells but may reduce product activity.</li>
+<li><strong>Ultrasonication:</strong> Uses ultrasonic waves but has temperature control issues and is costly for large scale.</li>
+</ul>
+</li>
+<li><p><strong>Non-Mechanical Methods:</strong></p>
+<ul>
+<li><em>Physical:</em> Thermolysis, decompression, osmotic shock (exposure to extreme osmotic conditions).</li>
+<li><em>Chemical:</em> Detergents (e.g., SDS, Triton X100), solvents (e.g., dimethyl sulphoxide), alkali treatment.</li>
+<li><em>Enzymatic:</em> Use of enzymes like lysozyme, often combined with EDTA; expensive and less common industrially.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="2-solid-liquid-separation">2. Solid-Liquid Separation</h3>
+<p>Separates insoluble solids from liquid culture broth using:</p>
+<ul>
+<li><p><strong>Filtration:</strong> Simplest method; involves Darcy’s law and resistance concepts for incompressible and compressible filter cakes.</p>
+<ul>
+<li>Filtration efficiency improved by pretreatments such as heating, coagulation/flocculation, and adsorption on filter aids.</li>
+<li>Equipment types:<ul>
+<li>Conventional filters (plate and frame, horizontal, vertical, candle filter).</li>
+<li>Rotary vacuum filters for large-scale, automated operations with precoating techniques.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><p><strong>Centrifugation:</strong> Separation based on density differences; accelerates sedimentation using centrifugal force.</p>
+<ul>
+<li>Types of centrifuges: tubular bowl, disc, and basket centrifuges.</li>
+<li>Settling velocity equations derived from balancing buoyant and drag forces.</li>
+</ul>
+</li>
+<li><p><strong>Coagulation and Flocculation:</strong> Used to aggregate cells or particles before separation to enhance filtration or centrifugation.</p>
+</li>
+</ul>
+<hr>
+<h3 id="3-recovery-of-soluble-products">3. Recovery of Soluble Products</h3>
+<p>Post-separation, soluble products like proteins and antibiotics are purified by:</p>
+<ul>
+<li><p><strong>Precipitation:</strong></p>
+<ul>
+<li><em>Salting out:</em> Using salts (e.g., ammonium sulfate) to reduce protein solubility.</li>
+<li><em>Solvent precipitation:</em> Organic solvents at low temperatures reduce solubility.</li>
+<li><em>Isoelectric precipitation:</em> Protein precipitates at its isoelectric point ($pI$), where net charge is zero.</li>
+</ul>
+</li>
+<li><p><strong>Aqueous Two-Phase Extraction (ATPE):</strong></p>
+<ul>
+<li>Liquid-liquid fractionation using polymer-polymer or polymer-salt systems (e.g., polyethylene glycol with salts).</li>
+<li>Separation based on molecular weight and charge with high recovery yield.</li>
+</ul>
+</li>
+<li><p><strong>Adsorption:</strong></p>
+<ul>
+<li>Utilizes adsorbents like activated charcoal or synthetic resins.</li>
+<li>Adsorption isotherms describe interaction: <strong>Linear</strong>, <strong>Freundlich</strong>, and <strong>Langmuir</strong> isotherms.</li>
+<li>Ion exchange and affinity adsorption are specialized adsorption methods.</li>
+</ul>
+</li>
+<li><p><strong>Chromatography:</strong></p>
+<ul>
+<li>Types based on separation principle: gel filtration (size), ion exchange (charge), adsorption, and affinity chromatography.</li>
+<li>Affinity chromatography uses highly specific ligand interactions (e.g., enzyme-substrate, antigen-antibody) and requires suitable matrix and spacer arms.</li>
+<li>Gel filtration separates molecules by size using polymeric gels (e.g., Sephadex, Sepharose).</li>
+<li>Ion exchange chromatography involves cation and anion exchangers depending on protein charge.</li>
+</ul>
+</li>
+<li><p><strong>Membrane-Based Techniques:</strong></p>
+<ul>
+<li><em>Dialysis:</em> Removal of low molecular weight solutes through semipermeable membranes.</li>
+<li><em>Electrodialysis:</em> Uses electric fields to separate charged molecules.</li>
+<li><em>Microfiltration:</em> Separation of larger particles (0.1 to 10 µm) using porous membranes.</li>
+<li><em>Ultrafiltration:</em> Retains high molecular weight solutes (proteins) while allowing smaller molecules to pass.</li>
+</ul>
+</li>
+<li><p><strong>Electrophoresis:</strong></p>
+<ul>
+<li>Separates proteins by size and charge under electric field.</li>
+<li>Variants include SDS-PAGE (denaturing, based on mass), native PAGE (native proteins), isoelectric focusing (based on pI), and two-dimensional gel electrophoresis (combines size and charge separation).</li>
+</ul>
+</li>
+<li><p><strong>Reverse Osmosis:</strong></p>
+<ul>
+<li>Pressure-driven filtration through semipermeable membranes to separate solvents from solutes, used for concentrating solutions.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="4-final-purification-steps">4. Final Purification Steps</h3>
+<ul>
+<li><strong>Crystallization:</strong> Last purification step producing highly pure crystals at low temperatures to avoid thermal degradation.</li>
+<li><strong>Drying:</strong> Removal of solvent from the purified product by vacuum-tray drying, freeze drying (lyophilization), rotary drum, spray, or pneumatic dryers, considering heat sensitivity.</li>
+</ul>
+<hr>
+<h3 id="quantitative-and-theoretical-highlights">Quantitative and Theoretical Highlights</h3>
+<table>
+<thead>
+<tr>
+<th>Process Step</th>
+<th>Key Equations/Principles</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Filtration</td>
+<td>Darcy’s Law: $$v = k \frac{\Delta p}{\mu l}$$</td>
+<td>$v$: fluid velocity, $k$: permeability, $\mu$: viscosity</td>
+</tr>
+<tr>
+<td>Cake Resistance (Incompressible)</td>
+<td>$$R_C = \alpha \rho_0 \frac{V}{A}$$</td>
+<td>$\alpha$: specific cake resistance, $V$: volume filtered</td>
+</tr>
+<tr>
+<td>Settling Velocity (Gravity)</td>
+<td>$$v_g = \frac{d^2 (\rho_s - \rho) g}{18 \mu}$$</td>
+<td>$d$: particle diameter, $\rho_s$: particle density, $\rho$: fluid density</td>
+</tr>
+<tr>
+<td>Settling Velocity (Centrifuge)</td>
+<td>$$v_\omega = \frac{d^2 (\rho_s - \rho) r \omega^2}{18 \mu}$$</td>
+<td>$\omega$: angular velocity, $r$: radial distance</td>
+</tr>
+<tr>
+<td>Protein Solubility (Salting Out)</td>
+<td>$$\log S = \log S_0 - K_s&#39; I$$</td>
+<td>$S$: solubility, $I$: ionic strength, $K_s&#39;$: salting constant</td>
+</tr>
+<tr>
+<td>Adsorption Isotherms</td>
+<td>Langmuir: $$q = \frac{q_0 K y}{1 + K y}$$</td>
+<td>$q$: adsorbed amount, $y$: solute concentration</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="key-insights">Key Insights</h3>
+<ul>
+<li><strong>Downstream processing is cost-intensive and technically challenging</strong>, requiring specialized equipment and optimized protocols.</li>
+<li><strong>Cell disruption methods must balance efficiency and preservation of product activity</strong>, with mechanical methods favored industrially for scale.</li>
+<li><strong>Filtration and centrifugation are fundamental for solid-liquid separation</strong>, often enhanced by pretreatments like coagulation and flocculation.</li>
+<li><strong>Chromatography, adsorption, and precipitation methods provide versatile and selective options for purification</strong>, each with specific applications and limitations.</li>
+<li><strong>Affinity chromatography offers high specificity</strong>, exploiting molecular recognition, but requires careful design of matrices and ligands.</li>
+<li><strong>Membrane technologies (dialysis, ultrafiltration, electrodialysis) complement traditional separation methods</strong>, particularly for concentration and desalting.</li>
+<li><strong>Electrophoresis is valuable for analytical and preparative protein purification</strong>, with SDS-PAGE and isoelectric focusing enabling separation by size and charge.</li>
+<li><strong>Final crystallization and drying steps must preserve product integrity</strong>, especially for heat-sensitive biomolecules.</li>
+</ul>
+<hr>
+<h3 id="conclusion">Conclusion</h3>
+<p>This chapter elucidates the <strong>multifaceted nature of downstream processing</strong> in biotechnology, highlighting the integration of <strong>mechanical, chemical, and biochemical techniques</strong> to recover and purify microbial products effectively. Proper understanding and application of these methods are essential to maximize yield, purity, and activity of bioproducts, thereby enabling successful commercial-scale biomanufacturing.</p>
+<hr>
+<h3 id="keywords">Keywords</h3>
+<ul>
+<li>Downstream processing  </li>
+<li>Cell disruption (cavitation, shearing, ultrasonication)  </li>
+<li>Solid-liquid separation (filtration, centrifugation)  </li>
+<li>Precipitation (salting out, isoelectric)  </li>
+<li>Chromatography (gel filtration, ion exchange, affinity)  </li>
+<li>Adsorption (activated charcoal, synthetic resins)  </li>
+<li>Membrane processes (dialysis, ultrafiltration, electrodialysis)  </li>
+<li>Electrophoresis (SDS-PAGE, native PAGE, isoelectric focusing)  </li>
+<li>Reverse osmosis  </li>
+<li>Crystallization and drying</li>
+</ul>
+</div>
+<div class="bottom-buttons">
+    <button id="mainMenuBtn">🏠 Main Menu</button>
+    <button id="quizBtn">🎯 Play Quiz</button>
+    <button id="nextLessonBtn">➡ Next Lesson</button>
+</div>
+<script>
+
+// MAIN MENU BUTTON
+document.getElementById("mainMenuBtn").addEventListener("click", function(){
+    window.location.href = "index.html";
+});
+
+// PLAY QUIZ BUTTON
+document.getElementById("quizBtn").addEventListener("click", function(){
+    window.location.href = "biotechnology_quiz/fermentation_technology.html";
+});
+
+// NEXT LESSON BUTTON
+document.getElementById("nextLessonBtn").addEventListener("click", function(){
+    window.location.href = "Nanobiotechnology.html";
+});
+
+</script>
+</body>
+</html>

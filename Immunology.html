@@ -1,0 +1,767 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+
+    <!-- RESPONSIVE FOR ALL SCREEN TYPES -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- PAGE TITLE -->
+    <title>Immunology</title>
+
+    <!-- OPTIONAL GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- MathJax for LaTeX Rendering -->
+    <script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: {
+            fontCache: 'global'
+        }
+    };
+    </script>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+
+    <!-- CUSTOM CSS -->
+    <style>
+
+        /* GENERAL PAGE STYLE */
+        body{
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background: #f4f7fb;
+            color: #222;
+            text-align: justify;
+        }
+
+        /* CONTENT CONTAINER */
+        .container{
+            max-width: 1100px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* H3 SECTION STYLE */
+        h3{
+            padding: 12px 18px;
+            border-radius: 8px;
+            color: white;
+            margin-top: 35px;
+            font-size: 1.3rem;
+        }
+
+        /* DIFFERENT COLORS FOR EACH H3 */
+        h3:nth-of-type(5n+1){
+            background: #0077b6;
+        }
+
+        h3:nth-of-type(5n+2){
+            background: #9b2226;
+        }
+
+        h3:nth-of-type(5n+3){
+            background: #2a9d8f;
+        }
+
+        h3:nth-of-type(5n+4){
+            background: #6a4c93;
+        }
+
+        h3:nth-of-type(5n+5){
+            background: #e76f51;
+        }
+
+        /* H4 STYLE */
+        h4{
+            color: #0b4f6c;
+            margin-top: 20px;
+        }
+
+        /* TABLE STYLE */
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table th,
+        table td{
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        table th{
+            background: #0b4f6c;
+            color: white;
+        }
+
+        /* BUTTON CONTAINER */
+        .bottom-buttons{
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* BUTTON STYLE */
+        .bottom-buttons button{
+            padding: 14px 22px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* BUTTON COLORS */
+        #mainMenuBtn{
+            background: #0077b6;
+        }
+
+        #quizBtn{
+            background: #2a9d8f;
+        }
+
+        #nextLessonBtn{
+            background: #9b2226;
+        }
+
+        /* HOVER EFFECT */
+        .bottom-buttons button:hover{
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        /* LIST STYLE */
+        ul li{
+            margin-bottom: 10px;
+        }
+
+        /* IMAGE RESPONSIVE */
+        img{
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media screen and (max-width: 768px){
+
+            body{
+                padding: 10px;
+            }
+
+            .container{
+                padding: 15px;
+            }
+
+            h3{
+                font-size: 1.1rem;
+            }
+
+            table{
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+
+            .bottom-buttons{
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .bottom-buttons button{
+                width: 100%;
+            }
+        }
+
+        @media screen and (max-width: 480px){
+
+            body{
+                font-size: 15px;
+            }
+
+            h3{
+                font-size: 1rem;
+                padding: 10px;
+            }
+
+            .bottom-buttons button{
+                font-size: 0.95rem;
+                padding: 12px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+<div class="container">
+<p>This chapter provides a comprehensive overview of immunology, focusing on the immune system&#39;s components, mechanisms, and applications. It covers innate and adaptive immunity, cellular and molecular elements, antigen processing, immunoglobulin structure, hypersensitivity, autoimmune diseases, immunodeficiencies, vaccines, and immunodiagnostic techniques.</p>
+<hr>
+<h3 id="core-concepts-and-definitions">Core Concepts and Definitions</h3>
+<ul>
+<li><strong>Immunology</strong>: The branch of science studying immune responses to foreign invaders (pathogens).</li>
+<li><strong>Immune System</strong>: Composed of innate and adaptive immunity, with a primary function to recognize and eliminate foreign substances while discriminating self from non-self.</li>
+<li><strong>Innate Immunity</strong>: The first, non-specific line of defense present from birth, lacking memory but providing immediate protection.</li>
+<li><strong>Adaptive Immunity</strong>: Specific immunity developing after exposure, capable of memory and more targeted responses.</li>
+</ul>
+<hr>
+<h3 id="components-of-the-mammalian-immune-system">Components of the Mammalian Immune System</h3>
+<ul>
+<li><p><strong>Innate Immune System</strong>:</p>
+<ul>
+<li>Physical barriers: skin, mucous membranes, cilia, acidic secretions, antimicrobial proteins (e.g., psoriasin).</li>
+<li>Chemical barriers: complement proteins, cytokines, pattern recognition molecules, acute-phase proteins.</li>
+<li>Cellular defenses: neutrophils, macrophages, dendritic cells, natural killer (NK) cells.</li>
+<li>Inflammatory mediators: histamine, kinins.</li>
+</ul>
+</li>
+<li><p><strong>Adaptive Immune System</strong>:</p>
+<ul>
+<li>Humoral immunity (B-lymphocytes producing antibodies).</li>
+<li>Cell-mediated immunity (T-lymphocytes producing cytokines and killing infected cells).</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="innate-immunity-detailed-elements">Innate Immunity: Detailed Elements</h3>
+<h4 id="physical-barriers">Physical Barriers</h4>
+<ul>
+<li>Skin: epidermis and dermis layers, sweat (acidic), sebaceous secretions, fatty acids, hydrolytic enzymes.</li>
+<li>Mucous membranes: line respiratory, urogenital, gastrointestinal tracts, trapping pathogens.</li>
+<li>Cilia in respiratory tract and tear components (lysozyme, lactoferrin, IgA) protect eyes.</li>
+</ul>
+<h4 id="chemical-barriers">Chemical Barriers</h4>
+<ul>
+<li><strong>Complement Proteins</strong>: Circulate as inactive precursors, activated in cascades to lyse pathogens or opsonize them for phagocytosis.</li>
+<li><strong>Cytokines</strong>: Small soluble proteins (monokines, lymphokines, interleukins, interferons, TNF-α) regulating immune responses.</li>
+<li><strong>Pattern Recognition Receptors (PRRs)</strong>: Recognize pathogen-associated molecular patterns (PAMPs); include Toll-like receptors (TLRs), Nod-like receptors (NLRs), RIG-I-like receptors (RLRs), Aim2-like receptors (ALRs), and C-type lectin receptors (CLRs).<ul>
+<li>TLR pathways: MyD88-dependent (inflammatory cytokines) and MyD88-independent (IFN-α production).</li>
+</ul>
+</li>
+<li><strong>Acute-Phase Proteins</strong>: Liver-synthesized proteins like C-reactive protein (CRP), serum amyloid A (SAA), mannose-binding protein (MBP) that bind microbial surfaces.</li>
+</ul>
+<h4 id="cellular-defenses">Cellular Defenses</h4>
+<ul>
+<li><strong>Phagocytosis</strong>: Neutrophils, macrophages, and dendritic cells engulf pathogens into phagosomes, fuse with lysosomes forming phagolysosomes.</li>
+<li><strong>Killing Mechanisms</strong>:<ul>
+<li>Oxygen-dependent: respiratory burst generating reactive oxygen species (ROS) and reactive nitrogen species (RNS).</li>
+<li>Oxygen-independent: antimicrobial peptides (defensins), lysozyme, hydrolytic enzymes.</li>
+</ul>
+</li>
+<li><strong>Natural Killer (NK) Cells</strong>: Kill virus-infected cells, produce interferon-γ and TNF-α, activate macrophages and T helper cells.</li>
+</ul>
+<hr>
+<h3 id="adaptive-immunity-key-features">Adaptive Immunity: Key Features</h3>
+<ul>
+<li><strong>Specificity</strong>: Recognizes specific antigens via receptors.</li>
+<li><strong>Memory</strong>: Secondary exposure leads to faster, stronger response.</li>
+<li><strong>Self/Non-Self Recognition</strong>: Prevents attack on host tissues.</li>
+<li>Subdivided into:<ul>
+<li><strong>Humoral Immunity</strong>: B-cells produce antibodies.</li>
+<li><strong>Cell-mediated Immunity</strong>: T-cells produce cytokines and kill infected cells.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="cells-of-the-immune-system">Cells of the Immune System</h3>
+<table>
+<thead>
+<tr>
+<th>Progenitor Type</th>
+<th>Cells Derived</th>
+<th>Key Functions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Lymphoid Progenitor</strong></td>
+<td>B-cells, T-cells, NK cells, some dendritic cells</td>
+<td>Adaptive immunity: antibody production (B-cells), cellular immunity (T-cells, NK)</td>
+</tr>
+<tr>
+<td><strong>Myeloid Progenitor</strong></td>
+<td>Granulocytes (neutrophils, eosinophils, basophils, mast cells), monocytes, macrophages, red blood cells</td>
+<td>Innate immunity: phagocytosis, inflammation, antigen presentation</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>B-Lymphocytes</strong>: Mature in bone marrow, produce antibodies, act as antigen-presenting cells (APCs).</li>
+<li><p><strong>T-Lymphocytes</strong>: Mature in thymus, express T-cell receptors (TCR), interact with antigens presented by MHC molecules.</p>
+<ul>
+<li>Subtypes:<ul>
+<li>T helper cells (TH, CD4+): TH1 (intracellular pathogens), TH2 (extracellular pathogens), TH17 (IL-17 secretion), TFH (B-cell help).</li>
+<li>Cytotoxic T cells (TC, CD8+): Kill infected cells.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><p><strong>Granulocytes</strong>: Polymorphonuclear leukocytes involved in inflammation and pathogen elimination.</p>
+</li>
+<li><strong>Monocytes</strong>: Circulate in blood, differentiate into macrophages or dendritic cells in tissues.</li>
+<li><strong>Macrophages</strong>: Phagocytosis, antigen presentation, cytokine secretion, ROS and RNS production.</li>
+<li><strong>Dendritic Cells</strong>: Phagocytosis, ROS/RNS production, potent interferon producers, key APCs.</li>
+<li><strong>NK Cells</strong>: Kill virus-infected cells, regulate adaptive immunity.</li>
+</ul>
+<hr>
+<h3 id="organs-of-the-immune-system">Organs of the Immune System</h3>
+<table>
+<thead>
+<tr>
+<th>Organ Type</th>
+<th>Organs</th>
+<th>Primary Function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Primary Lymphoid</strong></td>
+<td>Bone marrow, Thymus</td>
+<td>Lymphocyte maturation</td>
+</tr>
+<tr>
+<td><strong>Secondary Lymphoid</strong></td>
+<td>Lymph nodes, Spleen, Mucosa-associated lymphoid tissue (MALT)</td>
+<td>Lymphocyte activation and proliferation, antibody production</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Bone Marrow</strong>: Site of B-cell development and antibody production (IgG and IgA).</li>
+<li><strong>Thymus</strong>: Site of T-cell maturation, selection, and migration to secondary organs.</li>
+<li><strong>Spleen</strong>: Large secondary lymphoid organ; red pulp destroys old RBCs, white pulp rich in T and B cells.</li>
+<li><strong>Lymph Nodes</strong>: Trap antigens, site of interaction between macrophages, T and B cells.</li>
+<li><strong>MALT</strong>: Located in mucosal surfaces; major site for antibody-producing plasma cells.</li>
+</ul>
+<hr>
+<h3 id="antigens-and-immunogenicity">Antigens and Immunogenicity</h3>
+<ul>
+<li><strong>Antigens</strong>: Substances that bind specifically to T-cell receptors or antibodies.</li>
+<li><strong>Immunogens</strong>: Antigens that induce an immune response.</li>
+<li><strong>Haptens</strong>: Small molecules antigenic but not immunogenic unless conjugated to carriers.</li>
+<li><strong>Immunogenicity Factors</strong>:<ul>
+<li>Foreignness to host.</li>
+<li>Molecular size (generally &gt;6000 Da for immunogenicity).</li>
+<li>Chemical complexity (heteropolymers &gt; homopolymers).</li>
+<li>Dosage and administration route (subcutaneous strongest).</li>
+</ul>
+</li>
+<li><strong>Epitopes</strong>: Specific antigenic determinants recognized by immune cells; B-cell epitopes are often hydrophilic and mobile.</li>
+</ul>
+<hr>
+<h3 id="immunoglobulins-antibodies-">Immunoglobulins (Antibodies)</h3>
+<ul>
+<li>Structure: Four polypeptide chains — two identical heavy chains ($\sim 440$ amino acids) and two identical light chains ($\sim 220$ amino acids).</li>
+<li>Chains connected by disulfide bonds; heavy chains determine antibody class.</li>
+<li>Classes: IgM ($\mu$), IgG ($\gamma$), IgA ($\alpha$), IgD ($\delta$), IgE ($\epsilon$).</li>
+<li>Variable regions at N-terminus contain hypervariable/complementarity-determining regions (CDRs) responsible for antigen binding.</li>
+<li>Heavy chains have constant regions with hinge regions enhancing flexibility.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Immunoglobulin Class</th>
+<th>Heavy Chain</th>
+<th>Function Highlights</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IgM</td>
+<td>$\mu$</td>
+<td>Primary response, pentameric structure</td>
+</tr>
+<tr>
+<td>IgG</td>
+<td>$\gamma$</td>
+<td>Secondary response, crosses placenta</td>
+</tr>
+<tr>
+<td>IgA</td>
+<td>$\alpha$</td>
+<td>Mucosal immunity</td>
+</tr>
+<tr>
+<td>IgD</td>
+<td>$\delta$</td>
+<td>B-cell receptor function</td>
+</tr>
+<tr>
+<td>IgE</td>
+<td>$\epsilon$</td>
+<td>Allergy, anti-parasitic responses</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="antigen-antibody-interaction">Antigen-Antibody Interaction</h3>
+<ul>
+<li>Interaction involves weak, reversible non-covalent forces.</li>
+<li>Binding depends on:<ul>
+<li><strong>Affinity</strong>: Strength of binding between one epitope and one paratope.</li>
+<li><strong>Avidity</strong>: Overall binding strength of multivalent antibodies to multivalent antigens.</li>
+<li>The form of antigen affects the outcome: particulate antigens may agglutinate; soluble antigens may precipitate.</li>
+</ul>
+</li>
+<li><strong>Valence</strong>: Number of antigen-binding sites.</li>
+</ul>
+<hr>
+<h3 id="major-histocompatibility-complex-mhc-">Major Histocompatibility Complex (MHC)</h3>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>MHC Class I</th>
+<th>MHC Class II</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gene Location</td>
+<td>Chromosome 6 (HLA complex)</td>
+<td>Chromosome 6 (HLA complex)</td>
+</tr>
+<tr>
+<td>Expression</td>
+<td>All nucleated cells</td>
+<td>Antigen-presenting cells</td>
+</tr>
+<tr>
+<td>Peptide Source</td>
+<td>Endogenous (cytosolic) peptides</td>
+<td>Exogenous (endosomal) peptides</td>
+</tr>
+<tr>
+<td>Recognized by</td>
+<td>CD8+ Cytotoxic T cells</td>
+<td>CD4+ Helper T cells</td>
+</tr>
+<tr>
+<td>Peptide Length</td>
+<td>8-10 amino acids</td>
+<td>13-25 amino acids</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>MHC molecules present processed peptide antigens to T-cells.</li>
+<li>Cytosolic pathway processes endogenous antigens loaded onto MHC I.</li>
+<li>Endocytic pathway processes exogenous antigens loaded onto MHC II.</li>
+<li>Presentation leads to T-cell activation, enabling specific immune responses.</li>
+</ul>
+<hr>
+<h3 id="clonal-selection-theory">Clonal Selection Theory</h3>
+<ul>
+<li>Proposed by Sir Macfarlane Burnet.</li>
+<li>Each lymphocyte clone expresses a unique receptor specificity.</li>
+<li>Upon encountering its antigen, the clone proliferates and differentiates into effector and memory cells.</li>
+<li>Explains antigen-specific adaptive immunity.</li>
+</ul>
+<hr>
+<h3 id="antibody-response-kinetics">Antibody Response Kinetics</h3>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lag Phase</td>
+<td>No detectable antibodies despite antigen presence</td>
+</tr>
+<tr>
+<td>Log (Exponential)</td>
+<td>Rapid increase in antibody concentration</td>
+</tr>
+<tr>
+<td>Plateau (Steady)</td>
+<td>Equilibrium between antibody production and degradation</td>
+</tr>
+<tr>
+<td>Decline</td>
+<td>Decrease in antibody levels</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Primary response: IgM followed by IgG.</li>
+<li>Secondary (memory) response: Rapid, stronger IgG production, along with IgA and IgE; affinity maturation occurs.</li>
+<li>Memory cells enable quicker and stronger responses upon re-exposure.</li>
+</ul>
+<hr>
+<h3 id="monoclonal-antibodies-and-hybridoma-technology">Monoclonal Antibodies and Hybridoma Technology</h3>
+<ul>
+<li>Monoclonal antibodies derived from a single B-cell clone; monospecific to one epitope.</li>
+<li>Hybridoma technology: fusion of antibody-producing B-cell with a myeloma (cancer) cell to produce immortal antibody-secreting cells.</li>
+</ul>
+<hr>
+<h3 id="superantigens">Superantigens</h3>
+<ul>
+<li>Bacterial or viral proteins that bind outside the conventional antigen-binding site of T-cell receptors and MHC II.</li>
+<li>Activate large numbers of T-cells non-specifically, leading to massive immune activation.</li>
+<li>Can be endogenous (virus-encoded membrane proteins) or exogenous (bacterial toxins).</li>
+</ul>
+<hr>
+<h3 id="cytokines">Cytokines</h3>
+<ul>
+<li>Small soluble glycoproteins (&lt;30 kDa) regulating immune response.</li>
+<li>Exhibit pleiotropy, redundancy, synergy, antagonism.</li>
+<li>Include interleukins, interferons, chemokines, hematopoietins, tumor necrosis factors.</li>
+<li>Produced by macrophages (monokines), lymphocytes (lymphokines).</li>
+</ul>
+<hr>
+<h3 id="complement-system">Complement System</h3>
+<ul>
+<li>Composed of ~30 serum and membrane proteins (C1 to C9).</li>
+<li>Functions include:<ul>
+<li>Cell lysis</li>
+<li>Opsonization</li>
+<li>Inflammation induction</li>
+<li>Immune complex clearance</li>
+</ul>
+</li>
+<li>Exists as inactive zymogens, activated via classical, lectin, or alternative pathways.</li>
+<li>Activation splits complement proteins into fragments with distinct functions (inflammatory signaling or pathogen binding).</li>
+</ul>
+<hr>
+<h3 id="hypersensitivity-reactions">Hypersensitivity Reactions</h3>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Mechanism</th>
+<th>Immune Mediators</th>
+<th>Key Features</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>I</td>
+<td>Immediate (Allergic)</td>
+<td>IgE, mast cells, basophils</td>
+<td>Histamine release, anaphylaxis, atopy</td>
+</tr>
+<tr>
+<td>II</td>
+<td>Cytotoxic</td>
+<td>IgM, IgG, complement</td>
+<td>Cell lysis or antibody-dependent cell-mediated cytotoxicity (ADCC)</td>
+</tr>
+<tr>
+<td>III</td>
+<td>Immune complex-mediated</td>
+<td>IgG, complement</td>
+<td>Immune complex deposition causing inflammation</td>
+</tr>
+<tr>
+<td>IV</td>
+<td>Delayed-type (cell-mediated)</td>
+<td>T-cells (TH1, TC)</td>
+<td>Macrophage activation, no antibodies involved</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="autoimmune-diseases">Autoimmune Diseases</h3>
+<ul>
+<li>Occur when immune system attacks self-antigens.</li>
+<li>Examples and mechanisms:</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Disease</th>
+<th>Target Organ/System</th>
+<th>Mechanism</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hashimoto’s thyroiditis</td>
+<td>Thyroid</td>
+<td>Autoantibodies</td>
+</tr>
+<tr>
+<td>Rheumatoid arthritis</td>
+<td>Joints</td>
+<td>Self-reactive T-cells</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="immunodeficiency-diseases">Immunodeficiency Diseases</h3>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Cause</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Primary</td>
+<td>Genetic defects</td>
+<td>Severe combined immunodeficiency (SCID), Chediak-Higashi syndrome, DiGeorge syndrome</td>
+</tr>
+<tr>
+<td>Secondary</td>
+<td>Acquired (infections, environment)</td>
+<td>HIV/AIDS, chemotherapy-induced immunodeficiency</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="vaccines-and-immunization">Vaccines and Immunization</h3>
+<table>
+<thead>
+<tr>
+<th>Vaccine Type</th>
+<th>Description</th>
+<th>Examples</th>
+<th>Advantages</th>
+<th>Disadvantages</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Attenuated Whole-Agent</td>
+<td>Live but weakened microbes</td>
+<td>Sabin polio vaccine</td>
+<td>Lifelong immunity, mimics infection</td>
+<td>Risk of reversion to virulence</td>
+</tr>
+<tr>
+<td>Inactivated (Killed)</td>
+<td>Microbes killed by heat/chemicals</td>
+<td>Salk polio vaccine</td>
+<td>Stable, no risk of virulence</td>
+<td>Requires boosters</td>
+</tr>
+<tr>
+<td>Toxoids</td>
+<td>Chemically inactivated exotoxins</td>
+<td>Diphtheria, Tetanus vaccines</td>
+<td>Retain antigenicity, non-toxic</td>
+<td>Need boosters</td>
+</tr>
+<tr>
+<td>Subunit</td>
+<td>Antigenic fragments, often recombinant</td>
+<td>Hepatitis B vaccine</td>
+<td>Targeted immunity, safe</td>
+<td>May require boosters</td>
+</tr>
+<tr>
+<td>DNA Vaccines</td>
+<td>Genetic material encoding antigens injected into host cells</td>
+<td><em>Not specified</em></td>
+<td>Induces humoral and cellular immunity</td>
+<td><em>Not specified</em></td>
+</tr>
+<tr>
+<td>Recombinant Vector Vaccines</td>
+<td>Genes coding antigens inserted into non-virulent vectors</td>
+<td><em>Not specified</em></td>
+<td>Replicates in host, expresses antigen</td>
+<td><em>Not specified</em></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Adjuvants</strong> (e.g., aluminum potassium sulfate/alum) enhance immune response by prolonging antigen persistence.</li>
+</ul>
+<hr>
+<h3 id="immunological-tests-and-assays">Immunological Tests and Assays</h3>
+<ul>
+<li>Based on antigen-antibody specificity.</li>
+<li>Key parameters:<ul>
+<li><strong>Affinity</strong>: Strength of single antigen-antibody binding.</li>
+<li><strong>Avidity</strong>: Overall binding strength of multivalent interactions.</li>
+<li><strong>Cross-reactivity</strong>: Antibody binding to multiple antigenic determinants.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="timeline-table-antibody-response-phases">Timeline Table: Antibody Response Phases</h3>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lag Phase</td>
+<td>No detectable antibodies after antigen exposure</td>
+</tr>
+<tr>
+<td>Log Phase</td>
+<td>Exponential rise in antibody levels</td>
+</tr>
+<tr>
+<td>Plateau Phase</td>
+<td>Balance between antibody production and degradation</td>
+</tr>
+<tr>
+<td>Decline Phase</td>
+<td>Reduction of antibody concentration</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="key-insights">Key Insights</h3>
+<ul>
+<li>The <strong>immune system</strong> is a complex network of cells, molecules, and organs working in concert to protect the host.</li>
+<li><strong>Innate immunity provides immediate, non-specific defense</strong>, while <strong>adaptive immunity offers specific, memory-driven responses</strong>.</li>
+<li>The <strong>MHC molecules</strong> are central in antigen presentation and T-cell activation, exhibiting polymorphism for diversity.</li>
+<li><strong>Immunoglobulins</strong> have distinct classes and structures tailored for diverse immune functions.</li>
+<li><strong>Vaccines</strong> exploit the immune system’s memory to prevent disease, with various types suited for different pathogens.</li>
+<li>Dysregulation leads to <strong>hypersensitivity, autoimmune, or immunodeficiency diseases</strong>.</li>
+<li><strong>Modern immunology techniques</strong> rely heavily on antigen-antibody interactions for diagnostics and therapeutics.</li>
+</ul>
+</div>
+<div class="bottom-buttons">
+    <button id="mainMenuBtn">🏠 Main Menu</button>
+    <button id="quizBtn">🎯 Play Quiz</button>
+    <button id="nextLessonBtn">➡ Next Lesson</button>
+</div>
+<script>
+
+// MAIN MENU BUTTON
+document.getElementById("mainMenuBtn").addEventListener("click", function(){
+    window.location.href = "index.html";
+});
+
+// PLAY QUIZ BUTTON
+document.getElementById("quizBtn").addEventListener("click", function(){
+    window.location.href = "biotechnology_quiz/immunology.html";
+});
+
+// NEXT LESSON BUTTON
+document.getElementById("nextLessonBtn").addEventListener("click", function(){
+    window.location.href = "Molecular_biology.html";
+});
+
+</script>
+</body>
+</html>

@@ -1,0 +1,677 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+
+    <!-- RESPONSIVE FOR ALL SCREEN TYPES -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- PAGE TITLE -->
+    <title>Cell</title>
+
+    <!-- OPTIONAL GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- MathJax for LaTeX Rendering -->
+    <script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: {
+            fontCache: 'global'
+        }
+    };
+    </script>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+
+    <!-- CUSTOM CSS -->
+    <style>
+
+        /* GENERAL PAGE STYLE */
+        body{
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background: #f4f7fb;
+            color: #222;
+            text-align: justify;
+        }
+
+        /* CONTENT CONTAINER */
+        .container{
+            max-width: 1100px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* H3 SECTION STYLE */
+        h3{
+            padding: 12px 18px;
+            border-radius: 8px;
+            color: white;
+            margin-top: 35px;
+            font-size: 1.3rem;
+        }
+
+        /* DIFFERENT COLORS FOR EACH H3 */
+        h3:nth-of-type(5n+1){
+            background: #0077b6;
+        }
+
+        h3:nth-of-type(5n+2){
+            background: #9b2226;
+        }
+
+        h3:nth-of-type(5n+3){
+            background: #2a9d8f;
+        }
+
+        h3:nth-of-type(5n+4){
+            background: #6a4c93;
+        }
+
+        h3:nth-of-type(5n+5){
+            background: #e76f51;
+        }
+
+        /* H4 STYLE */
+        h4{
+            color: #0b4f6c;
+            margin-top: 20px;
+        }
+
+        /* TABLE STYLE */
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table th,
+        table td{
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        table th{
+            background: #0b4f6c;
+            color: white;
+        }
+
+        /* BUTTON CONTAINER */
+        .bottom-buttons{
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* BUTTON STYLE */
+        .bottom-buttons button{
+            padding: 14px 22px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* BUTTON COLORS */
+        #mainMenuBtn{
+            background: #0077b6;
+        }
+
+        #quizBtn{
+            background: #2a9d8f;
+        }
+
+        #nextLessonBtn{
+            background: #9b2226;
+        }
+
+        /* HOVER EFFECT */
+        .bottom-buttons button:hover{
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        /* LIST STYLE */
+        ul li{
+            margin-bottom: 10px;
+        }
+
+        /* IMAGE RESPONSIVE */
+        img{
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media screen and (max-width: 768px){
+
+            body{
+                padding: 10px;
+            }
+
+            .container{
+                padding: 15px;
+            }
+
+            h3{
+                font-size: 1.1rem;
+            }
+
+            table{
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+
+            .bottom-buttons{
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .bottom-buttons button{
+                width: 100%;
+            }
+        }
+
+        @media screen and (max-width: 480px){
+
+            body{
+                font-size: 15px;
+            }
+
+            h3{
+                font-size: 1rem;
+                padding: 10px;
+            }
+
+            .bottom-buttons button{
+                font-size: 0.95rem;
+                padding: 12px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+<div class="container">
+<p>This chapter offers a comprehensive overview of <strong>cell biology</strong>, focusing on the <strong>structure, function, and dynamics of the cell membrane, intracellular trafficking, signaling pathways, cell division, and regulation mechanisms</strong>. The content integrates foundational concepts and recent research findings, emphasizing molecular mechanisms and cellular processes critical for maintaining homeostasis, communication, and development.</p>
+<hr>
+<h3 id="1-introduction-to-cell-membrane-and-cellular-trafficking">1. Introduction to Cell Membrane and Cellular Trafficking</h3>
+<ul>
+<li>The <strong>plasma membrane</strong> functions as a selective barrier controlling material exchange and cell signaling.</li>
+<li>Membrane proteins regulate entry/exit of bioactive molecules and mediate cell interactions.</li>
+<li>Protein abundance on the membrane is controlled via <strong>anterograde and retrograde vesicular trafficking</strong>, <strong>exocytosis</strong>, and <strong>endocytosis</strong>.</li>
+<li>Cell division involves dynamic remodeling of the plasma membrane, including:<ul>
+<li>Retraction of cell processes</li>
+<li>Cytokinetic furrow ingression at the equator</li>
+<li>Membrane abscission separating daughter cells</li>
+</ul>
+</li>
+<li>The <strong>cytoskeleton (actin filaments and microtubules)</strong> facilitates vesicle and endosome movement.</li>
+<li>Protein cargo trafficking depends on <strong>organellar targeting motifs</strong> and adaptor proteins.</li>
+<li>Endocytosis and recycling maintain plasma membrane protein turnover.</li>
+<li><em>Not specified</em>: Exact mechanisms of transcytosis in plants.</li>
+</ul>
+<hr>
+<h3 id="2-membrane-structure-and-composition">2. Membrane Structure and Composition</h3>
+<h4 id="2-1-fluid-mosaic-model">2.1 Fluid Mosaic Model</h4>
+<ul>
+<li>Proposed by Singer and Nicolson (1972), it describes the plasma membrane as a <strong>fluid mosaic</strong> of phospholipids, cholesterol, proteins, and carbohydrates.</li>
+<li>Thickness ranges between 5-10 nm.</li>
+<li>Protein, lipid, and carbohydrate content varies by cell type (e.g., myelin: 18% protein, 76% lipid; mitochondrial inner membrane: 76% protein, 24% lipid).</li>
+</ul>
+<h4 id="2-2-physical-and-chemical-properties">2.2 Physical and Chemical Properties</h4>
+<ul>
+<li><strong>Selective permeability</strong> allows only specific ions and molecules to cross, maintaining cellular homeostasis.</li>
+<li>Membrane anchors the cytoskeleton and, if present, the cell wall.</li>
+<li>Held together by <strong>non-covalent interactions</strong>.</li>
+</ul>
+<h4 id="2-3-chemical-composition-breakdown">2.3 Chemical Composition Breakdown</h4>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Percentage (approx.)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lipids</td>
+<td>50%</td>
+</tr>
+<tr>
+<td>Proteins</td>
+<td>50%</td>
+</tr>
+<tr>
+<td>Carbohydrates (glycolipids and glycoproteins)</td>
+<td>10%</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Lipids</strong>: Phospholipid bilayer with hydrophilic heads facing outward and hydrophobic tails inward.<ul>
+<li>Outer leaflet: Phosphatidylcholine (~60%), sphingomyelin</li>
+<li>Inner leaflet: Phosphatidylethanolamine, phosphatidylserine, phosphatidylinositol</li>
+</ul>
+</li>
+<li><strong>Cholesterol</strong> modulates membrane fluidity in eukaryotes.</li>
+<li><strong>Proteins</strong>: Integral (transmembrane and lipid-anchored), peripheral, and glycophosphatidylinositol (GPI)-anchored proteins (e.g., prion proteins).</li>
+<li><strong>Carbohydrates</strong> form the <strong>glycocalyx</strong>, a sugar-rich layer on the cell surface, important for cell recognition and protection.</li>
+<li>Water is present both as <strong>organized</strong> (bound to lipid heads) and <strong>bulk</strong> water.</li>
+<li>Ions interact with membrane surfaces via intrinsic surface charges.</li>
+</ul>
+<h4 id="2-4-integral-vs-peripheral-membrane-proteins">2.4 Integral vs. Peripheral Membrane Proteins</h4>
+<table>
+<thead>
+<tr>
+<th>Protein Type</th>
+<th>Location/Interaction</th>
+<th>Features</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Integral</td>
+<td>Embedded in lipid bilayer</td>
+<td>Span entire bilayer, often α-helices</td>
+</tr>
+<tr>
+<td>Peripheral</td>
+<td>Bound indirectly via integral proteins or lipid heads</td>
+<td>Located on membrane surface, no hydrophobic core interaction</td>
+</tr>
+<tr>
+<td>GPI-anchored</td>
+<td>Attached via glycan-lipid anchor</td>
+<td>Confined to extracellular face</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="3-membrane-lipid-biosynthesis">3. Membrane Lipid Biosynthesis</h3>
+<ul>
+<li><strong>Phospholipids</strong> consist of two fatty acyl chains and a phosphate-linked head group.</li>
+<li>Functions include stabilizing membrane proteins, enzymatic co-factors, lipid transport, and storage.</li>
+</ul>
+<h4 id="key-biosynthetic-pathways">Key Biosynthetic Pathways</h4>
+<table>
+<thead>
+<tr>
+<th>Phospholipid</th>
+<th>Biosynthesis Pathway</th>
+<th>Location</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Phosphatidic Acid</td>
+<td>Fatty acyl-CoA added to glycerol 3-phosphate</td>
+<td>ER and mitochondria</td>
+<td>Rate-limiting step catalyzed by glycerol 3-phosphate acyltransferase</td>
+</tr>
+<tr>
+<td>Phosphatidylcholine (PC)</td>
+<td>CDP-choline pathway</td>
+<td>Cytosol</td>
+<td>Choline phosphorylated by choline kinase α and β, then converted to CDP-choline</td>
+</tr>
+<tr>
+<td>Phosphatidylethanolamine (PE)</td>
+<td>Phosphatidylserine decarboxylation and CDP-ethanolamine pathways</td>
+<td>Mitochondria and cytosol</td>
+<td>PSD enzyme processes phosphatidylserine mainly in mitochondria</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="4-nuclear-envelope-and-nuclear-pore-complex-npc-">4. Nuclear Envelope and Nuclear Pore Complex (NPC)</h3>
+<ul>
+<li>The <strong>nuclear envelope</strong> consists of two lipid bilayers: outer (continuous with rough ER) and inner membranes.</li>
+<li>The <strong>nuclear lamina</strong>, composed of lamin proteins, supports the inner membrane.</li>
+<li>Nuclear pores formed by <strong>nucleoporins</strong> create channels regulating selective molecular exchange between nucleus and cytoplasm.</li>
+<li>NPC allows passive diffusion of small molecules (&lt;40 kDa) and active transport of larger cargo via <strong>nuclear transport receptors</strong> (importins/exportins).</li>
+<li>Nuclear import/export is regulated by <strong>nuclear localization signals (NLS)</strong>.</li>
+<li>Transcription factor nuclear import (e.g., NF-κB) is tightly controlled by masking/unmasking signals.</li>
+</ul>
+<hr>
+<h3 id="5-cellular-trafficking-and-protein-targeting">5. Cellular Trafficking and Protein Targeting</h3>
+<ul>
+<li><strong>Endocytosis</strong> and <strong>exocytosis</strong> are crucial for nutrient uptake, waste removal, and protein trafficking.</li>
+<li>Over 30% of proteins encoded by genes are targeted to the <strong>endoplasmic reticulum (ER)</strong> for folding and modifications.</li>
+<li>Secretory proteins possess N-terminal <strong>signal peptides</strong> for ER targeting.</li>
+<li>Proteins exit ER via <strong>COP II-coated vesicles</strong> at ER exit sites (ERES) to the Golgi apparatus.</li>
+<li><strong>Golgi apparatus</strong> performs protein sorting, post-translational modifications (phosphorylation, methylation, acetylation), and lipid metabolism.</li>
+<li>Endosomes mature into lysosomes or recycle cargo to the plasma membrane.</li>
+<li>The <strong>SNARE hypothesis</strong> explains vesicle fusion:<ul>
+<li><strong>v-SNAREs</strong> on vesicles interact with <strong>t-SNAREs</strong> on target membranes to mediate fusion.</li>
+</ul>
+</li>
+<li>Mitochondrial proteins are imported via <strong>TOM</strong> (outer membrane) and <strong>TIM23</strong> (inner membrane) complexes, guided by N-terminal targeting sequences.</li>
+<li>Chloroplast proteins enter via <strong>TOC</strong> and <strong>TIC</strong> complexes, assisted by cytosolic chaperones (HSP93, HSP70).</li>
+</ul>
+<hr>
+<h3 id="6-transport-mechanisms-across-membranes">6. Transport Mechanisms Across Membranes</h3>
+<table>
+<thead>
+<tr>
+<th>Transport Mechanism</th>
+<th>Description</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Diffusion</td>
+<td>Movement down concentration gradient without protein assistance</td>
+<td>Water, gases, lipid-soluble molecules</td>
+</tr>
+<tr>
+<td>Facilitated Diffusion</td>
+<td>Protein-mediated transport down gradient without energy</td>
+<td>GLUT (glucose transporter), ion channels</td>
+</tr>
+<tr>
+<td>Osmosis</td>
+<td>Diffusion of water across semipermeable membrane</td>
+<td>Water movement through aquaporins</td>
+</tr>
+<tr>
+<td>Active Transport</td>
+<td>Energy-dependent transport against concentration gradient</td>
+<td>Na+-K+ pump, lactose permease (symport)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Active transport types include <strong>uniport</strong>, <strong>symport</strong>, and <strong>antiport</strong>, depending on the direction and number of molecules transported.</li>
+</ul>
+<hr>
+<h3 id="7-intracellular-signaling">7. Intracellular Signaling</h3>
+<ul>
+<li>Cell signaling enables cells to respond to environmental cues via <strong>extracellular signals</strong> and <strong>intracellular messengers</strong>.</li>
+<li><strong>Receptors</strong> (surface or intracellular) recognize ligands and initiate signaling cascades.</li>
+<li><strong>Modes of cell signaling</strong> include:</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Mode</th>
+<th>Description</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Paracrine</td>
+<td>Local signaling to nearby cells</td>
+<td>Synaptic signaling via neurotransmitters</td>
+</tr>
+<tr>
+<td>Autocrine</td>
+<td>Cell signals to itself</td>
+<td>Cancer cell metastasis</td>
+</tr>
+<tr>
+<td>Endocrine</td>
+<td>Long-distance signaling via bloodstream</td>
+<td>Hormones like insulin</td>
+</tr>
+<tr>
+<td>Juxtacrine (Direct)</td>
+<td>Contact-dependent signaling through gap junctions</td>
+<td>Gap junctions in animal cells, plasmodesmata in plants</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Steroid hormone receptors</strong> are nuclear receptors that regulate gene transcription upon ligand binding.</li>
+<li><strong>Peptide hormones</strong> (e.g., insulin, prolactin) act on cell surface receptors via second messengers.</li>
+<li><strong>Growth factors</strong> stimulate proliferation and differentiation (e.g., EGF, FGF, VEGF).</li>
+<li><strong>Plant hormones</strong> coordinate development and environmental responses.</li>
+</ul>
+<hr>
+<h3 id="8-g-protein-coupled-receptors-gpcrs-">8. G-Protein Coupled Receptors (GPCRs)</h3>
+<ul>
+<li>GPCRs are a large family of transmembrane receptors involved in sensing external signals.</li>
+<li>Ligands include light, odors, hormones, neurotransmitters.</li>
+<li>Human genome contains ~800 GPCR genes (~4% of protein-coding genes).</li>
+<li>GPCR functions include:<ul>
+<li>Vision (rhodopsin)</li>
+<li>Olfaction (olfactory receptors)</li>
+<li>Mood regulation (serotonin, dopamine receptors)</li>
+<li>Immune response regulation (chemokine receptors)</li>
+<li>Autonomic nervous system control (heart rate, digestion)</li>
+<li>Water balance/homeostasis</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="9-receptor-tyrosine-kinases-rtks-">9. Receptor Tyrosine Kinases (RTKs)</h3>
+<ul>
+<li>RTKs are cell surface receptors with intrinsic tyrosine kinase activity.</li>
+<li>They phosphorylate tyrosine residues on target proteins following ligand binding.</li>
+<li>Important for responses to insulin, growth factors (e.g., epidermal growth factor).</li>
+</ul>
+<hr>
+<h3 id="10-second-messenger-systems-camp-and-cgmp-pathways">10. Second Messenger Systems: cAMP and cGMP Pathways</h3>
+<ul>
+<li><strong>cAMP (cyclic adenosine monophosphate)</strong> is synthesized from ATP by adenylyl cyclase upon receptor activation.</li>
+<li>Functions of cAMP:<ul>
+<li>Activates protein kinase A (PKA), phosphorylating target proteins.</li>
+<li>Regulates glycogen, sugar, and lipid metabolism.</li>
+<li>Acts in bacterial gene regulation (lac-operon activation).</li>
+</ul>
+</li>
+<li><p>Regulation involves G-protein activation, cAMP synthesis, and degradation by phosphodiesterase.</p>
+</li>
+<li><p><strong>cGMP (cyclic guanosine monophosphate)</strong> is synthesized from GTP by guanylyl cyclase.</p>
+</li>
+<li>Functions of cGMP:<ul>
+<li>Mediates vasodilation increasing blood flow.</li>
+<li>Regulates ion channels, glycogenolysis, apoptosis.</li>
+<li>Critical in vertebrate vision by translating light signals in retinal rod cells.</li>
+</ul>
+</li>
+<li>cGMP activates <strong>protein kinase G (PKG)</strong>, which phosphorylates target proteins.</li>
+</ul>
+<hr>
+<h3 id="11-calcium-ions-ca-as-intracellular-messengers">11. Calcium Ions (Ca²⁺) as Intracellular Messengers</h3>
+<ul>
+<li>Ca²⁺ is a ubiquitous second messenger involved in:<ul>
+<li>Muscle contraction</li>
+<li>Neurotransmitter release (exocytosis)</li>
+<li>Hormone secretion</li>
+<li>Immune cell activation</li>
+<li>Cell adhesion and apoptosis</li>
+</ul>
+</li>
+<li>Cytosolic Ca²⁺ concentration is tightly regulated (~10⁻⁷ M).</li>
+<li>Calcium-binding proteins like <strong>calmodulin</strong> detect changes and regulate enzymes.</li>
+<li>Ca²⁺ and phosphorylation jointly modulate protein conformation and activity.</li>
+</ul>
+<hr>
+<h3 id="12-key-signal-transduction-pathways">12. Key Signal Transduction Pathways</h3>
+<h4 id="12-1-ras-raf-mapk-pathway">12.1 Ras/Raf/MAPK Pathway</h4>
+<ul>
+<li>Transmits signals from the cell surface to the nucleus regulating:<ul>
+<li>Cell growth, division, differentiation</li>
+<li>Wound healing, tissue repair</li>
+<li>Angiogenesis (new blood vessel formation)</li>
+</ul>
+</li>
+<li>Dysregulation is common in cancer; Ras mutations are frequent oncogenic events.</li>
+</ul>
+<h4 id="12-2-jak-stat-pathway">12.2 JAK-STAT Pathway</h4>
+<ul>
+<li>Transduces extracellular signals from cytokines, hormones, and growth factors directly to the nucleus.</li>
+<li>Components:<ul>
+<li>Cytokine receptor</li>
+<li>Janus kinase (JAK)</li>
+<li>Signal Transducers and Activators of Transcription (STAT)</li>
+</ul>
+</li>
+<li>Activated STATs dimerize and modulate gene transcription for survival, proliferation, and differentiation.</li>
+</ul>
+<hr>
+<h3 id="13-apoptosis-and-caspases">13. Apoptosis and Caspases</h3>
+<ul>
+<li>Programmed cell death (apoptosis) maintains tissue homeostasis.</li>
+<li>Executed by caspases, a family of <strong>cysteine proteases</strong> that cleave after aspartic acid residues.</li>
+<li>Caspases initiate and execute apoptosis, inflammation, and immune cell maturation.</li>
+<li>Failure in apoptosis contributes to tumorigenesis and autoimmune diseases.</li>
+</ul>
+<hr>
+<h3 id="14-cell-division-and-cell-cycle-regulation">14. Cell Division and Cell Cycle Regulation</h3>
+<ul>
+<li>Eukaryotic cell division occurs via <strong>mitosis</strong> (somatic cells) and <strong>meiosis</strong> (gametes).</li>
+<li><strong>Cell cycle phases</strong>:</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G1</td>
+<td>Cell growth, preparation for DNA synthesis</td>
+</tr>
+<tr>
+<td>S</td>
+<td>DNA replication</td>
+</tr>
+<tr>
+<td>G2</td>
+<td>Preparation for mitosis, organelle duplication</td>
+</tr>
+<tr>
+<td>M (Mitosis)</td>
+<td>Nuclear division (karyokinesis) and cytoplasmic division (cytokinesis)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p><strong>G0 phase</strong> is a resting state; some cells (neurons, cardiac muscle) remain here permanently.</p>
+</li>
+<li><p><strong>Mitotic stages</strong>:</p>
+<ul>
+<li>Prophase: Chromosomes condense, spindle fibers form, nuclear envelope dissolves</li>
+<li>Prometaphase: Spindle fibers attach to kinetochores</li>
+<li>Metaphase: Chromosomes align at metaphase plate</li>
+<li>Anaphase: Sister chromatids separate to poles</li>
+<li>Telophase: Nuclear envelopes reform, chromosomes decondense</li>
+<li>Cytokinesis: Cytoplasm divides; cleavage furrow in animal cells, cell plate in plants</li>
+</ul>
+</li>
+</ul>
+<h4 id="regulatory-proteins">Regulatory Proteins</h4>
+<table>
+<thead>
+<tr>
+<th>Protein Type</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cyclins</td>
+<td>Regulatory proteins synthesized/degraded cyclically</td>
+</tr>
+<tr>
+<td>Cyclin-dependent kinases (CDKs)</td>
+<td>Enzymes activated by cyclins, regulate cell cycle progression</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Cyclin D/CDK 4/6 complex phosphorylates <strong>retinoblastoma protein (Rb)</strong> releasing <strong>E2F transcription factor</strong>, promoting S phase entry.</li>
+</ul>
+<h4 id="cell-cycle-checkpoints">Cell Cycle Checkpoints</h4>
+<table>
+<thead>
+<tr>
+<th>Checkpoint</th>
+<th>Function</th>
+<th>Key Regulators</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G1/S (Restriction)</td>
+<td>Checks cell size, nutrients, DNA integrity before DNA synthesis</td>
+<td>Rb, E2F</td>
+</tr>
+<tr>
+<td>G2/M (DNA replication checkpoint)</td>
+<td>Checks for DNA damage post-replication</td>
+<td>CDKs inhibition</td>
+</tr>
+<tr>
+<td>Metaphase/Anaphase (Spindle checkpoint)</td>
+<td>Ensures proper chromosome attachment to spindle</td>
+<td>Mad1, Mad2, BUB1, BUBR1, BUB3, MPS1</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Checkpoints prevent progression if errors or damage are detected, avoiding genomic instability.</li>
+</ul>
+<hr>
+<h3 id="key-insights">Key Insights</h3>
+<ul>
+<li>The <strong>fluid mosaic model</strong> remains fundamental to understanding membrane dynamics.</li>
+<li><strong>Intracellular trafficking</strong> is highly regulated, involving complex vesicular transport systems (COP II, SNAREs).</li>
+<li><strong>Nuclear pore complex</strong> controls selective molecular traffic between nucleus and cytoplasm.</li>
+<li><strong>Signaling pathways</strong> (GPCR, RTK, JAK-STAT, Ras/MAPK) coordinate diverse cellular responses.</li>
+<li><strong>Second messengers</strong> cAMP, cGMP, and Ca²⁺ play critical roles in amplifying and transducing signals.</li>
+<li><strong>Apoptosis</strong> is essential for organismal health, controlled by caspase activation.</li>
+<li><strong>Cell cycle regulation</strong> by cyclins and CDKs ensures orderly division and prevents cancerous growth.</li>
+<li>The synchronization of membrane structure, trafficking, signaling, and division underpins cellular function and organismal development.</li>
+</ul>
+</div>
+<div class="bottom-buttons">
+    <button id="mainMenuBtn">🏠 Main Menu</button>
+    <button id="quizBtn">🎯 Play Quiz</button>
+    <button id="nextLessonBtn">➡ Next Lesson</button>
+</div>
+<script>
+
+// MAIN MENU BUTTON
+document.getElementById("mainMenuBtn").addEventListener("click", function(){
+    window.location.href = "index.html";
+});
+
+// PLAY QUIZ BUTTON
+document.getElementById("quizBtn").addEventListener("click", function(){
+    window.location.href = "biotechnology_quiz/cell_biology.html";
+});
+
+// NEXT LESSON BUTTON
+document.getElementById("nextLessonBtn").addEventListener("click", function(){
+    window.location.href = "Biochemistry.html";
+});
+
+</script>
+</body>
+</html>
